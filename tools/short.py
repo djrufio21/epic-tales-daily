@@ -26,7 +26,7 @@ import animate
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BLOG = "epictalesdaily.blogspot.com"
 W, H, FPS, SR = 1080, 1920, 30, 24000
-VOICE, SPEED = "af_heart", 0.92
+VOICE, SPEED = "af_heart", 1.0
 MODEL_URLS = {
     "kokoro.onnx": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.int8.onnx",
     "voices.bin": "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin",
@@ -318,10 +318,13 @@ def build(num, out_dir):
     k = models()
 
     # Narration: a one line hook, the seven captions, then the value and question.
-    parts = [f"Episode {ep['number']}. {ep['title']}."] + ep["captions"]
+    # Open on the hook question, not "Episode N": viewers decide in about 2 seconds.
+    hooks = json.loads((ROOT / "tools" / "short_hooks.json").read_text())
+    hook = hooks.get(f"{ep['number']:03d}", f"Episode {ep['number']}. {ep['title']}.")
+    parts = [hook] + ep["captions"]
     closing = (f"Today's value is {ep['value_name']}, {ep['value_meaning']}. "
                f"{ep['card_lesson']} Talk about it: {ep['question']}")
-    pause = np.zeros(int(SR * 0.45), np.float32)
+    pause = np.zeros(int(SR * 0.3), np.float32)
     clips = [narrate(k, t) for t in parts] + [narrate(k, closing)]
     # When each caption's words are spoken inside its clip: (start, length) in seconds.
     speak = [((len(clips[0]) + len(pause)) / SR, len(clips[1]) / SR)] + [(0.0, len(c) / SR) for c in clips[2:8]]
