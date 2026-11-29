@@ -629,6 +629,54 @@ def thought(x,y,r,fx,fy):
         g+=f'<circle cx="{fx+(x-fx)*t:.0f}" cy="{fy+(y-fy)*t:.0f}" r="{8+k*6}" fill="#fffaf0" stroke="{INK}" stroke-width="3"/>'
     return g
 
+# ---- Added in Episode 16 ----
+# Manthara, Queen Kaikeyi's old maid who came with her from Kekaya: grey hair, dusty brown robe with a khaki drape.
+MANTHARA=dict(robe="#6c5b3e",drape="#a39274",trim="#d4ac0d",hair="#95a5a6",skin="#b97a4a",female=True)
+# A nurse of the royal palace of Ayodhya: white robe with a mint drape.
+NURSE=dict(robe="#fdfefe",drape="#76d7c4",trim="#f4d03f",skin="#c68642",female=True)
+def necklace(x,y,s=1):
+    """A queen's necklace of pearls with a red jewel pendant. (x,y) is the middle of the pendant."""
+    g=f'<g transform="translate({x},{y}) scale({s})">'
+    for k in range(13):
+        a=math.pi*(0.08+0.84*k/12); g+=f'<circle cx="{-46*math.cos(a):.0f}" cy="{-40*math.sin(a)+6:.0f}" r="6" fill="#fdfefe" stroke="#aab7b8" stroke-width="1.5"/>'
+    g+='<circle cx="0" cy="0" r="20" fill="url(#glow)"/><path d="M0,-12 L11,2 L0,16 L-11,2 Z" fill="#c0392b" stroke="#d4ac0d" stroke-width="3"/>'
+    return g+'</g>'
+def jewels(x,y,s=1):
+    """A queen's jewels thrown down on the floor: a necklace, bangles and earrings. (x,y) is the middle of the heap."""
+    g=f'<g transform="translate({x},{y}) scale({s})">'
+    g+=f'<g transform="rotate(-20)">{necklace(-30,0,0.9)}</g>'
+    for bx,by in ((34,6),(58,-2),(70,16)): g+=f'<ellipse cx="{bx}" cy="{by}" rx="16" ry="7" fill="none" stroke="#d4ac0d" stroke-width="5"/>'
+    for ex,ey in ((-80,12),(14,22)): g+=f'<circle cx="{ex}" cy="{ey}" r="6" fill="#f1c40f" stroke="#9a7d0a" stroke-width="2"/>'
+    return g+'</g>'
+def whisper(x,y,s=1,flip=False,c="#5d4037"):
+    """Small dotted curves for quiet words whispered into someone's ear, travelling to the right (flip=True travels left)."""
+    return f'<g transform="translate({x},{y}) scale({-s if flip else s},{s})" fill="none" stroke="{c}" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"><path d="M0,-14 Q10,0 0,14"/><path d="M16,-26 Q32,0 16,26"/><path d="M32,-38 Q54,0 32,38"/></g>'
+def lying(x,y,s=1,**kw):
+    """A person lying flat on the floor, head to the left. (x,y) is the middle of the body; the floor is about 46*s below it."""
+    kw.setdefault("arms","hold")
+    return f'<g transform="translate({x},{y}) rotate(-90) translate(0,{-40*s:.0f})">{person(0,0,s,**kw)}</g>'
+def bg_rooftop(sky="url(#day)"):
+    """The flat rooftop terrace of a palace in Ayodhya, looking out over a city decorated with flags. People stand behind the stone railing."""
+    g=f'<rect width="1000" height="860" fill="{sky}"/><circle cx="840" cy="120" r="50" fill="#fff6c9"/>'
+    g+=palace(300,200,0.75,c1="#e8a33d",c2="#d9952f",c3="#c9812a")
+    for hx,hy,hw in ((-10,400,170),(150,430,140),(720,420,150),(860,390,160)):
+        g+=f'<rect x="{hx}" y="{hy}" width="{hw}" height="{560-hy}" fill="#e2b97a"/><polygon points="{hx-8},{hy} {hx+hw/2:.0f},{hy-50} {hx+hw+8},{hy}" fill="#c9812a"/>'
+        g+=f'<line x1="{hx+hw/2:.0f}" y1="{hy-48}" x2="{hx+hw/2:.0f}" y2="{hy-96}" stroke="#7a4a1c" stroke-width="3"/><polygon points="{hx+hw/2:.0f},{hy-96} {hx+hw/2+30:.0f},{hy-87} {hx+hw/2:.0f},{hy-78}" fill="#c0392b"/>'
+    g+=bunting(60,24)
+    g+='<rect y="560" width="1000" height="300" fill="#e6cf9c"/>'
+    g+='<rect y="640" width="1000" height="20" fill="#c9812a"/><rect y="780" width="1000" height="80" fill="#c9812a"/>'
+    for px in range(20,1000,60): g+=f'<rect x="{px}" y="660" width="26" height="120" rx="8" fill="#e2b97a" stroke="#c9812a" stroke-width="2"/>'
+    return g
+def bg_anger_room():
+    """The krodhagara, a bare room of sorrow and anger in the palace: dim walls, no carpet, a small window at night."""
+    g='<rect width="1000" height="860" fill="#5b4a3d"/><circle cx="500" cy="420" r="420" fill="#6e5a4a"/>'
+    for px in (60,910): g+=f'<rect x="{px}" y="0" width="30" height="640" fill="#4a3b30"/>'
+    g+='<rect x="660" y="180" width="140" height="200" rx="70" fill="url(#night)"/>'+spark(700,250,5,"#fdf2c4")+spark(760,310,4,"#fdf2c4")
+    g+='<rect x="660" y="180" width="140" height="200" rx="70" fill="none" stroke="#3b2c22" stroke-width="10"/><line x1="730" y1="180" x2="730" y2="380" stroke="#3b2c22" stroke-width="6"/>'
+    g+='<rect y="640" width="1000" height="220" fill="#4e3b2a"/>'
+    for fx in range(0,1000,125): g+=f'<line x1="{fx}" y1="640" x2="{fx-60}" y2="860" stroke="#3e2e21" stroke-width="3"/>'
+    return g
+
 # ---- Card layouts. These define the look of the series. ----
 def blogcard(scene):
     """Picture only, for the blog. The caption is real text under the image."""

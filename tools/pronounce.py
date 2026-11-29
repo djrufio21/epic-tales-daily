@@ -24,6 +24,9 @@ IPA = {
     "Himalaya": "hɪmˈaːləjə", "Vishala": "ʋɪʃˈaːlaː", "Siddhashrama": "sˈɪddʰaːʃɾəmə",
     "Bhagirathi": "bʰəɡˈiːɾətʰiː", "Mahendra": "məhˈeːndɾə", "Sankashya": "sˈaːŋkaːʃjə", "Kanda": "kˈaːɳɖə", "Lanka": "lˈʌŋkaː",
     "Kekaya": "kˈeːkəjə",
+    "Manthara": "mˈʌntʰəɾaː", "Saraswati": "səɾˈʌsʋətiː", "Tulsidas": "tʊlsiːdˈaːs",
+    "Ramcharitmanas": "ɾaːmʧəɾɪtmˈaːnəs", "Shankaracharya": "ʃʌŋkəɾaːʧˈaːɾjə", "Adi": "ˈaːdiː",
+    "Vivekananda": "ʋɪʋeːkaːnˈʌndə", "Vivekachudamani": "ʋɪʋeːkəʧuːɖaːmˈʌɳiː",
     # Royal family
     "Dasharatha": "dˈʌʃəɾətʰə", "Kausalya": "kˈɔːsəljaː", "Kaikeyi": "kˈɛːkeːjiː",
     "Sumitra": "sʊmˈɪtɾaː", "Rama": "ɾˈaːmə", "Lakshmana": "lˈʌkʃməɳə", "Bharata": "bʰˈʌɾətə",
@@ -50,7 +53,7 @@ IPA = {
     "Kritajnata": "kɾɪtˈʌɡjətaː", "Kartavya": "kˈʌɾtəʋjə", "Shravana": "ʃɾˈʌʋəɳə",
     "Karuna": "kˈʌɾʊɳaː", "Dhairya": "dʰˈɛːɾjə", "Mangala": "mˈʌŋɡələ", "Kutumba": "kʊʈˈʊmbə",
     "Shanti": "ʃˈaːntiː", "Seva": "sˈeːʋaː", "Kshama": "kʃˈʌmaː",
-    "Sadachara": "sədaːʧˈaːɾə",
+    "Sadachara": "sədaːʧˈaːɾə", "Viveka": "ʋɪʋˈeːkə",
     # Everyday words
     "Vedas": "ʋˈeːdəz", "guru": "ɡˈʊɾʊ", "gurus": "ɡˈʊɾʊz", "ashram": "ˈaːʃɾəm",
     "astra": "ˈʌstɾə", "astras": "ˈʌstɾəz", "deva": "dˈeːʋə", "devas": "dˈeːʋəz",
@@ -59,6 +62,7 @@ IPA = {
     "rishis": "ɾˈɪʃiːz", "brahmana": "bɾˈaːhməɳə", "brahmanas": "bɾˈaːhməɳəz", "tapas": "tˈʌpəs", "yajna": "jˈʌɡjə", "puja": "pˈuːʤaː",
     "yuvaraja": "jʊʋəɾˈaːʤə", "kusha": "kˈʊʃə", "vrata": "ʋɾˈʌtə", "Maryada": "mˈʌɾjaːdaː",
     "Purushottama": "pʊɾʊʃˈoːttəmə", "Rajya": "ɾˈaːʤjə", "Navami": "nˈʌʋəmiː",
+    "Krodhagara": "kɾoːdʰˈaːɡaːɾə", "Vara": "ʋˈʌɾə", "asura": "ˈʌsʊɾə", "asuras": "ˈʌsʊɾəz", "ananda": "aːnˈʌndə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
