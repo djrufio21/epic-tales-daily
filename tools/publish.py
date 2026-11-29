@@ -41,6 +41,11 @@ def next_episode(done):
     return None
 
 
+# Links to the site pages under every post, so readers (and AdSense reviewers) can always find them.
+FOOTER = ('<hr /><p style="text-align:center;font-size:90%"><a href="/p/about-epic-tales-daily.html">About</a> | '
+          '<a href="/p/contact.html">Contact</a> | <a href="/p/privacy-policy.html">Privacy Policy</a></p>')
+
+
 def build_html(d, ep):
     imgs = sorted(p.name for p in d.glob("*.png"))
     parts = []
@@ -73,6 +78,7 @@ def build_html(d, ep):
         parts.append(f"<p><strong>Talk about it:</strong> {html.escape(ep['question'])}</p>")
     if ep.get("next"):
         parts.append(f"<p><em>Next episode: {html.escape(ep['next'])}</em></p>")
+    parts.append(FOOTER)
     return "\n".join(parts)
 
 
