@@ -47,7 +47,7 @@ jobs:
       - name: Install tools
         if: steps.pick.outputs.skip == 'no'
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core librsvg2-bin
           pip install -q kokoro-onnx soundfile pillow numpy
       - name: Cache voice model
         if: steps.pick.outputs.skip == 'no'

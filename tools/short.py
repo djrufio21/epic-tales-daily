@@ -13,7 +13,7 @@ Needs: pip install kokoro-onnx soundfile pillow numpy, plus ffmpeg, plus the
 two model files (see MODEL_URLS) in the folder named by KOKORO_DIR
 (default: ./.kokoro). The workflow downloads and caches them.
 """
-import json, os, pathlib, re, subprocess, sys, urllib.request
+import importlib.util, io, json, math, os, pathlib, re, subprocess, sys, urllib.request
 
 import numpy as np
 import soundfile as sf
@@ -21,6 +21,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from pronounce import to_phonemes
+import animate
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BLOG = "epictalesdaily.blogspot.com"
@@ -96,50 +97,113 @@ def tanpura(n):
     return out * 0.07
 
 
-def frame_base(ep):
+def frame_base(ep, title=True):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
     d.text((W // 2, 92), "EPIC TALES DAILY", font=font(40), fill=GOLD, anchor="ma")
-    d.text((W // 2, 150), f"{ep['book']}  •  Episode {ep['number']}", font=font(34, False),
+    d.text((W // 2, 150), f"{ep['book']}  \u2022  Episode {ep['number']}", font=font(34, False),
            fill=(214, 196, 230), anchor="ma")
-    text_block(d, ep["title"], font(56), 214, width=980, fill=CREAM, gap=1.18)
+    if title:
+        text_block(d, ep["title"], font(56), 214, width=980, fill=CREAM, gap=1.18)
     d.text((W // 2, H - 110), f"Full story with pictures: {BLOG}", font=font(30, False),
            fill=(214, 196, 230), anchor="ma")
     return img
 
 
-def scene_frames(ep, pic, caption, n):
-    """Yield n frames: the picture slowly zooms while the caption sits below."""
-    base = frame_base(ep)
-    d = ImageDraw.Draw(base)
+def title_layer(ep):
+    """The episode title on its own transparent strip, for the pop in at the start."""
+    lay = Image.new("RGBA", (W, 140), (0, 0, 0, 0))
+    text_block(ImageDraw.Draw(lay), ep["title"], font(56), 0, width=980, fill=CREAM, gap=1.18)
+    return lay
+
+
+def pop_title(frame, lay, t):
+    """Title grows in with a small overshoot over the first 0.6 seconds."""
+    if t >= 0.6:
+        frame.paste(lay, (0, 214), lay)
+        return
+    k = t / 0.6
+    scale = max(0.05, 1.0 + 0.12 * math.sin(math.pi * k) - (1 - k) ** 3)
+    w, h = int(W * scale), int(140 * scale)
+    small = lay.resize((max(1, w), max(1, h)), Image.LANCZOS)
+    a = small.getchannel("A").point(lambda v: int(v * min(1.0, k * 2)))
+    small.putalpha(a)
+    frame.paste(small, ((W - w) // 2, 214 + (140 - h) // 2), small)
+
+
+def caption_words(draw, caption, width=950, top=1345):
+    """Lay the caption out word by word, centred, and return (word, x, y, font)."""
     size = 54  # shrink long captions so they never run into the footer
-    while size > 40 and len(wrap(d, caption, font(size), 950)) > 5:
+    while size > 40 and len(wrap(draw, caption, font(size), width)) > 5:
         size -= 4
-    text_block(d, caption, font(size), 1345, width=950)
-    pw, ph = pic.size  # 1080 x 940
+    f = font(size)
+    lh = int(size * 1.32)
+    space = draw.textlength(" ", font=f)
+    out = []
+    for i, line in enumerate(wrap(draw, caption, f, width)):
+        x = (W - draw.textlength(line, font=f)) / 2
+        for word in line.split():
+            out.append((word, x, top + i * lh, f))
+            x += draw.textlength(word, font=f) + space
+    return out
+
+
+def word_times(words, start, length):
+    """When each word is spoken, spread over the clip by its length (pauses at punctuation)."""
+    weights = [len(w) + 2 + (4 if w[-1] in ",.;:!?\u201d" else 0) for w, *_ in words]
+    total = sum(weights)
+    t, out = start, []
+    for wgt in weights:
+        out.append(t)
+        t += length * wgt / total
+    return out
+
+
+SAID, NOW_C, LATER = CREAM, GOLD, (150, 132, 170)
+
+
+def scene_frames(ep, scene_fn, caption, n, t0, speak_start, speak_len, lay):
+    """Yield n frames: the scene moves (animate.py), the camera drifts in, and each
+    caption word lights up as the narrator says it."""
+    base = frame_base(ep, title=False)
+    words = caption_words(ImageDraw.Draw(base), caption)
+    times = word_times(words, speak_start, speak_len)
     top = PIC_BOX[1]
     for i in range(n):
-        z = 1.0 + 0.07 * i / max(1, n - 1)
+        t = i / FPS
+        animate.NOW = t0 + t
+        pic = Image.open(io.BytesIO(animate.render_png(scene_fn()))).convert("RGB")
+        pw, ph = pic.size  # 1080 x 940
+        z = 1.0 + 0.05 * i / max(1, n - 1)
         cw, ch = pw / z, ph / z
         x0, y0 = (pw - cw) / 2, (ph - ch) * 0.45
-        crop = pic.resize((pw, ph), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch))
         f = base.copy()
-        f.paste(crop, (0, top))
+        f.paste(pic.resize((pw, ph), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)), (0, top))
+        pop_title(f, lay, t0 + t)
+        d = ImageDraw.Draw(f)
+        current = max([k for k, s in enumerate(times) if s <= t] or [-1])
+        for k, (word, x, y, fo) in enumerate(words):
+            col = LATER if k > current else (NOW_C if k == current else SAID)
+            d.text((x, y), word, font=fo, fill=col)
         yield f
 
 
 def card_frames(ep, card, nxt, n):
-    """The closing value card, then a follow prompt for the next episode."""
+    """The closing value card drifting in slowly, then a follow prompt for the next episode."""
     base = Image.new("RGB", (W, H), BG)
-    c = card.resize((1080, 1350), Image.LANCZOS)
-    base.paste(c, (0, 170))
     d = ImageDraw.Draw(base)
     d.text((W // 2, 80), "EPIC TALES DAILY", font=font(40), fill=GOLD, anchor="ma")
     text_block(d, f"Next: {nxt}", font(46), 1580, width=960, fill=GOLD)
     d.text((W // 2, 1720), "Follow for a new episode every day", font=font(36, False),
            fill=CREAM, anchor="ma")
-    for _ in range(n):
-        yield base
+    c = card.resize((1080, 1350), Image.LANCZOS)
+    for i in range(n):
+        z = 1.0 + 0.035 * i / max(1, n - 1)
+        cw, ch = 1080 / z, 1350 / z
+        x0, y0 = (1080 - cw) / 2, (1350 - ch) / 2
+        f = base.copy()
+        f.paste(c.resize((1080, 1350), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch)), (0, 170))
+        yield f
 
 
 def fade(a, b, k, total, picture_only):
@@ -199,6 +263,8 @@ def build(num, out_dir):
                f"{ep['card_lesson']} Talk about it: {ep['question']}")
     pause = np.zeros(int(SR * 0.45), np.float32)
     clips = [narrate(k, t) for t in parts] + [narrate(k, closing)]
+    # When each caption's words are spoken inside its clip: (start, length) in seconds.
+    speak = [((len(clips[0]) + len(pause)) / SR, len(clips[1]) / SR)] + [(0.0, len(c) / SR) for c in clips[2:8]]
     # The hook plays over the first picture, so join it to caption one.
     clips = [np.concatenate([clips[0], pause, clips[1]])] + clips[2:]
     clips = [np.concatenate([c, pause]) for c in clips]
@@ -211,7 +277,11 @@ def build(num, out_dir):
     wav = out_dir / f"{num}.wav"
     sf.write(wav, mix, SR)
 
-    pics = [Image.open(ep_dir / f"{i:02d}.png").convert("RGB") for i in range(1, 8)]
+    animate.install()  # must come before the scenes are loaded
+    spec = importlib.util.spec_from_file_location(f"short_scenes_{num}", ep_dir / "scenes.py")
+    scenes = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(scenes)
+    lay = title_layer(ep)
     card = Image.open(ep_dir / "social" / "08.png").convert("RGB")
     mp4 = out_dir / f"{num}.mp4"
     ff = subprocess.Popen([
@@ -222,11 +292,12 @@ def build(num, out_dir):
     ], stdin=subprocess.PIPE)
 
     XF = 8  # crossfade frames
-    prev = None
+    prev, t0 = None, 0.0
     for idx, clip in enumerate(clips):
         n = max(XF + 1, round(len(clip) / SR * FPS))
-        gen = (scene_frames(ep, pics[idx], ep["captions"][idx], n) if idx < 7
-               else card_frames(ep, card, ep["next"], n))
+        gen = (scene_frames(ep, scenes.SCENES[idx], ep["captions"][idx], n, t0, *speak[idx], lay)
+               if idx < 7 else card_frames(ep, card, ep["next"], n))
+        t0 += n / FPS
         for j, f in enumerate(gen):
             if prev is not None and j < XF:
                 f = fade(prev, f, j + 1, XF + 1, idx < 7)
