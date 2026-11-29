@@ -286,24 +286,26 @@ def models():
 
 def metadata(ep, seconds):
     book = ep["book"]
-    title = f"{ep['title']} | {book} for Kids, Episode {ep['number']}"
-    if len(title) > 90:
-        title = f"{ep['title']} | {book} Ep {ep['number']}"
-    title += " #shorts"
+    # Search terms checked with vidIQ (Nov 2026): "Ramayana for kids" has steady demand
+    # and low competition; "Ramayan story" and "moral stories for kids" are much bigger.
+    title = f"{ep['title']} | {book} for Kids Ep {ep['number']} | Moral Story #shorts"
+    if len(title) > 100:
+        title = f"{ep['title']} | {book} for Kids Ep {ep['number']} #shorts"
     hooks = json.loads((ROOT / "tools" / "short_hooks.json").read_text())
     hook = hooks.get(f"{ep['number']:03d}", f"Episode {ep['number']} of the {book} for kids: {ep['title']}.")
     desc = "\n\n".join([
         hook,
-        f"{book}, Episode {ep['number']}: {ep['title']}",
+        f"{book} story for kids, Episode {ep['number']}: {ep['title']}. An animated moral story from the Valmiki {book}.",
         f"Value of the day: {ep['value_name']} ({ep['value_meaning']})",
         ep["lesson"],
         f"Talk about it: {ep['question']}",
         f"Read the full illustrated episode: https://{BLOG}/",
         f"Next episode: {ep['next']}\nSubscribe for a new episode every day.",
-        f"#{book} #KidsStories #HinduStories #MoralStories #BedtimeStories #IndianMythology #shorts",
+        f"#{book} #Ramayan #RamayanaForKids #MoralStoriesForKids #HinduStories #KidsStories #shorts",
     ])
-    tags = [book, f"{book} for kids", "Hindu stories for kids", "moral stories", "kids stories",
-            "Indian mythology", "bedtime stories", ep["value_name"], "Rama", "Epic Tales Daily"]
+    tags = [f"{book} for kids", "Ramayan story", f"{book} story for kids", "moral stories for kids",
+            "Hindu stories for kids", f"{book} animated story", "Lord Rama story", "Ramayan", book,
+            "Indian mythology for kids", "bedtime stories", ep["value_name"], "Epic Tales Daily"]
     return {"title": title, "description": desc, "tags": tags, "seconds": round(seconds, 1),
             "categoryId": "27", "madeForKids": False}
 
