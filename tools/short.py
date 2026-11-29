@@ -290,7 +290,11 @@ def metadata(ep, seconds):
     book = ep["book"]
     # Search terms checked with vidIQ (Nov 2026): "Ramayana for kids" has steady demand
     # and low competition; "Ramayan story" and "moral stories for kids" are much bigger.
-    title = f"{ep['title']} | {book} for Kids Ep {ep['number']} | Moral Story #shorts"
+    # Lead with what people search (character or event names, checked in vidIQ), kept in
+    # tools/short_titles.json; fall back to the episode title.
+    titles = json.loads((ROOT / "tools" / "short_titles.json").read_text())
+    lead = titles.get(f"{ep['number']:03d}", ep["title"])
+    title = f"{lead} | {book} for Kids Ep {ep['number']} #shorts"
     if len(title) > 100:
         title = f"{ep['title']} | {book} for Kids Ep {ep['number']} #shorts"
     hooks = json.loads((ROOT / "tools" / "short_hooks.json").read_text())
@@ -307,6 +311,7 @@ def metadata(ep, seconds):
     ])
     tags = [f"{book} for kids", "Ramayan story", f"{book} story for kids", "moral stories for kids",
             "Hindu stories for kids", f"{book} animated story", "Lord Rama story", "Ramayan", book,
+            lead.split(":")[0],
             "Indian mythology for kids", "bedtime stories", ep["value_name"], "Epic Tales Daily"]
     return {"title": title, "description": desc, "tags": tags, "seconds": round(seconds, 1),
             "categoryId": "27", "madeForKids": False}
@@ -325,7 +330,8 @@ def build(num, out_dir):
     hook = hooks.get(f"{ep['number']:03d}", f"Episode {ep['number']}. {ep['title']}.")
     parts = [hook] + ep["captions"]
     closing = (f"Today's value is {ep['value_name']}, {ep['value_meaning']}. "
-               f"{ep['card_lesson']} Talk about it: {ep['question']}")
+               f"{ep['card_lesson']} Talk about it: {ep['question']} "
+               f"Next, episode {ep['number'] + 1}: {ep['next']}. Follow, so you don't miss it!")
     pause = np.zeros(int(SR * 0.3), np.float32)
     clips = [narrate(k, t) for t in parts] + [narrate(k, closing)]
     # When each caption's words are spoken inside its clip: (start, length) in seconds.
