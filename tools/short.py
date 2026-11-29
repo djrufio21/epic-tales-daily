@@ -161,10 +161,63 @@ def word_times(words, start, length):
 
 SAID, NOW_C, LATER = CREAM, GOLD, (150, 132, 170)
 
+# One camera move per scene: (zoom from, zoom to, focus x from, to, focus y from, to).
+# Focus is where the frame centres, 0 to 1 across the picture. Moves alternate so
+# no two scenes in a row feel the same.
+CAMERA = [
+    (1.00, 1.28, 0.50, 0.38, 0.50, 0.45),  # slow push in
+    (1.30, 1.05, 0.50, 0.50, 0.42, 0.50),  # pull back to reveal
+    (1.22, 1.22, 0.30, 0.70, 0.50, 0.50),  # pan left to right
+    (1.05, 1.32, 0.50, 0.50, 0.55, 0.40),  # push in and tilt up
+    (1.22, 1.22, 0.70, 0.30, 0.48, 0.48),  # pan right to left
+    (1.32, 1.02, 0.45, 0.50, 0.40, 0.50),  # pull back
+    (1.02, 1.30, 0.50, 0.50, 0.50, 0.42),  # final push in
+]
+RENDER_W = 1400  # render larger than the frame so zooms stay sharp
 
-def scene_frames(ep, scene_fn, caption, n, t0, speak_start, speak_len, lay):
-    """Yield n frames: the scene moves (animate.py), the camera drifts in, and each
-    caption word lights up as the narrator says it."""
+
+def _ease(k):
+    k = min(1.0, max(0.0, k))
+    return k * k * (3 - 2 * k)
+
+
+def camera(pic, idx, k):
+    """Crop the rendered picture for camera move idx at progress k (0 to 1)."""
+    z0, z1, x0, x1, y0, y1 = CAMERA[idx % len(CAMERA)]
+    e = _ease(k)
+    z = z0 + (z1 - z0) * e
+    fx, fy = x0 + (x1 - x0) * e, y0 + (y1 - y0) * e
+    # Work inside the drawing itself (the blog layout has a 40 px cream border and a
+    # frame line), keeping the 1080x940 shape of the slot it fills.
+    sc = pic.size[0] / 1080
+    ix0, iy0, iw, ih = 46 * sc, 46 * sc, 988 * sc, 848 * sc
+    ch = min(ih, iw * 940 / 1080) / z
+    cw = ch * 1080 / 940
+    left = ix0 + min(max(fx * iw - cw / 2, 0), iw - cw)
+    top = iy0 + min(max(fy * ih - ch / 2, 0), ih - ch)
+    return pic.resize((1080, 940), Image.BILINEAR, box=(left, top, left + cw, top + ch))
+
+
+def motes(img, t, seed):
+    """Soft golden specks of light drifting up through the picture."""
+    import random
+    r = random.Random(seed)
+    lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for _ in range(22):
+        x0, y0, sp, rad = r.uniform(40, 1040), r.uniform(0, 940), r.uniform(25, 60), r.uniform(3, 7)
+        ph = r.uniform(0, 6.28)
+        y = (y0 - sp * t) % 940
+        x = x0 + 18 * math.sin(t * 1.3 + ph)
+        a = int(110 + 80 * math.sin(t * 2.1 + ph))
+        d.ellipse((x - rad, y - rad, x + rad, y + rad), fill=(255, 236, 170, max(0, a)))
+    img.paste(lay, (0, 0), lay)
+    return img
+
+
+def scene_frames(ep, scene_fn, caption, n, t0, speak_start, speak_len, lay, idx=0):
+    """Yield n frames: the scene moves (animate.py), the camera makes a move, light
+    drifts through, and each caption word lights up as the narrator says it."""
     base = frame_base(ep, title=False)
     words = caption_words(ImageDraw.Draw(base), caption)
     times = word_times(words, speak_start, speak_len)
@@ -172,13 +225,11 @@ def scene_frames(ep, scene_fn, caption, n, t0, speak_start, speak_len, lay):
     for i in range(n):
         t = i / FPS
         animate.NOW = t0 + t
-        pic = Image.open(io.BytesIO(animate.render_png(scene_fn()))).convert("RGB")
-        pw, ph = pic.size  # 1080 x 940
-        z = 1.0 + 0.05 * i / max(1, n - 1)
-        cw, ch = pw / z, ph / z
-        x0, y0 = (pw - cw) / 2, (ph - ch) * 0.45
+        animate.SCENE_T = t
+        pic = Image.open(io.BytesIO(animate.render_png(scene_fn(), RENDER_W))).convert("RGB")
+        shot = motes(camera(pic, idx, i / max(1, n - 1)), t0 + t, idx)
         f = base.copy()
-        f.paste(pic.resize((pw, ph), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)), (0, top))
+        f.paste(shot, (0, top))
         pop_title(f, lay, t0 + t)
         d = ImageDraw.Draw(f)
         current = max([k for k, s in enumerate(times) if s <= t] or [-1])
@@ -207,11 +258,18 @@ def card_frames(ep, card, nxt, n):
 
 
 def fade(a, b, k, total, picture_only):
-    """Crossfade. Between scenes only the picture fades, so captions never overlap."""
+    """Between scenes the old picture slides out left as the new one pushes in from the
+    right (captions switch at once). Into the closing card it is a plain crossfade."""
     if not picture_only:
         return Image.blend(a, b, k / total)
+    e = _ease(k / total)
+    off = int(1080 * e)
     out = b.copy()
-    out.paste(Image.blend(a.crop(PIC_BOX), b.crop(PIC_BOX), k / total), PIC_BOX[:2])
+    box = PIC_BOX
+    strip = Image.new("RGB", (1080, box[3] - box[1]))
+    strip.paste(a.crop(box), (-off, 0))
+    strip.paste(b.crop(box), (1080 - off, 0))
+    out.paste(strip, box[:2])
     return out
 
 
@@ -291,11 +349,11 @@ def build(num, out_dir):
         "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4),
     ], stdin=subprocess.PIPE)
 
-    XF = 8  # crossfade frames
+    XF = 10  # transition frames
     prev, t0 = None, 0.0
     for idx, clip in enumerate(clips):
         n = max(XF + 1, round(len(clip) / SR * FPS))
-        gen = (scene_frames(ep, scenes.SCENES[idx], ep["captions"][idx], n, t0, *speak[idx], lay)
+        gen = (scene_frames(ep, scenes.SCENES[idx], ep["captions"][idx], n, t0, *speak[idx], lay, idx)
                if idx < 7 else card_frames(ep, card, ep["next"], n))
         t0 += n / FPS
         for j, f in enumerate(gen):
