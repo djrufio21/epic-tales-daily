@@ -31,7 +31,7 @@ IPA = {
     "Dasharatha": "dˈʌʃəɾətʰə", "Kausalya": "kˈɔːsəljaː", "Kaikeyi": "kˈɛːkeːjiː",
     "Sumitra": "sʊmˈɪtɾaː", "Rama": "ɾˈaːmə", "Lakshmana": "lˈʌkʃməɳə", "Bharata": "bʰˈʌɾətə",
     "Shatrughna": "ʃətɾˈʊɡʰnə", "Sita": "sˈiːtaː", "Janaka": "ʤˈʌnəkə", "Urmila": "ˈʊɾmɪlaː",
-    "Mandavi": "mˈaːɳɖəʋiː", "Shrutakirti": "ʃɾʊtəkˈiːɾtiː", "Kushadhvaja": "kʊʃədʰʋˈʌʤə",
+    "Mandavi": "mˈaːɳɖəʋiː", "Manthara": "mˈʌntʰəɾaː", "Shrutakirti": "ʃɾʊtəkˈiːɾtiː", "Kushadhvaja": "kʊʃədʰʋˈʌʤə",
     "Yudhajit": "jʊdʰaːʤˈɪt", "Narayana": "naːɾˈaːjəɳə",
     # Sages and teachers
     "Vasishtha": "ʋəsˈɪʂʈʰə", "Vishvamitra": "ʋɪʃʋaːmˈɪtɾə", "Gautama": "ɡˈɔːtəmə",
@@ -53,6 +53,7 @@ IPA = {
     "Kritajnata": "kɾɪtˈʌɡjətaː", "Kartavya": "kˈʌɾtəʋjə", "Shravana": "ʃɾˈʌʋəɳə",
     "Karuna": "kˈʌɾʊɳaː", "Dhairya": "dʰˈɛːɾjə", "Mangala": "mˈʌŋɡələ", "Kutumba": "kʊʈˈʊmbə",
     "Shanti": "ʃˈaːntiː", "Seva": "sˈeːʋaː", "Kshama": "kʃˈʌmaː",
+    "Sadachara": "sədaːʧˈaːɾə", "Viveka": "ʋɪʋˈeːkə",
     "Sadachara": "sədaːʧˈaːɾə", "Viveka": "ʋɪʋˈeːkə",
     # Everyday words
     "Vedas": "ʋˈeːdəz", "guru": "ɡˈʊɾʊ", "gurus": "ɡˈʊɾʊz", "ashram": "ˈaːʃɾəm",
