@@ -181,8 +181,8 @@ def _ease(k):
     return k * k * (3 - 2 * k)
 
 
-def camera(pic, idx, k):
-    """Crop the rendered picture for camera move idx at progress k (0 to 1)."""
+def camera(pic, idx, k, out=(1080, 940)):
+    """Crop the rendered picture for camera move idx at progress k (0 to 1), sized to out."""
     z0, z1, x0, x1, y0, y1 = CAMERA[idx % len(CAMERA)]
     e = _ease(k)
     z = z0 + (z1 - z0) * e
@@ -191,11 +191,12 @@ def camera(pic, idx, k):
     # frame line), keeping the 1080x940 shape of the slot it fills.
     sc = pic.size[0] / 1080
     ix0, iy0, iw, ih = 46 * sc, 46 * sc, 988 * sc, 848 * sc
-    ch = min(ih, iw * 940 / 1080) / z
-    cw = ch * 1080 / 940
+    ow, oh = out
+    ch = min(ih, iw * oh / ow) / z
+    cw = ch * ow / oh
     left = ix0 + min(max(fx * iw - cw / 2, 0), iw - cw)
     top = iy0 + min(max(fy * ih - ch / 2, 0), ih - ch)
-    return pic.resize((1080, 940), Image.BILINEAR, box=(left, top, left + cw, top + ch))
+    return pic.resize(out, Image.BILINEAR, box=(left, top, left + cw, top + ch))
 
 
 def motes(img, t, seed):
@@ -204,10 +205,11 @@ def motes(img, t, seed):
     r = random.Random(seed)
     lay = Image.new("RGBA", img.size, (0, 0, 0, 0))
     d = ImageDraw.Draw(lay)
+    iw, ih = img.size
     for _ in range(22):
-        x0, y0, sp, rad = r.uniform(40, 1040), r.uniform(0, 940), r.uniform(25, 60), r.uniform(3, 7)
+        x0, y0, sp, rad = r.uniform(40, iw - 40), r.uniform(0, ih), r.uniform(25, 60), r.uniform(3, 7)
         ph = r.uniform(0, 6.28)
-        y = (y0 - sp * t) % 940
+        y = (y0 - sp * t) % ih
         x = x0 + 18 * math.sin(t * 1.3 + ph)
         a = int(110 + 80 * math.sin(t * 2.1 + ph))
         d.ellipse((x - rad, y - rad, x + rad, y + rad), fill=(255, 236, 170, max(0, a)))

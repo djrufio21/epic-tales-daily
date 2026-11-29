@@ -74,3 +74,9 @@ Copy the field layout from `episodes/001/episode.json`.
 
 - About, Contact and Privacy Policy live in `pages/pages.json`. Editing that file and pushing runs `.github/workflows/pages.yml`, which creates or updates the pages on Blogger.
 - Public contact email: epictalesdaily21@gmail.com. Never put the owner's personal email or name on the blog.
+
+## Full-story videos (long form)
+
+- `tools/longform.py FIRST LAST "Part name" PART out_dir` joins episodes into one 1920x1080 video: intro card, each episode's title card, its 7 animated scenes with the caption lighting up word by word in a side panel, the value card, and a closing card. The JSON beside it has the title, tags and a description with chapter times.
+- To build one on GitHub, edit `longform/request.json` and push; `.github/workflows/longform.yml` attaches it to a release `long-FIRST-LAST`. Separate from Blogger publishing; never commits.
+- Plan: one part per 7 episodes (1 to 7, 8 to 14, ...).
