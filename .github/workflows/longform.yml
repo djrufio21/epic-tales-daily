@@ -35,7 +35,7 @@ jobs:
         if: steps.skip.outputs.skip == 'no'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core librsvg2-bin
-          pip install -q kokoro-onnx soundfile pillow numpy
+          pip install -q kokoro-onnx soundfile pillow numpy rembg onnxruntime opencv-python-headless  # rembg and opencv: free motion for AI illustrated scenes (tools/aimotion.py)
       - name: Cache voice model
         if: steps.skip.outputs.skip == 'no'
         uses: actions/cache@v4

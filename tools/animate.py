@@ -197,3 +197,15 @@ def render_png(scene_svg, width=1080):
     out = subprocess.run(["rsvg-convert", "-w", str(width), "-f", "png"], input=svg.encode(),
                          capture_output=True, check=True)
     return out.stdout
+
+
+def render_scene(scene_fn, width, k=0.0):
+    """One frame of a scene in the blog picture layout, as a PIL image. AI illustrated scenes
+    (epic.ai_scenes) move with tools/aimotion.py; drawn scenes render through the kit as before."""
+    path = getattr(scene_fn, "ai_path", None)
+    if path:
+        import aimotion
+        return aimotion.card(path, SCENE_T, k, width)
+    from PIL import Image
+    import io
+    return Image.open(io.BytesIO(render_png(scene_fn(), width))).convert("RGB")

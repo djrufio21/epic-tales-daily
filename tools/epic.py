@@ -690,6 +690,21 @@ def full_moon(x,y,r=46):
     """A round pale moon with a soft glow. Unlike moon(), it looks right on any background."""
     return f'<circle cx="{x}" cy="{y}" r="{r*1.9:.0f}" fill="url(#glow)" opacity="0.7"/><circle cx="{x}" cy="{y}" r="{r}" fill="#fdf2c4" stroke="#d5c4a1" stroke-width="3"/><circle cx="{x-r*0.3:.0f}" cy="{y-r*0.2:.0f}" r="{r*0.18:.0f}" fill="#efe1b0"/><circle cx="{x+r*0.25:.0f}" cy="{y+r*0.3:.0f}" r="{r*0.13:.0f}" fill="#efe1b0"/>'
 
+# ---- AI illustrated scenes (added 30 November 2026) ----
+def ai_scene(path):
+    """An AI illustration (made by tools/aiart.py) filling the 1000x860 scene space, cropped to fit."""
+    import base64
+    p=pathlib.Path(path); mime="image/png" if p.suffix.lower()==".png" else "image/jpeg"
+    return f'<image x="0" y="0" width="1000" height="860" preserveAspectRatio="xMidYMid slice" href="data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}"/>'
+def ai_scenes(scenes_file):
+    """The 7 scenes of an AI illustrated episode, from episodes/NNN/ai/01.jpg to 07.jpg (or .png).
+    In scenes.py write: SCENES=ai_scenes(__file__). Shorts move them with tools/aimotion.py."""
+    d=pathlib.Path(scenes_file).resolve().parent/"ai"; out=[]
+    for i in range(1,8):
+        p=next(q for q in (d/f"{i:02d}.jpg",d/f"{i:02d}.png") if q.exists())
+        fn=(lambda p=p: ai_scene(p)); fn.ai_path=p; out.append(fn)
+    return out
+
 # ---- Card layouts. These define the look of the series. ----
 def blogcard(scene):
     """Picture only, for the blog. The caption is real text under the image."""

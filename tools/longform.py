@@ -74,7 +74,7 @@ def scene_frames(ep, scene_fn, caption, n, t0, speak_start, speak_len, idx):
     for i in range(n):
         t = i / FPS
         animate.NOW, animate.SCENE_T = t0 + t, t
-        pic = Image.open(io.BytesIO(animate.render_png(scene_fn(), 1500))).convert("RGB")
+        pic = animate.render_scene(scene_fn, 1500, i / max(1, n - 1))
         shot = motes(camera(pic, idx, i / max(1, n - 1), (PW, PH)), t0 + t, idx)
         f = base.copy()
         f.paste(shot, (0, 0))
