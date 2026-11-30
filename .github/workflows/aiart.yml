@@ -1,0 +1,35 @@
+name: AI art test
+# TEST ONLY, separate from the blog. Edit aiart/request.json and push to make character
+# sheets and one episode's scenes with Gemini (Nano Banana). Results go to a release
+# named aiart-EPISODE; nothing is committed and nothing is published.
+on:
+  push:
+    branches: [main]
+    paths: ["aiart/request.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aiart
+  cancel-in-progress: false
+jobs:
+  art:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Make pictures
+        run: python tools/aiart.py aiart/request.json out
+      - name: Attach to release
+        if: always()
+        run: |
+          EP=$(python -c "import json;print(json.load(open('aiart/request.json')).get('episode') or 'sheets')")
+          TAG="aiart-$EP"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "AI art test $EP" --notes "Test pictures only. Not published." --prerelease
+          (cd out && zip -qr ../aiart.zip .)
+          FILES=$(ls out/*.png out/*.jpg out/log.txt 2>/dev/null)
+          gh release upload "$TAG" aiart.zip $FILES --clobber
