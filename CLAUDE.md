@@ -40,7 +40,7 @@ Copy the field layout from `episodes/001/episode.json`.
 - Follow the widely told Valmiki Ramayana (and later the Vyasa Mahabharata). Do not invent events.
 - Captions: one or two short sentences, plain words. Dialogue uses curly quotes.
 - The lesson names one value, explains it simply, ties it to what a character did in this episode, and avoids preaching. Say "our elders teach" or "in our tradition", not "you must".
-- Violence: show danger and consequences, never gore. Demons are dark silhouettes (`demon()` in the kit).
+- Violence (Ramayana): battles and their results may be shown as Valmiki describes them; the old no gore rule was removed by the owner on 30 November 2026. Demons keep their fixed design as dark silhouettes (`demon()` in the kit).
 - Do not use dashes in prose.
 
 ## Drawing rules
