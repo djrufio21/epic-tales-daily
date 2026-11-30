@@ -30,7 +30,11 @@ jobs:
       - name: Skip if already built
         id: skip
         run: |
-          if gh release view "long-${{ steps.req.outputs.first }}-${{ steps.req.outputs.last }}" >/dev/null 2>&1; then echo "skip=yes" >> "$GITHUB_OUTPUT"; else echo "skip=no" >> "$GITHUB_OUTPUT"; fi
+          TAG="long-${{ steps.req.outputs.first }}-${{ steps.req.outputs.last }}"
+          REBUILD=$(python -c "import json;print(str(json.load(open('longform/request.json')).get('rebuild', False)).lower())")
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            if [ "$REBUILD" = "true" ]; then gh release delete "$TAG" --yes --cleanup-tag; echo "skip=no" >> "$GITHUB_OUTPUT"; else echo "skip=yes" >> "$GITHUB_OUTPUT"; fi
+          else echo "skip=no" >> "$GITHUB_OUTPUT"; fi
       - name: Install tools
         if: steps.skip.outputs.skip == 'no'
         run: |
