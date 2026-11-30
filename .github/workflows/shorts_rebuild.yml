@@ -1,0 +1,58 @@
+name: Rebuild Shorts
+# Rebuilds already made Shorts in parallel, for example after episodes are redrawn.
+# Edit shorts_rebuild.json ({"episodes": ["001", "002"]}) and push. Each old release short-NNN
+# is replaced by the new video. Never uploads to YouTube and never commits.
+on:
+  push:
+    branches: [main]
+    paths: ["shorts_rebuild.json"]
+permissions:
+  contents: write
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      eps: ${{ steps.r.outputs.eps }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "eps=$(python -c "import json;print(json.dumps(json.load(open('shorts_rebuild.json'))['episodes']))")" >> "$GITHUB_OUTPUT"
+  short:
+    needs: list
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        ep: ${{ fromJson(needs.list.outputs.eps) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-inter fonts-dejavu-core librsvg2-bin
+          pip install -q kokoro-onnx soundfile pillow numpy rembg onnxruntime opencv-python-headless
+      - uses: actions/cache@v4
+        with:
+          path: .kokoro
+          key: kokoro-v1.0-int8
+      - name: Unlock music
+        env:
+          MUSIC_KEY: ${{ secrets.MUSIC_KEY }}
+        run: |
+          if [ -n "$MUSIC_KEY" ]; then
+            for f in music/*.mp3.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}" -pass env:MUSIC_KEY || rm -f "${f%.enc}"; done
+          fi
+      - name: Build Short
+        run: python tools/short.py ${{ matrix.ep }} shorts
+      - name: Replace the release
+        run: |
+          EP=${{ matrix.ep }}
+          python - <<PY > notes.md
+          import json; m = json.load(open("shorts/$EP.json"))
+          print("**Title** (copy into YouTube)\n\n" + m["title"] + "\n\n**Description**\n\n" + m["description"])
+          PY
+          gh release delete "short-$EP" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "short-$EP" "shorts/$EP.mp4" "shorts/$EP.json" \
+            --title "Short $EP: $(python -c "import json;print(json.load(open('shorts/$EP.json'))['title'])")" \
+            --notes-file notes.md
