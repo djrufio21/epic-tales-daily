@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "DASHARATHA"
+      ],
+      "prompt": "A wide, beautiful view of the golden city of Ayodhya at sunrise on the banks of the river Sarayu: golden palaces, temples with saffron flags, gardens and boats on the shining river. King Dasharatha stands small on a palace terrace looking out over his city."
+    },
+    {
+      "chars": [
+        "DASHARATHA"
+      ],
+      "prompt": "King Dasharatha sits on his golden throne in a grand royal court of Ayodhya, brave and fair, while happy people, ministers and farmers bring gifts of grain and fruit and bow to him. Bright, prosperous, joyful mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA"
+      ],
+      "prompt": "Evening in a quiet palace garden. King Dasharatha sits alone on a stone bench, looking sadly at an empty golden cradle, longing for a child. Soft dusk light, gentle sad mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VASISHTHA"
+      ],
+      "prompt": "In a peaceful palace hall, the old sage Vasishtha with his staff places a comforting hand on the shoulder of King Dasharatha and gently advises him to hold a sacred fire ceremony. Warm hopeful light."
+    },
+    {
+      "chars": [
+        "YAJNA_PURUSHA",
+        "DASHARATHA",
+        "VASISHTHA"
+      ],
+      "prompt": "A great sacred yajna fire blazes in a square brick altar under a decorated pavilion. From the flames rises the tall shining divine messenger, holding out a golden bowl of blessed sweet rice payasam. King Dasharatha receives it with folded hands in awe; sage Vasishtha watches with joy. Golden glowing light."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA",
+        "KAIKEYI",
+        "SUMITRA"
+      ],
+      "prompt": "In the royal palace, King Dasharatha joyfully shares the golden bowl of blessed sweet rice with his three queens, Kausalya, Kaikeyi and Sumitra, who receive it with folded hands and happy faces."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA",
+        "KAIKEYI",
+        "SUMITRA"
+      ],
+      "prompt": "A joyful palace celebration: the three queens Kausalya, Kaikeyi and Sumitra each gently hold newborn baby princes wrapped in soft silk (four babies in all; one baby has sky blue skin), and King Dasharatha beams with joy. Flower garlands, oil lamps and falling petals; all of Ayodhya rejoices."
+    }
+  ]
+}

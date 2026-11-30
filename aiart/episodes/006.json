@@ -1,0 +1,61 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "At the entrance of the peaceful hermitage Siddhashrama, the sage Vishvamitra tells the princes its sacred story; above them in a soft cloud, a gentle vision of Lord Vishnu as Vamana, a small radiant boy sage with an umbrella, doing tapas."
+    },
+    {
+      "chars": [
+        "HERMIT",
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Joyful hermit sages of Siddhashrama welcome Vishvamitra and the princes. Vishvamitra sits before a square brick sacred fire altar, lighting the yajna fire, his finger to his lips for his vow of silence."
+    },
+    {
+      "chars": [
+        "HERMIT",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Two old hermit sages explain to Rama and Lakshmana that their teacher will not speak until the yajna is done, asking them to guard it for six days and nights. The princes nod with determination."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Night in the forest hermitage under the stars: Rama and Lakshmana stand guard with bows ready on either side of the glowing yajna fire, watching the dark forest all around, wide awake."
+    },
+    {
+      "chars": [
+        "MARICHA",
+        "SUBAHU",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The sacred fire blazes up high. The sky turns dark as the rakshasas Maricha and Subahu swoop down from the clouds with a shadowy demon army behind them. Rama and Lakshmana raise their bows. Exciting, scary for children, no blood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "MARICHA"
+      ],
+      "prompt": "Rama shoots the glowing Manava astra, and its great beam of light carries the demon Maricha far away across the sky, tumbling toward a distant ocean on the horizon. No blood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "HERMIT",
+        "VISHVAMITRA"
+      ],
+      "prompt": "Victory at dawn: the remaining shadowy demons are blown away by a swirling wind far into the sky, and the yajna is complete. The hermit sages and Vishvamitra praise the brave princes, who bow humbly. Golden morning light, flowers falling."
+    }
+  ]
+}

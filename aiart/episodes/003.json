@@ -1,0 +1,56 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "DASHARATHA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "In the royal court, King Dasharatha bows low with folded hands before the sage Vishvamitra, welcoming him with honour and offering him water and a seat."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "King Dasharatha, smiling warmly, raises his hand as he promises the sage Vishvamitra anything he asks. Vishvamitra listens, seated on an honoured seat in the court."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "DASHARATHA"
+      ],
+      "prompt": "Vishvamitra speaks seriously to the king. Above them a cloud like thought bubble shows dark shadowy demons with red eyes troubling a sacred fire ceremony in a forest hermitage."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "King Dasharatha is shocked and sad, hands on his chest, pleading with the sage Vishvamitra not to take his young son; behind him stands his army of soldiers ready to go instead."
+    },
+    {
+      "chars": [
+        "VASISHTHA",
+        "DASHARATHA"
+      ],
+      "prompt": "The wise old sage Vasishtha gently places his hand on King Dasharatha's shoulder and speaks calmly, reminding him that a king must keep his word. Soft warm light."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "RAMA",
+        "LAKSHMANA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "King Dasharatha lovingly blesses his sons Rama and Lakshmana, his hands on their heads, as they bow; then he places them in the care of the sage Vishvamitra, who stands beside them."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Seen from behind and the side, the two young princes Rama and Lakshmana, bows on their shoulders, follow the sage Vishvamitra out of the city gate of Ayodhya along a road into green countryside at sunrise, beginning their adventure."
+    }
+  ]
+}

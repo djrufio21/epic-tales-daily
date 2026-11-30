@@ -1,0 +1,59 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "On the grassy bank of the Sarayu river at dawn, the sage Vishvamitra teaches the princes Rama and Lakshmana the sacred mantras Bala and Atibala; the princes sit with folded hands, a soft golden glow around them."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The sage and the two princes cross the wide river Ganga in a small wooden boat rowed by a boatman. Ahead looms a dark, gloomy forest, and a great roar echoes over the water, shown by ripples and startled birds flying away."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "At the edge of a dried up, empty forest with bare trees and abandoned huts, the sage Vishvamitra points and explains that the rakshasi Tataka lives here; the princes listen seriously. In the shadows, a faint huge silhouette of Tataka with glowing red eyes."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA"
+      ],
+      "prompt": "The sage Vishvamitra speaks firmly to Rama about a prince's duty to protect the helpless. Rama pauses thoughtfully, hand on his bow, torn but listening respectfully."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "Rama bows to the sage, then stands tall and twangs his bowstring with a mighty sound, shown by bright sound waves rippling through the dark forest. Lakshmana stands ready beside him."
+    },
+    {
+      "chars": [
+        "TATAKA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The huge shadowy rakshasi Tataka rushes out of the forest in a storm of dust, hurling big rocks. Rama shoots glowing arrows that knock the rocks aside, and his one true arrow strikes; Tataka is falling backwards, defeated. Action scene for children, no blood."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The forest is calm and bright again, with green leaves and flowers. Flowers fall from the sky as the gods rejoice. The sage Vishvamitra joyfully blesses Rama with a raised hand; at the side, a small campfire where the princes will rest for the night."
+    }
+  ]
+}

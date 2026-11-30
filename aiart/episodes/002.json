@@ -1,0 +1,63 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "CHILD_RAMA",
+        "CHILD_LAKSHMANA",
+        "CHILD_BHARATA",
+        "CHILD_SHATRUGHNA"
+      ],
+      "prompt": "The four young princes Rama, Lakshmana, Bharata and Shatrughna play happily together in a beautiful palace garden with flowers, a lotus pond and peacocks."
+    },
+    {
+      "chars": [
+        "CHILD_RAMA",
+        "CHILD_LAKSHMANA",
+        "CHILD_BHARATA",
+        "CHILD_SHATRUGHNA"
+      ],
+      "prompt": "The four young princes walk together along a palace path: Lakshmana walks close beside Rama like his shadow, and Shatrughna walks close beside Bharata. Loving brotherly mood."
+    },
+    {
+      "chars": [
+        "VASISHTHA",
+        "CHILD_RAMA",
+        "CHILD_LAKSHMANA",
+        "CHILD_BHARATA",
+        "CHILD_SHATRUGHNA"
+      ],
+      "prompt": "Morning in a peaceful gurukula under a big tree: the four young princes sit on mats with palm leaf books, listening with full attention to their guru, the old sage Vasishtha, who teaches the holy scriptures."
+    },
+    {
+      "chars": [
+        "CHILD_RAMA",
+        "CHILD_LAKSHMANA",
+        "CHILD_BHARATA",
+        "CHILD_SHATRUGHNA"
+      ],
+      "prompt": "Archery practice in a palace field: young Rama draws his small bow and his arrow hits the very centre of a target, while his brothers watch impressed. Rama stays modest and humble, not boasting."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA",
+        "CHILD_RAMA",
+        "CHILD_LAKSHMANA"
+      ],
+      "prompt": "In the palace, the young princes bow respectfully to touch the feet of their father King Dasharatha and mother Queen Kausalya, who bless them lovingly with raised hands. The other brothers and queens are softly in the background."
+    },
+    {
+      "chars": [
+        "CHILD_RAMA"
+      ],
+      "prompt": "In a busy Ayodhya street market, young Prince Rama kindly helps an old poor man pick up spilled fruit, while smiling townspeople, rich and poor, watch with love."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "DASHARATHA"
+      ],
+      "prompt": "The great royal sage Vishvamitra arrives at the tall gate of the Ayodhya palace, staff in hand, a powerful and serious figure. Guards bow, and King Dasharatha hurries out to greet him."
+    }
+  ]
+}

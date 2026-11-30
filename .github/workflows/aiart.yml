@@ -31,5 +31,5 @@ jobs:
           TAG="aiart-$EP"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "AI art test $EP" --notes "Test pictures only. Not published." --prerelease
           (cd out && zip -qr ../aiart.zip .)
-          FILES=$(ls out/*.png out/*.jpg out/log.txt 2>/dev/null)
+          FILES=$(ls out/*.png out/*.jpg out/log.txt out/sheets/* 2>/dev/null || true)
           gh release upload "$TAG" aiart.zip $FILES --clobber

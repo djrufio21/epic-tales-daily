@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA",
+        "HERMIT"
+      ],
+      "prompt": "The sage Vishvamitra and the princes walk with a group of hermit sages along a road, and arrive at the banks of the wide, holy, sparkling river Ganga at golden hour."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "On the riverbank of the Ganga, Rama and Lakshmana sit close to the sage Vishvamitra, listening carefully as he begins a story; the river sparkles behind them."
+    },
+    {
+      "chars": [
+        "SAGARA"
+      ],
+      "prompt": "Long ago: old King Sagara of Ayodhya stands at a great yajna beside an empty post where a sacred white horse was tied, looking alarmed. Behind him, many of his princely sons in grey blue clothes set out searching and digging deep into the earth."
+    },
+    {
+      "chars": [
+        "KAPILA"
+      ],
+      "prompt": "Deep under the earth in a vast cave, the calm sage Kapila sits in meditation with a white horse grazing nearby. Angry princes in grey blue clothes rush toward him; a flash of bright light bursts from the sage and the princes turn into grey ash, shown simply and gently for children, no injury."
+    },
+    {
+      "chars": [
+        "BHAGIRATHA",
+        "BRAHMA"
+      ],
+      "prompt": "King Bhagiratha stands on one leg in deep prayer with folded hands on a Himalayan mountain; before him, Lord Brahma appears on a pink lotus in the sky, granting his wish with a raised hand."
+    },
+    {
+      "chars": [
+        "SHIVA",
+        "GANGA",
+        "BHAGIRATHA"
+      ],
+      "prompt": "On a great Himalayan peak, Lord Shiva stands calmly with his trident as the goddess Ganga pours down from the sky as a mighty river and is caught in his matted hair, gently flowing out as a small stream. King Bhagiratha prays with folded hands nearby. Majestic and sacred."
+    },
+    {
+      "chars": [
+        "BHAGIRATHA",
+        "GANGA"
+      ],
+      "prompt": "King Bhagiratha rides his golden chariot across the plains, and the holy river Ganga follows behind him, with the goddess Ganga glowing in her waters. Ahead, glowing souls rise gently from a heap of grey ashes into the sky, set free. Joyful, sacred mood."
+    }
+  ]
+}

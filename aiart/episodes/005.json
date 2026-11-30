@@ -1,0 +1,54 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Early morning in a forest clearing. The sage Vishvamitra smiles warmly at Rama, his hand raised in blessing, telling him he will give him a great gift. Lakshmana watches."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA"
+      ],
+      "prompt": "Facing the rising sun in the east, the sage Vishvamitra chants sacred mantras with raised hands while Rama sits with folded hands; golden light and glowing divine weapons begin to appear in the air around them."
+    },
+    {
+      "chars": [
+        "RAMA"
+      ],
+      "prompt": "The divine astras appear before Rama as glowing, gentle, golden human like spirit figures with folded hands, each holding a shining weapon, floating in a circle of light around him. Rama looks at them in wonder."
+    },
+    {
+      "chars": [
+        "RAMA"
+      ],
+      "prompt": "Rama gently touches one of the glowing golden astra spirits with his fingertips as they bow to him; the light flows softly into him. Calm, sacred mood."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA"
+      ],
+      "prompt": "Rama, with folded hands, respectfully asks the sage Vishvamitra a question; the pleased sage smiles and raises one hand to teach him, with a soft glow between them."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Rama bows deeply before his great teacher Vishvamitra with folded hands, full of thanks; Lakshmana bows too. Warm golden morning light."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The sage and the two princes walk along a forest path; Rama points ahead to a peaceful grove with small thatched hermitage huts at the foot of a green hill."
+    }
+  ]
+}
