@@ -50,6 +50,7 @@ Copy the field layout from `episodes/001/episode.json`.
 - Each episode's scene prompts live in `aiart/episodes/NNN.json`: 7 entries, each with `chars` (names from `aiart/characters.json`) and a `prompt` describing that caption's moment. Name every person in the scene in `chars` so their reference sheet is sent with it.
 - Characters are fixed: their written description in `aiart/characters.json` and their reference sheet in `aiart/sheets/NAME.jpg`. Never change an existing one. For a new character, add a description and make only that sheet (`"sheets": ["NAME"]`), then commit the sheet.
 - Check every picture for: the same face, skin, crown and clothes as the sheet; the right number of people; no extra limbs or broken hands; no text in the picture; respectful look for deities and sages; the violence rule above. Redo a bad picture by pushing a request with `"scenes": [N]` (about 7 cents each). Keep the cost low: Raj pays for every picture, about $15 a month in total.
+- Track every run's cost: after downloading a run's log.txt, `python tools/spend.py add NNN log.txt "note"` adds it to `aiart/ledger.csv` and prints what is left of Raj's prepaid Google top ups (`aiart/balance.json`; add new top ups there). When it prints TOP UP NEEDED (under RM20 left), tell Raj.
 - Shorts and full-story videos animate AI scenes for free with `tools/aimotion.py` (people breathe, sway and drift against the background; thought bubbles float). Never use paid video models.
 
 ## Drawing rules (episodes 1 to 16, and any kit drawing)

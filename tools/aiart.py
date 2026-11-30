@@ -86,13 +86,14 @@ def main():
     models = image_models(); log("Image models available:", ", ".join(models))
     pro, fast = req.get("pro_model") or pick(models, "pro"), req.get("fast_model") or pick(models, "fast")
     log("Sheets model:", pro, "| Scenes model:", fast)
+    counts = {"sheets": 0, "scenes": 0}
     sheets_dir = out / "sheets"; sheets_dir.mkdir(exist_ok=True)
     want = list(cfg["characters"]) if req.get("sheets") == "all" else req.get("sheets", [])
     sheets = {}
     for name in want:
         log("Sheet", name)
         data, mime = generate(pro, f'{cfg["sheet"]} {cfg["characters"][name]} {cfg["style"]}', aspect="3:4")
-        if data: sheets[name] = save(data, mime, sheets_dir / name)
+        if data: sheets[name] = save(data, mime, sheets_dir / name); counts["sheets"] += 1
     # Sheets already in the repo are reused when a character was not redrawn.
     for p in (root / "aiart/sheets").glob("*.*"):
         sheets.setdefault(p.stem, p)
@@ -108,8 +109,9 @@ def main():
             who = " ".join(f"The character in reference image {k + 1} is {c.title()}: keep exactly the same face, skin colour, hair, crown and clothes." for k, c in enumerate(c for c in sc["chars"] if c in sheets))
             log(f"Scene {i}", sc["chars"])
             data, mime = generate(fast, f'{who} Scene: {sc["prompt"]} Landscape picture for a storybook, characters fully inside the frame with faces clearly visible. {cfg["style"]}', refs)
-            if data: made.append(save(data, mime, out / f"{i:02d}"))
+            if data: made.append(save(data, mime, out / f"{i:02d}")); counts["scenes"] += 1
         if made: contact(made, out / "scenes_contact.png", 4, [p.stem for p in made])
+    log(f"BILLED sheets={counts['sheets']} scenes={counts['scenes']}")  # read by tools/spend.py
     (out / "log.txt").write_text("\n".join(log_lines) + "\n")
 
 

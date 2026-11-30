@@ -1,0 +1,11 @@
+{
+  "note": "Raj prepays Google for the AI pictures. Add each top up here. tools/spend.py works out what is left.",
+  "topups": [
+    {"date": "2026-12-01", "rm": 80}
+  ],
+  "usd_per_sheet": 0.134,
+  "usd_per_scene": 0.067,
+  "rm_per_usd": 4.09,
+  "sst": 0.08,
+  "alert_below_rm": 20
+}
