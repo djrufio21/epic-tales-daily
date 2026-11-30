@@ -23,6 +23,7 @@ An episode always has:
    - `words`: 5 or 6 pairs of [word, short plain meaning] for "Words to know".
    - `questions`: 3 "Talk about it" questions. The first is the same as `question`.
 4. `next`: the title of the following episode.
+5. `moods`: 7 entries, one per scene, each one of `calm`, `happy`, `sad`, `dramatic`, `inspirational`. It picks the background music for that scene in the Shorts and full-story videos (see `tools/music.py`). Put it right after `captions`.
 
 Keep `lesson`, `question` and `card_lesson` as well: the closing card, the social pictures and the Shorts use them.
 
@@ -71,7 +72,7 @@ Copy the field layout from `episodes/001/episode.json`.
 
 ## YouTube Shorts
 
-- `tools/short.py NNN shorts` turns an episode into a 1080x1920 Short: title pop in, hook line, the 7 scenes ANIMATED (see `tools/animate.py`: people pop in, breathe, sway, blink and bounce for joy, trees sway, flames flicker, light pulses, flowers fall, birds fly, boats rock; plus a different camera move per scene (`CAMERA` in short.py), floating light specks and slide transitions) with captions that light up word by word as they are read, then the value card. `animate.py` only patches the kit while a Short renders, so blog pictures never change. Keep new kit motion small and respectful. Narration uses the free Kokoro voice (`af_heart`), with a quiet tanpura drone made in code.
+- `tools/short.py NNN shorts` turns an episode into a 1080x1920 Short: title pop in, hook line, the 7 scenes ANIMATED (see `tools/animate.py`: people pop in, breathe, sway, blink and bounce for joy, trees sway, flames flicker, light pulses, flowers fall, birds fly, boats rock; plus a different camera move per scene (`CAMERA` in short.py), floating light specks and slide transitions) with captions that light up word by word as they are read, then the value card. `animate.py` only patches the kit while a Short renders, so blog pictures never change. Keep new kit motion small and respectful. Narration uses the free Kokoro voice (`af_heart`). Under it plays real flute music chosen by each scene's mood (`tools/music.py`): five YouTube Audio Library tracks Raj picked on 1 December 2026, attribution not required, kept encrypted in `music/*.mp3.enc` because the repo is public and unlocked in the workflows with the `MUSIC_KEY` secret. Never commit the plain mp3 files. Without the key, the quiet tanpura drone made in code plays instead.
 - Each Short opens (spoken and in the description) with a one line hook from `tools/short_hooks.json`, and its title leads with the searchable name of the event or character from `tools/short_titles.json` (for example "Sita Swayamvar: Rama and Sita"; check demand with vidIQ keyword research when unsure). Add both for each new episode. Titles always keep "Ramayana for Kids Ep N" because the posting task finds episodes by it.
 - Every Short ends with a spoken "Next, episode N: title. Follow, so you don't miss it!"
 - Indian and Sanskrit words are spoken from the Indian (Sanskrit form) sounds in `tools/pronounce.py`. When an episode introduces a new name or Sanskrit word, add it there in the same commit. Screen text keeps the normal spelling.
