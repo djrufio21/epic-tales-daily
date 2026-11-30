@@ -22,6 +22,7 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from pronounce import to_phonemes
 import animate
+import music
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BLOG = "epictalesdaily.blogspot.com"
@@ -343,7 +344,13 @@ def build(num, out_dir):
 
     voice = np.concatenate(clips)
     seconds = len(voice) / SR
-    mix = voice + tanpura(len(voice))
+    if music.available():  # real flute music by mood (tools/music.py), else the tanpura
+        moods = ep.get("moods") or []
+        segs = [(moods[i] if i < len(moods) else "calm", len(c)) for i, c in enumerate(clips[:7])]
+        segs += [("inspirational", len(c)) for c in clips[7:]]
+        mix = voice + music.bed(segs, voice)
+    else:
+        mix = voice + tanpura(len(voice))
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     wav = out_dir / f"{num}.wav"
     sf.write(wav, mix, SR)

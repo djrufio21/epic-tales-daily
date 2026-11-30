@@ -2,3 +2,4 @@ __pycache__/
 .kokoro/
 shorts/
 .cache/
+music/*.mp3

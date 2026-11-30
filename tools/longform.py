@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import short
 import animate
+import music
 from short import (BG, GOLD, CREAM, SR, FPS, BLOG, font, wrap, narrate, tanpura,
                    word_times, camera, motes, models, SAID, NOW_C, LATER)
 
@@ -149,7 +150,18 @@ def build(first, last, name, part, out_dir):
     clips = [np.concatenate([s[2], pause]) for s in segs]
     clips[-1] = np.concatenate([clips[-1], np.zeros(int(SR * 1.5), np.float32)])
     voice = np.concatenate(clips)
-    mix = voice + tanpura(len(voice))
+    if music.available():  # each scene's mood from its episode; cards are calm, value cards inspirational
+        segs_m = []
+        for sg, c in zip(segs, clips):
+            if sg[0] == "scene":
+                e, i = sg[1][0], sg[1][3]
+                mood = (e.get("moods") or [])[i] if i < len(e.get("moods") or []) else "calm"
+            else:
+                mood = "inspirational" if sg[0] == "value" else "calm"
+            segs_m.append((mood, len(c)))
+        mix = voice + music.bed(segs_m, voice)
+    else:
+        mix = voice + tanpura(len(voice))
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     tag = f"long-{first}-{last}"
     wav = out_dir / f"{tag}.wav"

@@ -42,6 +42,14 @@ jobs:
         with:
           path: .kokoro
           key: kokoro-v1.0-int8
+      - name: Unlock music (YouTube Audio Library tracks, kept encrypted because the repo is public)
+        if: steps.skip.outputs.skip == 'no'
+        env:
+          MUSIC_KEY: ${{ secrets.MUSIC_KEY }}
+        run: |
+          if [ -n "$MUSIC_KEY" ]; then
+            for f in music/*.mp3.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}" -pass env:MUSIC_KEY || rm -f "${f%.enc}"; done
+          else echo "No MUSIC_KEY secret: using the tanpura only"; fi
       - name: Build video
         if: steps.skip.outputs.skip == 'no'
         run: python tools/longform.py "${{ steps.req.outputs.first }}" "${{ steps.req.outputs.last }}" "${{ steps.req.outputs.name }}" "${{ steps.req.outputs.part }}" longform/out
