@@ -100,8 +100,10 @@ def main():
     ep = req.get("episode")
     if ep:
         scenes = json.loads((root / f"aiart/episodes/{ep}.json").read_text())["scenes"]
-        made = []
+        made, only = [], req.get("scenes")  # e.g. [7] to redo one picture
         for i, sc in enumerate(scenes, 1):
+            if only and i not in only:
+                continue
             refs = [sheets[c] for c in sc["chars"] if c in sheets]
             who = " ".join(f"The character in reference image {k + 1} is {c.title()}: keep exactly the same face, skin colour, hair, crown and clothes." for k, c in enumerate(c for c in sc["chars"] if c in sheets))
             log(f"Scene {i}", sc["chars"])

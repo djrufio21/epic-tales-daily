@@ -1,11 +1,58 @@
 {
   "scenes": [
-    {"chars": ["DASHARATHA", "PRATIHARI"], "prompt": "Evening inside Queen Kaikeyi's palace in ancient Ayodhya: arched window showing a night sky with a crescent moon, red curtains, oil lamps. King Dasharatha has just walked in happily with open arms, smiling, but the queen's room is empty. The palace doorkeeper woman, holding her staff, bows slightly and points toward a far doorway, telling him the queen has gone to the room of anger."},
-    {"chars": ["DASHARATHA", "KAIKEYI"], "prompt": "The krodhagara, a bare dim room of sorrow in the palace at night, plain brown walls, no carpet, a small barred window with stars. Queen Kaikeyi lies on the bare floor, upset, her jewels and necklace scattered beside her. King Dasharatha kneels gently beside her, worried and caring, reaching out a hand to comfort her."},
-    {"chars": ["DASHARATHA", "KAIKEYI", "RAMA"], "prompt": "The same bare room of sorrow at night. Queen Kaikeyi now sits up, looking at the king with a determined face. King Dasharatha, smiling with love, raises his right hand to make a solemn oath. Above him, a soft golden thought bubble shows the face and figure of Prince Rama, whom he swears by."},
-    {"chars": ["DASHARATHA", "KAIKEYI"], "prompt": "The same bare room of sorrow at night. Queen Kaikeyi stands and raises both arms, calling on the heavens to witness the king's promise. Through the open window and above them, a glowing sun, a pale moon and stars appear in the sky as solemn witnesses. King Dasharatha stands listening, palms joined, still trusting and calm."},
-    {"chars": ["DASHARATHA", "KAIKEYI", "BHARATA", "RAMA"], "prompt": "The same bare room of sorrow at night. Queen Kaikeyi points firmly as she states her two wishes. Two soft thought bubbles float above her: in the left one, Prince Bharata sits on the golden throne of Ayodhya; in the right one, Prince Rama walks alone into a deep green forest, dressed simply like a hermit. King Dasharatha stands shocked and heartbroken, hand on his chest."},
-    {"chars": ["DASHARATHA", "KAIKEYI"], "prompt": "The same bare room of sorrow late at night, moonlight through the window. King Dasharatha has sunk to the floor in grief, his crown slipping, one hand reaching out as he pleads. Queen Kaikeyi stands with her back half turned and arms folded, unmoved. Sad, quiet mood, no violence."},
-    {"chars": ["DASHARATHA", "KAIKEYI", "SUMANTRA", "VASISHTHA"], "prompt": "Dawn light inside the royal palace chamber of Ayodhya, golden morning light through a tall arched window, red curtains. King Dasharatha sits on a cushioned seat, exhausted and heartbroken, head bowed. Queen Kaikeyi stands and points toward the door, giving an order. The old minister Sumantra bows respectfully, ready to go and fetch Rama. In the doorway behind, the old sage Vasishtha arrives holding his staff, looking concerned."}
+    {
+      "chars": [
+        "DASHARATHA",
+        "PRATIHARI"
+      ],
+      "prompt": "Evening inside Queen Kaikeyi's palace in ancient Ayodhya: arched window showing a night sky with a crescent moon, red curtains, oil lamps. King Dasharatha has just walked in happily with open arms, smiling, but the queen's room is empty. The palace doorkeeper woman, holding her staff, bows slightly and points toward a far doorway, telling him the queen has gone to the room of anger."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI"
+      ],
+      "prompt": "The krodhagara, a bare dim room of sorrow in the palace at night, plain brown walls, no carpet, a small barred window with stars. Queen Kaikeyi lies on the bare floor, upset, her jewels and necklace scattered beside her. King Dasharatha kneels gently beside her, worried and caring, reaching out a hand to comfort her."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI",
+        "RAMA"
+      ],
+      "prompt": "The same bare room of sorrow at night. Queen Kaikeyi now sits up, looking at the king with a determined face. King Dasharatha, smiling with love, raises his right hand to make a solemn oath. Above him, a soft golden thought bubble shows the face and figure of Prince Rama, whom he swears by."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI"
+      ],
+      "prompt": "The same bare room of sorrow at night. Queen Kaikeyi stands and raises both arms, calling on the heavens to witness the king's promise. Through the open window and above them, a glowing sun, a pale moon and stars appear in the sky as solemn witnesses. King Dasharatha stands listening, palms joined, still trusting and calm."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI",
+        "BHARATA",
+        "RAMA"
+      ],
+      "prompt": "The same bare room of sorrow at night. Queen Kaikeyi points firmly as she states her two wishes. Two soft thought bubbles float above her: in the left one, Prince Bharata sits on the golden throne of Ayodhya; in the right one, Prince Rama walks alone into a deep green forest, dressed simply like a hermit. King Dasharatha stands shocked and heartbroken, hand on his chest."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI"
+      ],
+      "prompt": "The same bare room of sorrow late at night, moonlight through the window. King Dasharatha has sunk to the floor in grief, his crown slipping, one hand reaching out as he pleads. Queen Kaikeyi stands with her back half turned and arms folded, unmoved. Sad, quiet mood, no violence."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAIKEYI",
+        "SUMANTRA",
+        "VASISHTHA"
+      ],
+      "prompt": "Dawn light inside the royal palace chamber of Ayodhya, golden morning light through a tall arched window, red curtains. King Dasharatha, wearing his full royal blue robe with gold borders and golden crown exactly as in his reference picture (blue from shoulders to feet, not yellow), sits on a cushioned seat, exhausted and heartbroken, head bowed. Queen Kaikeyi stands and points toward the door, giving an order. The old minister Sumantra bows respectfully, ready to go and fetch Rama. In the doorway behind, the old sage Vasishtha arrives holding his staff, looking concerned."
+    }
   ]
 }
