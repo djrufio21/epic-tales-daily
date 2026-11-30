@@ -8,7 +8,7 @@ The owner approved the format on 17 November 2026 and the longer written format 
 Each episode lives in `episodes/NNN/` (three digits) and has two source files:
 
 - `episode.json`: the words.
-- `scenes.py`: the pictures, drawn only with the kit in `tools/epic.py`.
+- `scenes.py`: the pictures. From episode 17 on (owner's choice, 30 November 2026) it is just `from epic import *` and `SCENES=ai_scenes(__file__)`, which loads the AI illustrations in `episodes/NNN/ai/01.jpg` to `07.jpg` (see "AI illustrations" below). Episodes 1 to 16 stay drawn with the kit in `tools/epic.py`.
 
 `python tools/build.py NNN /tmp/preview.png` renders everything and writes a preview sheet.
 
@@ -43,7 +43,15 @@ Copy the field layout from `episodes/001/episode.json`.
 - Violence (Ramayana): battles may be shown fully as Valmiki describes them, with arrows striking and demons falling or defeated, but no blood and no cut off body parts (owner's choice, 30 November 2026). Demons keep their fixed design as dark silhouettes (`demon()` in the kit).
 - Do not use dashes in prose.
 
-## Drawing rules
+## AI illustrations (episode 17 onward)
+
+- Pictures are made with Google's Gemini image models (Nano Banana) by `tools/aiart.py`, run on GitHub by `.github/workflows/aiart.yml` with the `GEMINI_API_KEY` secret. Edit `aiart/request.json` (episode, which `scenes` to make, `sheets`) and push; the pictures are attached to a release named `aiart-NNN`. Download them with `gh api` (release assets), look at every one, and copy the good ones into `episodes/NNN/ai/`.
+- Each episode's scene prompts live in `aiart/episodes/NNN.json`: 7 entries, each with `chars` (names from `aiart/characters.json`) and a `prompt` describing that caption's moment. Name every person in the scene in `chars` so their reference sheet is sent with it.
+- Characters are fixed: their written description in `aiart/characters.json` and their reference sheet in `aiart/sheets/NAME.jpg`. Never change an existing one. For a new character, add a description and make only that sheet (`"sheets": ["NAME"]`), then commit the sheet.
+- Check every picture for: the same face, skin, crown and clothes as the sheet; the right number of people; no extra limbs or broken hands; no text in the picture; respectful look for deities and sages; the violence rule above. Redo a bad picture by pushing a request with `"scenes": [N]` (about 7 cents each). Keep the cost low: Raj pays for every picture, about $15 a month in total.
+- Shorts and full-story videos animate AI scenes for free with `tools/aimotion.py` (people breathe, sway and drift against the background; thought bubbles float). Never use paid video models.
+
+## Drawing rules (episodes 1 to 16, and any kit drawing)
 
 - Use only `tools/epic.py`. Add new props or backdrops to the kit, never one-off styles in a scene file.
 - Character designs are fixed constants in the kit (KING, SAGE for Vasishtha, VISHVAMITRA, Q1 Kausalya green, Q2 Kaikeyi red, Q3 Sumitra yellow, RAMA blue skin and yellow robe, LAKSHMANA red, BHARATA green, SHATRUGHNA purple). Add new characters as new constants and reuse them forever.
