@@ -63,6 +63,8 @@ IPA = {
     "rishis": "ɾˈɪʃiːz", "brahmana": "bɾˈaːhməɳə", "brahmanas": "bɾˈaːhməɳəz", "tapas": "tˈʌpəs", "yajna": "jˈʌɡjə", "puja": "pˈuːʤaː",
     "yuvaraja": "jʊʋəɾˈaːʤə", "kusha": "kˈʊʃə", "vrata": "ʋɾˈʌtə", "Maryada": "mˈʌɾjaːdaː",
     "Purushottama": "pʊɾʊʃˈoːttəmə", "Rajya": "ɾˈaːʤjə", "Navami": "nˈʌʋəmiː",
+    "Pratijna": "pɾətˈɪɡjaː", "Pratihari": "pɾətiːhˈaːɾiː", "Vachana": "ʋˈʌʧənə", "Sakshi": "sˈaːkʃiː",
+    "Dandaka": "dˈʌɳɖəkə", "Valkala": "ʋˈʌlkələ", "Ikshvaku": "ɪkʃʋˈaːkʊ", "Raghu": "ɾˈʌɡʰʊ", "Harishchandra": "həɾɪʃʧˈʌndɾə", "Agni": "ˈʌɡnɪ",
     "Krodhagara": "kɾoːdʰˈaːɡaːɾə", "Vara": "ʋˈʌɾə", "asura": "ˈʌsʊɾə", "asuras": "ˈʌsʊɾəz", "ananda": "aːnˈʌndə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.

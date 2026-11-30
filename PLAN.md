@@ -25,8 +25,15 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 |---|---|---|---|
 | 15 | The King's Happy Plan | Sadachara (good conduct that wins hearts) | Done |
 | 16 | Manthara's Whisper | Viveka (thinking wisely before you act) | Done |
-| 17 | Kaikeyi's Two Wishes | Pratijna (keeping a promise, even when it hurts) | To draw |
+| 17 | Kaikeyi's Two Wishes | Pratijna (keeping a promise, even when it hurts) | Done |
 | 18 | Rama Accepts the Forest | Samata (staying steady in joy and sorrow) | To draw |
 | 19 | Sita and Lakshmana Choose to Go | Nishtha (loyal devotion) | To draw |
 | 20 | Goodbye to Ayodhya | Tyaga (letting go for the sake of others) | To draw |
 | 21 | Guha the Boatman Friend | Maitri (true friendship) | To draw |
+| 22 | Sage Bharadvaja at Prayag | Satsanga (seeking the company of the wise) | To draw |
+| 23 | A Home at Chitrakuta | Santosha (being content with little) | To draw |
+| 24 | Sumantra Returns Alone | Titiksha (bearing sorrow with patience) | To draw |
+| 25 | The King Remembers an Old Mistake | Pashchattapa (honest regret for a wrong) | To draw |
+| 26 | Bharata Comes Home | Nyaya (standing up for what is fair) | To draw |
+| 27 | Bharata Goes to the Forest | Bhakti (loving devotion) | To draw |
+| 28 | Rama's Sandals on the Throne | Dasya (ruling as a humble servant) | To draw |

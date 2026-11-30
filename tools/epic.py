@@ -677,6 +677,19 @@ def bg_anger_room():
     for fx in range(0,1000,125): g+=f'<line x1="{fx}" y1="640" x2="{fx-60}" y2="860" stroke="#3e2e21" stroke-width="3"/>'
     return g
 
+# ---- Added in Episode 17 ----
+# A pratihari, a woman who guards the door of a queen's palace in Ayodhya: dark brown robe with a peach drape. Draw her with staff() beside her.
+PRATIHARI=dict(robe="#6e2c00",drape="#e59866",trim="#f4d03f",skin="#c68642",female=True)
+def sun(x,y,r=60):
+    """A bright sun with a soft glow and short rays, for daylight or for calling the sun as a witness."""
+    g=f'<circle cx="{x}" cy="{y}" r="{r*2.2:.0f}" fill="url(#glow)"/>'
+    for k in range(12):
+        a=k*math.pi/6; g+=f'<line x1="{x+r*1.2*math.cos(a):.0f}" y1="{y+r*1.2*math.sin(a):.0f}" x2="{x+r*1.55*math.cos(a):.0f}" y2="{y+r*1.55*math.sin(a):.0f}" stroke="#f5b041" stroke-width="7" stroke-linecap="round"/>'
+    return g+f'<circle cx="{x}" cy="{y}" r="{r}" fill="#f9e79f" stroke="#f5b041" stroke-width="5"/>'
+def full_moon(x,y,r=46):
+    """A round pale moon with a soft glow. Unlike moon(), it looks right on any background."""
+    return f'<circle cx="{x}" cy="{y}" r="{r*1.9:.0f}" fill="url(#glow)" opacity="0.7"/><circle cx="{x}" cy="{y}" r="{r}" fill="#fdf2c4" stroke="#d5c4a1" stroke-width="3"/><circle cx="{x-r*0.3:.0f}" cy="{y-r*0.2:.0f}" r="{r*0.18:.0f}" fill="#efe1b0"/><circle cx="{x+r*0.25:.0f}" cy="{y+r*0.3:.0f}" r="{r*0.13:.0f}" fill="#efe1b0"/>'
+
 # ---- Card layouts. These define the look of the series. ----
 def blogcard(scene):
     """Picture only, for the blog. The caption is real text under the image."""
