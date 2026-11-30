@@ -98,19 +98,29 @@ def main():
     for p in (root / "aiart/sheets").glob("*.*"):
         sheets.setdefault(p.stem, p)
     if sheets: contact([sheets[n] for n in sheets], out / "sheets_contact.png", 5, list(sheets))
-    ep = req.get("episode")
-    if ep:
+    def run_episode(ep, only, dest):
         scenes = json.loads((root / f"aiart/episodes/{ep}.json").read_text())["scenes"]
-        made, only = [], req.get("scenes")  # e.g. [7] to redo one picture
+        made = []
         for i, sc in enumerate(scenes, 1):
             if only and i not in only:
                 continue
             refs = [sheets[c] for c in sc["chars"] if c in sheets]
             who = " ".join(f"The character in reference image {k + 1} is {c.title()}: keep exactly the same face, skin colour, hair, crown and clothes." for k, c in enumerate(c for c in sc["chars"] if c in sheets))
-            log(f"Scene {i}", sc["chars"])
+            log(f"Episode {ep} scene {i}", sc["chars"])
             data, mime = generate(fast, f'{who} Scene: {sc["prompt"]} Landscape picture for a storybook, characters fully inside the frame with faces clearly visible. {cfg["style"]}', refs)
-            if data: made.append(save(data, mime, out / f"{i:02d}")); counts["scenes"] += 1
-        if made: contact(made, out / "scenes_contact.png", 4, [p.stem for p in made])
+            if data: made.append(save(data, mime, dest / f"{i:02d}"))
+        if made: contact(made, dest / "scenes_contact.png", 4, [p.stem for p in made])
+        return len(made)
+
+    if req.get("batch"):  # several episodes in one run, each to out/eps/NNN with its own log
+        for job in req["batch"]:
+            ep = job["episode"]; dest = out / "eps" / ep; dest.mkdir(parents=True, exist_ok=True)
+            mark = len(log_lines)
+            n = run_episode(ep, job.get("scenes"), dest); counts["scenes"] += n
+            (dest / "log.txt").write_text("\n".join(log_lines[mark:] + [f"BILLED sheets=0 scenes={n}"]) + "\n")
+        counts["batch_scenes"] = counts.pop("scenes"); counts["scenes"] = 0  # billed in each episode's own log
+    elif req.get("episode"):
+        counts["scenes"] += run_episode(req["episode"], req.get("scenes"), out)
     log(f"BILLED sheets={counts['sheets']} scenes={counts['scenes']}")  # read by tools/spend.py
     (out / "log.txt").write_text("\n".join(log_lines) + "\n")
 

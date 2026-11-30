@@ -27,9 +27,15 @@ jobs:
       - name: Attach to release
         if: always()
         run: |
-          EP=$(python -c "import json;print(json.load(open('aiart/request.json')).get('episode') or 'sheets')")
+          EP=$(python -c "import json;r=json.load(open('aiart/request.json'));print('sheets' if r.get('batch') else (r.get('episode') or 'sheets'))")
           TAG="aiart-$EP"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "AI art test $EP" --notes "Test pictures only. Not published." --prerelease
           (cd out && zip -qr ../aiart.zip .)
           FILES=$(ls out/*.png out/*.jpg out/log.txt out/sheets/* 2>/dev/null || true)
           gh release upload "$TAG" aiart.zip $FILES --clobber
+          for D in out/eps/*/; do
+            [ -d "$D" ] || continue
+            T="aiart-$(basename $D)"
+            gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "AI art $(basename $D)" --notes "Test pictures only. Not published." --prerelease
+            gh release upload "$T" $(ls $D*) --clobber
+          done
