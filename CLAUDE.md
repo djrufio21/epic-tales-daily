@@ -66,6 +66,7 @@ Copy the field layout from `episodes/001/episode.json`.
 - `.github/workflows/publish.yml` runs every morning, with tries at 07:23, 08:41 and 10:17 Malaysia time, and posts at most one episode per day: it posts the lowest numbered episode not yet listed in `published.json`.
 - To publish now: run the workflow manually with the `update` box empty.
 - To refresh posts that are already live after changing their files: run the workflow with `update` set to the episode numbers, for example `002`, `002,005`, `001-012` or `all`.
+- Or, without the Actions page: set `update` in `refresh.json` (for example {"update": "008-016"}) and push; publish.yml refreshes those posts and never publishes a new one from a push.
 - Never edit `published.json` by hand.
 
 ## Story order

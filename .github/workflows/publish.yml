@@ -8,6 +8,10 @@ on:
     - cron: "23 23 * * *"
     - cron: "41 0 * * *"
     - cron: "17 2 * * *"
+  # Pushing refresh.json refreshes live posts (same as Run workflow with "update").
+  push:
+    branches: [main]
+    paths: [refresh.json]
   workflow_dispatch:
     inputs:
       update:
@@ -34,7 +38,13 @@ jobs:
           GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
           UPDATE_EPISODE: ${{ inputs.update }}
           EVENT_NAME: ${{ github.event_name }}
-        run: python tools/publish.py
+        run: |
+          if [ "$EVENT_NAME" = "push" ]; then
+            UPDATE_EPISODE=$(python -c "import json;print(json.load(open('refresh.json')).get('update','').strip())")
+            if [ -z "$UPDATE_EPISODE" ]; then echo "refresh.json has no update. Nothing to do."; exit 0; fi
+            export UPDATE_EPISODE
+          fi
+          python tools/publish.py
       - name: Record what was published
         if: steps.gate.outputs.ready == 'yes'
         run: |
