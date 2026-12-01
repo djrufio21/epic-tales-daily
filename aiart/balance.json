@@ -1,7 +1,15 @@
 {
   "note": "Raj prepays Google for the AI pictures. Add each top up here. tools/spend.py works out what is left.",
   "topups": [
-    {"date": "2026-12-01", "rm": 80}
+    {
+      "date": "2026-12-01",
+      "rm": 80
+    },
+    {
+      "date": "2026-12-02",
+      "rm": 97.29,
+      "note": "Top up; set so the tracker matches Google's shown balance of MYR 103.89 on 2 Dec 2026"
+    }
   ],
   "usd_per_sheet": 0.134,
   "usd_per_scene": 0.067,
