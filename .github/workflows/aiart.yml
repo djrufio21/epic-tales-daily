@@ -24,18 +24,28 @@ jobs:
       - run: pip install pillow
       - name: Make pictures
         run: python tools/aiart.py aiart/request.json out
+      # Safety copy first: whatever happens in the next step, the pictures Raj paid for are kept for 30 days.
+      - name: Keep a safety copy of every picture
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: aiart-${{ github.run_id }}
+          path: out/
+          retention-days: 30
+          if-no-files-found: ignore
       - name: Attach to release
         if: always()
         run: |
           EP=$(python -c "import json;r=json.load(open('aiart/request.json'));print('sheets' if r.get('batch') else (r.get('episode') or 'sheets'))")
-          TAG="aiart-$EP"
+          P=$(python -c "import json;print('aiart-dryrun-' if json.load(open('aiart/request.json')).get('dry_run') else 'aiart-')")
+          TAG="$P$EP"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "AI art test $EP" --notes "Test pictures only. Not published." --prerelease
           (cd out && zip -qr ../aiart.zip .)
           FILES=$(ls out/*.png out/*.jpg out/log.txt out/sheets/* 2>/dev/null || true)
-          gh release upload "$TAG" aiart.zip $FILES --clobber
+          gh release upload "$TAG" aiart.zip $FILES --clobber || echo "::error::Release upload failed. The pictures are in the safety copy (artifact aiart-${{ github.run_id }})."
           for D in out/eps/*/; do
             [ -d "$D" ] || continue
-            T="aiart-$(basename $D)"
+            T="$P$(basename $D)"
             gh release view "$T" >/dev/null 2>&1 || gh release create "$T" --title "AI art $(basename $D)" --notes "Test pictures only. Not published." --prerelease
             gh release upload "$T" $(ls $D*) --clobber
           done

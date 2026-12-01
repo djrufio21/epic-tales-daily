@@ -25,7 +25,12 @@ def call(method, path, body=None):
         return json.load(r)
 
 
+DRY_RUN = False
+
+
 def image_models():
+    if DRY_RUN:
+        return ["gemini-3-pro-image", "gemini-3.1-flash-image"]
     names, tok = [], ""
     while True:
         d = call("GET", "models?pageSize=200" + (f"&pageToken={tok}" if tok else ""))
@@ -47,6 +52,12 @@ def pick(models, kind):
 
 
 def generate(model, prompt, refs=(), aspect="5:4"):
+    if DRY_RUN:  # free test: a plain placeholder picture, nothing sent to Google
+        import io
+        from PIL import Image
+        w, h = (900, 1200) if aspect == "3:4" else (1152, 928)
+        buf = io.BytesIO(); Image.new("RGB", (w, h), "#d5c4a1").save(buf, "JPEG")
+        return buf.getvalue(), "image/jpeg"
     parts = [{"inline_data": {"mime_type": "image/png" if r.suffix == ".png" else "image/jpeg", "data": base64.b64encode(r.read_bytes()).decode()}} for r in refs]
     parts.append({"text": prompt})
     body = {"contents": [{"role": "user", "parts": parts}],
@@ -81,8 +92,11 @@ def contact(paths, out, cols, labels):
 
 
 def main():
+    global DRY_RUN
     req = json.loads(pathlib.Path(sys.argv[1]).read_text()); out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
     cfg = json.loads((root / "aiart/characters.json").read_text())
+    DRY_RUN = bool(req.get("dry_run"))
+    if DRY_RUN: log("DRY RUN: placeholder pictures only, nothing sent to Google, no cost")
     models = image_models(); log("Image models available:", ", ".join(models))
     pro, fast = req.get("pro_model") or pick(models, "pro"), req.get("fast_model") or pick(models, "fast")
     log("Sheets model:", pro, "| Scenes model:", fast)
@@ -117,10 +131,11 @@ def main():
             ep = job["episode"]; dest = out / "eps" / ep; dest.mkdir(parents=True, exist_ok=True)
             mark = len(log_lines)
             n = run_episode(ep, job.get("scenes"), dest); counts["scenes"] += n
-            (dest / "log.txt").write_text("\n".join(log_lines[mark:] + [f"BILLED sheets=0 scenes={n}"]) + "\n")
+            (dest / "log.txt").write_text("\n".join(log_lines[mark:] + [f"BILLED sheets=0 scenes={0 if DRY_RUN else n}"]) + "\n")
         counts["batch_scenes"] = counts.pop("scenes"); counts["scenes"] = 0  # billed in each episode's own log
     elif req.get("episode"):
         counts["scenes"] += run_episode(req["episode"], req.get("scenes"), out)
+    if DRY_RUN: counts = {"sheets": 0, "scenes": 0}
     log(f"BILLED sheets={counts['sheets']} scenes={counts['scenes']}")  # read by tools/spend.py
     (out / "log.txt").write_text("\n".join(log_lines) + "\n")
 
