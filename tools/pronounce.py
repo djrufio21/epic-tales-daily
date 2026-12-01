@@ -66,6 +66,9 @@ IPA = {
     "Pratijna": "pɾətˈɪɡjaː", "Pratihari": "pɾətiːhˈaːɾiː", "Vachana": "ʋˈʌʧənə", "Sakshi": "sˈaːkʃiː",
     "Dandaka": "dˈʌɳɖəkə", "Valkala": "ʋˈʌlkələ", "Ikshvaku": "ɪkʃʋˈaːkʊ", "Raghu": "ɾˈʌɡʰʊ", "Harishchandra": "həɾɪʃʧˈʌndɾə", "Agni": "ˈʌɡnɪ",
     "Krodhagara": "kɾoːdʰˈaːɡaːɾə", "Vara": "ʋˈʌɾə", "asura": "ˈʌsʊɾə", "asuras": "ˈʌsʊɾəz", "ananda": "aːnˈʌndə",
+    "Samata": "sˈʌmətaː", "Samatvam": "səmˈʌtʋəm", "Evam": "ˈeːʋəm", "astu": "ˈʌstʊ", "Chhatra": "ʧʰˈʌtɾə",
+    "Pradakshina": "pɾədˈʌkʂɪɳaː", "Jata": "ʤˈʌʈaː", "Svastyayana": "sʋəstjˈʌjənə", "Krishna": "kɾˈɪʂɳə", "Arjuna": "ˈʌɾʤʊnə",
+    "Bhagavad": "bʰˈʌɡəʋəd", "Gita": "ɡˈiːtaː", "uchyate": "ˈʊʧjəteː",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})

@@ -26,7 +26,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 15 | The King's Happy Plan | Sadachara (good conduct that wins hearts) | Done |
 | 16 | Manthara's Whisper | Viveka (thinking wisely before you act) | Done |
 | 17 | Kaikeyi's Two Wishes | Pratijna (keeping a promise, even when it hurts) | Done |
-| 18 | Rama Accepts the Forest | Samata (staying steady in joy and sorrow) | To draw |
+| 18 | Rama Accepts the Forest | Samata (staying steady in joy and sorrow) | Done |
 | 19 | Sita and Lakshmana Choose to Go | Nishtha (loyal devotion) | To draw |
 | 20 | Goodbye to Ayodhya | Tyaga (letting go for the sake of others) | To draw |
 | 21 | Guha the Boatman Friend | Maitri (true friendship) | To draw |
