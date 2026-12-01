@@ -7,8 +7,12 @@
     },
     {
       "date": "2026-12-02",
-      "rm": 97.29,
-      "note": "Top up; set so the tracker matches Google's shown balance of MYR 103.89 on 2 Dec 2026"
+      "rm": 100
+    },
+    {
+      "date": "2026-12-02",
+      "rm": -2.71,
+      "note": "Correction: Google showed MYR 103.89 after the RM100 top up, so real charges so far were RM2.71 more than estimated"
     }
   ],
   "usd_per_sheet": 0.134,
