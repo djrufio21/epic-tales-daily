@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "SUMANTRA"
+      ],
+      "prompt": "Bright festive morning on the royal road of ancient Ayodhya: white palaces with flags and flower garlands, a golden chariot drawn by two white horses. Old minister Sumantra drives the chariot. Prince Rama stands in the chariot smiling kindly and joining his palms to greet the people. Prince Lakshmana stands behind him holding a white royal umbrella over Rama. Small happy townspeople in the background wave and throw flower petals. Joyful mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "DASHARATHA",
+        "KAIKEYI"
+      ],
+      "prompt": "Morning inside Queen Kaikeyi's palace chamber in Ayodhya, red curtains, carved pillars, soft daylight. King Dasharatha sits on a cushioned royal seat, pale, tired and heartbroken, tears in his eyes, one hand weakly raised toward his son. Queen Kaikeyi stands beside the seat, stiff and serious. Prince Rama bows low in front of his father with joined palms, looking up at him with a worried, loving face. Sad, quiet mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "DASHARATHA",
+        "KAIKEYI"
+      ],
+      "prompt": "The same palace chamber of Queen Kaikeyi, red curtains and carved pillars. Prince Rama stands with joined palms, turning respectfully toward Queen Kaikeyi with a gentle, questioning face. Queen Kaikeyi, standing firm, speaks to him and holds up two fingers for the two boons. Behind them King Dasharatha sits slumped on his seat with his head in his hand, grieving. Serious, dramatic mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "KAIKEYI",
+        "DASHARATHA"
+      ],
+      "prompt": "The same palace chamber of Queen Kaikeyi, a soft beam of light falling on Prince Rama. Rama stands tall and calm, with a peaceful face and a gentle smile, one hand raised in a calm gesture of acceptance, the other on his chest, as he agrees to go to the forest. Queen Kaikeyi watches him, surprised. King Dasharatha sits on his seat in the background, weeping. Inspiring, serene mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "DASHARATHA",
+        "KAIKEYI",
+        "LAKSHMANA"
+      ],
+      "prompt": "The same palace chamber of Queen Kaikeyi. Prince Rama kneels and respectfully touches the feet of King Dasharatha, who sits grieving on his royal seat, a hand stretched toward his son. Queen Kaikeyi stands nearby. At the open doorway behind, Prince Lakshmana waits holding his bow, his face full of tears and anger, fists clenched. Sad, tender mood, no violence."
+    },
+    {
+      "chars": [
+        "KAUSALYA",
+        "RAMA"
+      ],
+      "prompt": "Queen Kausalya's peaceful prayer room in Ayodhya: a small sacred fire burning in a square brick altar, brass lamps, a plate of flowers and rice, morning light. Queen Kausalya has sunk down in sorrow beside the altar, her hand on her heart, tears on her cheeks. Prince Rama kneels beside her and gently lifts her up by the shoulders, his face calm, loving and kind. Sad, tender mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "KAUSALYA"
+      ],
+      "prompt": "Queen Kausalya's prayer room with the small sacred fire glowing in a brick altar and brass lamps. Prince Rama stands in the centre, calm and peaceful, bowing his head as Queen Kausalya, now standing, places her right hand on his head in blessing, her other hand holding a small brass plate with a lamp and flowers. Prince Lakshmana stands beside them, calmer now, his bow lowered, hand on his chest, listening to his brother. Warm golden, hopeful and inspiring mood."
+    }
+  ]
+}
