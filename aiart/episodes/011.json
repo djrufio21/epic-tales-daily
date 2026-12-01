@@ -1,0 +1,58 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "JANAKA",
+        "RAMA",
+        "SITA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "In the royal court of Mithila after the bow has broken: King Janaka stands with his arms open in great joy, announcing the wedding. Princess Sita stands shyly holding a flower garland, Prince Rama stands calmly, and the sage Vishvamitra smiles. Joyful mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "At the gates of Mithila: messengers in white and green turbans leap into swift chariots pulled by galloping horses and race out along the road toward Ayodhya, while King Janaka and the sage Vishvamitra watch and wave from the gate. Exciting, joyful mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA"
+      ],
+      "prompt": "In the royal court of Ayodhya: tired messengers in dusty white and green turbans bow before King Dasharatha on his golden throne and deliver the happy news; the king leans forward with delight. Bright, joyful mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VASISHTHA",
+        "SUMANTRA",
+        "HERMIT"
+      ],
+      "prompt": "King Dasharatha turns to his guru Vasishtha, another old sage and his ministers including old minister Sumantra, all smiling and nodding in agreement in the court of Ayodhya. Happy, warm mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VASISHTHA"
+      ],
+      "prompt": "Morning on a wide road: King Dasharatha rides in a golden royal chariot leading a long procession of soldiers, elephants and carts loaded with gifts toward Mithila; the sage Vasishtha travels ahead in his own chariot. Grand, festive journey mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "DASHARATHA"
+      ],
+      "prompt": "At the decorated gates of Mithila with flags and flower garlands: King Janaka comes out with open arms and embraces King Dasharatha warmly; both kings smile with joy. Warm welcoming mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "DASHARATHA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "In a lamp lit guest palace of Mithila in the evening: Prince Rama and Prince Lakshmana bow and touch the feet of King Dasharatha, who lifts them up with tears of joy; the sage Vishvamitra smiles behind them. Loving, happy mood."
+    }
+  ]
+}

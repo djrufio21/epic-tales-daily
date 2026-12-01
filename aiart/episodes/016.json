@@ -1,0 +1,52 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "MANTHARA"
+      ],
+      "prompt": "Manthara, the old maid, stands on the palace rooftop of Ayodhya looking out at flags and garlands all over the festive city, talking to a smiling palace nurse who points excitedly. Festive city in the background."
+    },
+    {
+      "chars": [
+        "MANTHARA",
+        "KAIKEYI"
+      ],
+      "prompt": "In Queen Kaikeyi's richly decorated chamber with red curtains: Manthara rushes in waving her hands, her face worried and sharp; Queen Kaikeyi lies resting on a cushioned couch, looking up surprised. Dramatic mood."
+    },
+    {
+      "chars": [
+        "KAIKEYI",
+        "MANTHARA"
+      ],
+      "prompt": "Queen Kaikeyi sits up smiling with joy and holds out a beautiful gold necklace as a gift to Manthara, who looks shocked and displeased. Bright chamber, happy queen."
+    },
+    {
+      "chars": [
+        "MANTHARA",
+        "KAIKEYI"
+      ],
+      "prompt": "Manthara angrily throws the gold necklace to the floor; Queen Kaikeyi, still calm, gestures gently as she speaks well of Rama. Tense, dramatic mood."
+    },
+    {
+      "chars": [
+        "MANTHARA",
+        "KAIKEYI"
+      ],
+      "prompt": "Manthara leans close and whispers into Queen Kaikeyi's ear; dark smoky wisps curl around the queen's head as her clear, loving face slowly grows clouded and doubtful. Dramatic, uneasy mood, storybook style."
+    },
+    {
+      "chars": [
+        "KAIKEYI",
+        "DASHARATHA"
+      ],
+      "prompt": "A memory scene: long ago on a battlefield of the devas and the asuras, young Queen Kaikeyi drives a chariot to carry the hurt King Dasharatha to safety; the king, grateful, raises two fingers to grant her two boons. Dramatic, brave mood, no blood."
+    },
+    {
+      "chars": [
+        "KAIKEYI",
+        "MANTHARA"
+      ],
+      "prompt": "A dim chamber, the room of anger: Queen Kaikeyi lies on the bare floor with her jewels thrown around her and her hair loose, her face angry and sad; Manthara stands in the doorway watching. Sad, heavy mood."
+    }
+  ]
+}

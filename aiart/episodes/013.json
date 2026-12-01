@@ -1,0 +1,56 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "JANAKA",
+        "DASHARATHA"
+      ],
+      "prompt": "At the gates of Mithila: the sage Vishvamitra raises his hand in blessing as he leaves toward distant northern snowy mountains; King Janaka gives gifts loaded on carts and elephants; King Dasharatha stands ready to depart with his family and army. Gentle farewell mood."
+    },
+    {
+      "chars": [
+        "VASISHTHA",
+        "DASHARATHA"
+      ],
+      "prompt": "On a forest road: the royal procession has stopped; birds circle and cry out in the sky, while gentle spotted deer walk calmly around King Dasharatha's chariot. The sage Vasishtha points to the deer and speaks reassuringly to the worried king. Uneasy but hopeful mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "A fierce wind storm on the road: trees bend and crash, dust hides the sun, the earth shakes; the soldiers of King Dasharatha's army shield their eyes; the king, Prince Rama and Prince Lakshmana stand in the swirling dust. Dramatic, stormy mood."
+    },
+    {
+      "chars": [
+        "PARASHURAMA",
+        "VASISHTHA"
+      ],
+      "prompt": "Out of the dust and darkness strides Parashurama, the fierce warrior sage, blazing with a fiery glow, his axe on his shoulder and a mighty bow in his hand; the sage Vasishtha steps forward and offers him water from a pot with joined palms. Dramatic, powerful mood."
+    },
+    {
+      "chars": [
+        "PARASHURAMA",
+        "RAMA",
+        "DASHARATHA"
+      ],
+      "prompt": "Parashurama holds out a huge shining bow of Lord Vishnu toward Prince Rama, challenging him with a fierce face; King Dasharatha kneels nearby with joined palms, pleading for his son. Prince Rama stands calm and respectful. Tense, dramatic mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "PARASHURAMA"
+      ],
+      "prompt": "Prince Rama takes the great bow of Vishnu and strings it with ease, standing calm and radiant with a soft blue divine glow; Parashurama watches, surprised. Heroic, inspiring mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "PARASHURAMA"
+      ],
+      "prompt": "Prince Rama draws a glowing arrow on the great bow and releases it into the sky; Parashurama bows with joined palms, realising that Rama is Lord Vishnu, then turns to walk away toward a tall mountain. Light breaks through the clouds. Awe filled, reverent mood."
+    }
+  ]
+}

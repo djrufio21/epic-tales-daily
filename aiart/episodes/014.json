@@ -1,0 +1,61 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA"
+      ],
+      "prompt": "On the bank of a great lake: Prince Rama respectfully offers the shining bow of Lord Vishnu to the waters, where a glowing blue figure of the water lord rises from the waves to receive it; the dark clouds part and bright sky appears. Peaceful, uplifting mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "RAMA"
+      ],
+      "prompt": "On the road with the royal procession: King Dasharatha hugs Prince Rama close with tears of joy, while the family and army prepare to travel on toward Ayodhya. Loving, emotional mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "DASHARATHA"
+      ],
+      "prompt": "The streets of Ayodhya decorated for a festival: flags on every roof, flower garlands, rangoli on the ground, musicians with drums and trumpets, people cheering and throwing petals as the royal chariots with King Dasharatha, Rama and Sita roll in. Festive, joyful mood."
+    },
+    {
+      "chars": [
+        "KAUSALYA",
+        "SUMITRA",
+        "KAIKEYI",
+        "SITA",
+        "URMILA",
+        "MANDAVI",
+        "SHRUTAKIRTI"
+      ],
+      "prompt": "Inside the queens' palace of Ayodhya: Queen Kausalya, Queen Sumitra and Queen Kaikeyi welcome the four new brides, Sita, Urmila, Mandavi and Shrutakirti, who bow to them; the queens bless them with lamps and flowers. Warm family mood."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "SHATRUGHNA",
+        "DASHARATHA"
+      ],
+      "prompt": "In the palace courtyard: Prince Bharata and Prince Shatrughna bow to King Dasharatha before leaving, while their uncle, a tall prince of Kekaya in a red turban, waits beside a chariot ready for the journey. Gentle farewell mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "DASHARATHA",
+        "KAUSALYA",
+        "VASISHTHA"
+      ],
+      "prompt": "Inside the palace of Ayodhya: Prince Rama serves his father King Dasharatha with love, offering him a cup, while Queen Kausalya and the sage Vasishtha watch with pride. Peaceful, loving mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "In a beautiful palace garden in Ayodhya with a lotus pond and blossoming trees: Prince Rama and Princess Sita walk together and smile at each other; townspeople in the distance greet Rama happily. Happy, loving mood."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Morning in the grand royal court of Mithila: carved pillars, hanging lamps, courtiers along the sides. King Janaka on his throne welcomes the sage Vishvamitra with joined palms; Prince Rama and Prince Lakshmana stand behind the sage. Dignified, peaceful mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "SHIVA"
+      ],
+      "prompt": "King Janaka speaks with reverence, and above the court like a glowing vision appears Lord Shiva holding a huge divine bow decorated with gold, which the devas then give to an ancient king of Mithila. Sacred, awe filled mood."
+    },
+    {
+      "chars": [
+        "JANAKA"
+      ],
+      "prompt": "Long ago in a green field at dawn: King Janaka guides a golden plough pulled by two white oxen for a yajna, and in the freshly turned earth a glowing baby girl rises up on a lotus of light; Janaka kneels with tears of joy, reaching out to lift her. Wondrous, tender mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "SITA"
+      ],
+      "prompt": "In the royal court of Mithila: the great bow of Shiva lies on a stand while a line of mighty kings from many lands try and fail to lift it, straining and stepping back defeated. In the background, Princess Sita watches from a balcony. King Janaka stands to one side. Dramatic, tense mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "A huge iron chest on eight great wheels is pulled into the royal court by many strong men straining on thick ropes; inside lies Shiva's enormous golden bow. King Janaka, the sage Vishvamitra, Prince Rama and Prince Lakshmana watch it arrive. Dramatic, powerful mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "VISHVAMITRA",
+        "LAKSHMANA",
+        "JANAKA"
+      ],
+      "prompt": "In the crowded royal court: Prince Rama lifts the enormous golden bow of Shiva out of the iron chest easily, bending it to tie the string, calm and focused. The sage Vishvamitra and Prince Lakshmana watch proudly, King Janaka watches in amazement, and the crowd stares in silence. Heroic, awe filled mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "VISHVAMITRA",
+        "LAKSHMANA",
+        "JANAKA"
+      ],
+      "prompt": "The mighty golden bow breaks in two in Prince Rama's hands with a flash of light like thunder; a shock wave of light and dust spreads through the court and many courtiers fall down in surprise. Only Prince Rama, Prince Lakshmana, the sage Vishvamitra and King Janaka stand firm. Thunderous, dramatic mood, no injury."
+    }
+  ]
+}

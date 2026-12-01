@@ -1,0 +1,57 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA"
+      ],
+      "prompt": "A sunny street of Ayodhya: Prince Rama greets the people warmly with joined palms and a gentle smile; children, elders and shopkeepers smile back at him with love. Warm, happy mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA"
+      ],
+      "prompt": "In his quiet palace chamber, old King Dasharatha sits by a window looking out over Ayodhya, thinking, with a soft hopeful smile, his hand on his white beard. Thoughtful, calm mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VASISHTHA",
+        "SUMANTRA"
+      ],
+      "prompt": "A great assembly hall of Ayodhya filled with princes, ministers and people from city and villages; King Dasharatha speaks from his throne and everyone raises their hands and cheers with joy. The sage Vasishtha and old minister Sumantra stand beside the throne. Joyful, festive mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "RAMA",
+        "SUMANTRA"
+      ],
+      "prompt": "In the royal hall: Prince Rama bows at the feet of King Dasharatha, who blesses him with one hand on his head and speaks gently; old minister Sumantra stands nearby. Loving, gentle mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "KAUSALYA",
+        "SUMITRA",
+        "LAKSHMANA",
+        "SITA"
+      ],
+      "prompt": "In Queen Kausalya's prayer room with a small lamp and flowers: Queen Kausalya prays with folded hands, Queen Sumitra, Prince Lakshmana and Princess Sita beside her; Prince Rama places a hand on Lakshmana's shoulder with a warm smile. Loving, family mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "VASISHTHA"
+      ],
+      "prompt": "Evening in Rama's palace: the sage Vasishtha blesses Prince Rama and Princess Sita, who sit before a small sacred fire making offerings with folded hands; a bed of kusha grass lies nearby. Sacred, peaceful mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "Night over Ayodhya: people raise flags, sprinkle the streets and light long rows of oil lamps along every road and rooftop; the whole city glows golden. From a palace balcony, Prince Rama and Princess Sita look out over the glowing city. Festive, hopeful mood."
+    }
+  ]
+}

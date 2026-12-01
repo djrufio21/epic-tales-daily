@@ -1,0 +1,70 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "JANAKA",
+        "KUSHADHVAJA"
+      ],
+      "prompt": "Outside King Janaka's palace in Mithila: King Kushadhvaja steps down from his chariot and bows with love to his elder brother King Janaka, who embraces him warmly. Warm family mood."
+    },
+    {
+      "chars": [
+        "VASISHTHA",
+        "JANAKA",
+        "DASHARATHA"
+      ],
+      "prompt": "In the great hall of Mithila: the sage Vasishtha stands speaking proudly, and above him glows a soft vision of a long line of crowned ancient kings rising up toward Lord Brahma on a lotus; King Dasharatha and King Janaka listen seated. Dignified, storytelling mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "SITA",
+        "URMILA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "In the great hall of Mithila: King Janaka joyfully presents his two daughters, Princess Sita and Princess Urmila, who stand side by side with lowered eyes and gentle smiles; Prince Rama and Prince Lakshmana stand opposite. Happy, festive mood."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "VASISHTHA",
+        "KUSHADHVAJA",
+        "MANDAVI",
+        "SHRUTAKIRTI",
+        "BHARATA",
+        "SHATRUGHNA"
+      ],
+      "prompt": "In the hall of Mithila: the sages Vishvamitra and Vasishtha speak together, gesturing toward Princess Mandavi and Princess Shrutakirti standing beside their father King Kushadhvaja, and toward Prince Bharata and Prince Shatrughna. Everyone smiles in agreement. Happy, festive mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "VASISHTHA"
+      ],
+      "prompt": "Outside in a sunny courtyard: King Dasharatha gives away many cows with gold covered horns to holy brahmanas, folding his hands in prayer for his sons; the sage Vasishtha blesses the gift. Generous, devotional mood."
+    },
+    {
+      "chars": [
+        "VASISHTHA",
+        "JANAKA",
+        "SITA",
+        "RAMA"
+      ],
+      "prompt": "The wedding day under a flower decorated wedding pavilion: the sage Vasishtha lights the sacred fire in the centre; King Janaka places Princess Sita's hand into Prince Rama's hand; Sita wears bridal jewellery and Rama wears a wedding garland. Sacred, tender mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "LAKSHMANA",
+        "URMILA",
+        "BHARATA",
+        "MANDAVI",
+        "SHATRUGHNA",
+        "SHRUTAKIRTI"
+      ],
+      "prompt": "Four royal couples in wedding garlands walk hand in hand around the sacred fire under a decorated wedding pavilion: Rama and Sita, Lakshmana and Urmila, Bharata and Mandavi, Shatrughna and Shrutakirti. Flower petals rain from the sky and glowing devas play music among the clouds above. Joyful, celebratory mood."
+    }
+  ]
+}

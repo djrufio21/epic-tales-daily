@@ -1,0 +1,59 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA",
+        "HERMIT"
+      ],
+      "prompt": "Early morning on the wide holy river Ganga: a wooden boat with the sage Vishvamitra, Prince Rama, Prince Lakshmana and a few hermit sages glides across the sparkling water; on the far bank a road leads past green fields toward a distant city with white towers. Peaceful journey mood."
+    },
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "At the edge of a quiet forest near Mithila: an old, empty hermitage with a thatched hut, overgrown vines and a still, silent courtyard. Prince Rama points toward it with a curious face, Prince Lakshmana beside him, and the sage Vishvamitra raises his hand as he begins to explain. Mysterious, gentle mood."
+    },
+    {
+      "chars": [
+        "GAUTAMA",
+        "AHALYA"
+      ],
+      "prompt": "Long ago, in the same hermitage when it was full of life: Sage Gautama walks away down a forest path with his staff to bathe at the river at dawn. In the doorway of the hut, Ahalya watches him go. At the edge of the trees, a shining figure with a soft golden glow, Indra king of the devas, quietly approaches dressed in a sage's robes, his face hidden in shadow. Uneasy, storybook mood, nothing frightening."
+    },
+    {
+      "chars": [
+        "GAUTAMA",
+        "AHALYA"
+      ],
+      "prompt": "In front of the hermitage hut: Sage Gautama stands tall, holding his staff, his face stern and full of sorrow, one hand raised as he speaks a curse. Ahalya kneels before him with joined palms and bowed head. Dark clouds gather overhead and the wind blows the leaves. Serious, dramatic mood, no violence."
+    },
+    {
+      "chars": [
+        "AHALYA"
+      ],
+      "prompt": "The empty hermitage over many years: Ahalya sits in calm meditation in the courtyard, eyes closed, hands resting in a meditation pose, her figure soft and almost transparent like mist, unseen by the world; seasons pass around her, falling leaves on one side and spring flowers on the other, moonlight above. Quiet, patient, sad but peaceful mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "AHALYA",
+        "VISHVAMITRA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Inside the hermitage courtyard: Prince Rama steps through the gateway and a golden light bursts out; Ahalya appears before him, glowing and shining like a flame, standing with joined palms and a peaceful smile. Sage Vishvamitra and Prince Lakshmana watch from the gate in wonder. Radiant, uplifting mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "LAKSHMANA",
+        "AHALYA",
+        "GAUTAMA"
+      ],
+      "prompt": "The hermitage courtyard full of life again: Prince Rama and Prince Lakshmana bow respectfully at Ahalya's feet; she blesses them with a warm smile. Flower petals rain down from the sky, and Sage Gautama walks in through the gate with joy on his face, returning home. Joyful, blessed mood."
+    }
+  ]
+}

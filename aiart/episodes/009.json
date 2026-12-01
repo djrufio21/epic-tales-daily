@@ -1,0 +1,63 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA",
+        "HERMIT"
+      ],
+      "prompt": "Arrival at the city of Mithila: beyond a grand gateway, a huge yajna ground with many sacred fires, colourful canopies and crowds of rishis from many lands in saffron and white robes. The sage Vishvamitra walks in with Prince Rama and Prince Lakshmana and a few hermit sages; Rama looks around in delight. Festive, wondrous mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "SHATANANDA"
+      ],
+      "prompt": "King Janaka of Mithila hurries out of his white palace along a path toward the guests, eager and joyful. In front of him walks his priest Shatananda carrying a brass water pot, and behind come other priests carrying offerings of flowers and fruits on brass plates. Warm welcoming mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA",
+        "SHATANANDA"
+      ],
+      "prompt": "At the yajna ground of Mithila: King Janaka bows low with joined palms before the sage Vishvamitra, offering him water from a brass pot and a seat of kusha grass. Shatananda stands beside the king smiling. Respectful, peaceful mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "King Janaka turns in wonder to look at Prince Rama and Prince Lakshmana, who stand tall and calm side by side, glowing softly in the light like young devas. The sage Vishvamitra gestures toward the princes as he introduces them. Admiring, inspiring mood."
+    },
+    {
+      "chars": [
+        "SHATANANDA",
+        "VISHVAMITRA",
+        "RAMA"
+      ],
+      "prompt": "Shatananda, the priest of Mithila, leans forward with tears of joy in his eyes and hands pressed to his heart, asking about his mother. The sage Vishvamitra nods kindly as he answers, and Prince Rama smiles gently beside him. Joyful, emotional mood."
+    },
+    {
+      "chars": [
+        "SHATANANDA",
+        "RAMA",
+        "LAKSHMANA",
+        "VISHVAMITRA"
+      ],
+      "prompt": "Shatananda folds his hands in thanks to Prince Rama, then tells a story while the princes sit and listen; above them, like a soft dreamy vision in the sky, the sage Vishvamitra appears as a younger mighty king in armour turning into a rishi in deep meditation. Storytelling, inspiring mood."
+    },
+    {
+      "chars": [
+        "JANAKA",
+        "VISHVAMITRA",
+        "RAMA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Sunset over Mithila, orange and pink sky: King Janaka bows with joined palms to the sage Vishvamitra and the two princes in front of a guest house with lamps being lit, then turns toward his palace. Calm evening mood."
+    }
+  ]
+}
