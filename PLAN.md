@@ -27,7 +27,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 16 | Manthara's Whisper | Viveka (thinking wisely before you act) | Done |
 | 17 | Kaikeyi's Two Wishes | Pratijna (keeping a promise, even when it hurts) | Done |
 | 18 | Rama Accepts the Forest | Samata (staying steady in joy and sorrow) | Done |
-| 19 | Sita and Lakshmana Choose to Go | Nishtha (loyal devotion) | To draw |
+| 19 | Sita and Lakshmana Choose to Go | Nishtha (loyal devotion) | Done |
 | 20 | Goodbye to Ayodhya | Tyaga (letting go for the sake of others) | To draw |
 | 21 | Guha the Boatman Friend | Maitri (true friendship) | To draw |
 | 22 | Sage Bharadvaja at Prayag | Satsanga (seeking the company of the wise) | To draw |
