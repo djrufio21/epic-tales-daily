@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "SITA",
+        "RAMA"
+      ],
+      "prompt": "Morning inside Princess Sita's palace room in ancient Ayodhya: carved pillars, soft pink curtains, flower garlands and brass lamps ready for a celebration. Princess Sita, who was waiting happily, has just stood up from her seat with a worried, questioning face, one hand reaching toward Rama. Prince Rama walks in through the doorway alone, with no royal umbrella above him, his face calm but quiet and thoughtful. Gentle, uncertain mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "The same palace room of Princess Sita, carved pillars and pink curtains, soft daylight. Prince Rama holds Princess Sita's hands gently and speaks to her kindly, asking her to stay in Ayodhya. Through the window behind him, far in the distance, a deep green forest can be seen. Sita listens with wide, sad eyes. Tender, sad mood."
+    },
+    {
+      "chars": [
+        "SITA",
+        "RAMA"
+      ],
+      "prompt": "The same palace room of Princess Sita. Princess Sita stands tall and determined, one hand on her heart and the other gently pointing toward the far forest outside the window, speaking with love and courage. Above her floats a soft golden thought bubble showing Sita walking ahead of Rama on a forest path, pressing down thorny grass with her feet, the forest bright with flowers. Prince Rama looks at her, moved. Inspiring, warm mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "The same palace room of Princess Sita. Prince Rama, serious and caring, raises one hand in warning. Above him floats a soft thought bubble of the dangers of a dark forest: a roaring lion, a coiled snake and thorny bushes under a cold night sky, drawn like a storybook, not gory. Princess Sita holds his other hand firmly with both of hers, tears on her cheeks but her face brave and unafraid. Emotional, dramatic mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "The same palace room of Princess Sita, warm golden light now filling the room. Prince Rama smiles gently and lovingly, his hand open toward Sita, welcoming her to come with him. Princess Sita smiles with joy through her last tears, palms joined. Beside them, a small open wooden chest of gold jewellery and silk cloth is ready to be given away. Happy, relieved mood."
+    },
+    {
+      "chars": [
+        "LAKSHMANA",
+        "RAMA",
+        "SITA"
+      ],
+      "prompt": "The same palace room of Princess Sita. Prince Lakshmana kneels and bows at Prince Rama's feet, touching them with both hands, his bow laid beside him, his face pleading and full of devotion. Prince Rama looks down at his brother with deep love, one hand raised in blessing. Princess Sita stands beside Rama, watching with a soft, touched smile. Inspiring, loving mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The open courtyard of Rama's palace in ancient Ayodhya, bright daylight, white pillars and trees. Prince Rama and Princess Sita stand together kindly handing out gifts: Rama gives a gold vessel and a cow to an old smiling brahmana with a white beard and sacred thread, and Sita gives silk cloth and jewellery to a poor mother with a small child. Prince Lakshmana stands nearby holding two large shining divine bows. A few grateful servants and poor townspeople in simple clothes raise their hands in blessing. Joyful, generous mood."
+    }
+  ]
+}
