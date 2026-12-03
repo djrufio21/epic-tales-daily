@@ -1,0 +1,62 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "DASHARATHA",
+        "RAMA",
+        "SITA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Inside King Dasharatha's royal hall in ancient Ayodhya: carved pillars, blue and gold curtains, soft morning light. King Dasharatha sits on his golden throne, old, tired and heartbroken, tears in his eyes, both hands stretched out pleadingly toward his son. Prince Rama bows before him with joined palms, his face calm, gentle and loving. Princess Sita and Prince Lakshmana (in his RED dhoti and RED upper cloth) stand just behind Rama with joined palms and sad faces. Sad, tender farewell mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "KAIKEYI",
+        "VASISHTHA"
+      ],
+      "prompt": "The same royal hall in Ayodhya, carved pillars, blue and gold curtains. Prince Rama gently ties a plain brown cloth made of tree bark over Princess Sita's shoulder, on top of her pink silk saree; Sita looks down at it, a little puzzled and sad. Queen Kaikeyi stands nearby, stiff and serious, holding a folded pile of brown bark garments. Old Sage Vasishtha in his saffron robe stands to one side with his wooden staff, raising one hand to object, his face upset and protective. Sad, serious mood."
+    },
+    {
+      "chars": [
+        "SUMITRA",
+        "LAKSHMANA"
+      ],
+      "prompt": "Queen Sumitra's palace room in Ayodhya, yellow curtains, brass lamps, a window with soft light. Prince Lakshmana, wearing exactly his RED silk dhoti and RED upper cloth with gold borders and his small golden crown, bows low and touches the feet of his mother, Queen Sumitra. Queen Sumitra, in her golden yellow saree, rests her right hand on his head in blessing, her face brave and loving with a single tear, her left hand gently pointing toward the window where a far green forest can be seen. Inspiring, loving mood."
+    },
+    {
+      "chars": [
+        "SUMANTRA",
+        "RAMA",
+        "SITA",
+        "LAKSHMANA"
+      ],
+      "prompt": "The royal road of ancient Ayodhya at morning, white palaces and arched gateways behind. Old minister Sumantra drives a golden chariot drawn by two white horses, moving away from the city. Prince Rama, Princess Sita and Prince Lakshmana (in RED clothes) stand in the chariot, with bows and quivers beside them, looking back with sad, gentle faces; Rama raises one hand in farewell. Behind the chariot, many small townspeople in simple clothes run after it, weeping and reaching out their arms. Sad, emotional mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "SUMANTRA",
+        "RAMA"
+      ],
+      "prompt": "The road outside the palace gates of Ayodhya. In the foreground, old King Dasharatha hurries forward on foot out of the palace gate, his royal blue robe flowing, both arms stretched out toward the departing chariot, his mouth open as if calling out, tears on his face. In the middle distance, the golden chariot with two white horses rolls away down the road, with old Sumantra holding the reins and looking back sadly over his shoulder, and Prince Rama in the chariot facing forward with a sorrowful, determined face, one hand pointing ahead. Dramatic, emotional mood, no violence."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "The empty road outside the palace gates of Ayodhya, a faint cloud of dust far away on the horizon where the chariot has gone, evening light. Old King Dasharatha has sunk down to sit on the ground, grief stricken, his crown slightly tilted, one hand still stretched toward the distant road. Queen Kausalya, in her deep green saree, kneels beside him with tears on her cheeks and gently helps him up by the arm and shoulder. A few sad palace attendants stand quietly in the background. Sad, quiet mood."
+    },
+    {
+      "chars": [
+        "RAMA",
+        "SITA",
+        "LAKSHMANA",
+        "SUMANTRA"
+      ],
+      "prompt": "Riverbank of the Tamasa River before dawn, deep blue sky with fading stars, a soft pale glow on the horizon, calm water and tall trees. In the background on the grass, many townspeople of Ayodhya sleep peacefully wrapped in shawls. In the foreground, Prince Rama, Princess Sita and Prince Lakshmana (in RED clothes) stand in the golden chariot with two white horses, and old Sumantra quietly takes the reins. Rama looks back at the sleeping people with a gentle, loving, sad face, one finger raised softly to his lips for quiet. Calm, peaceful, tender mood."
+    }
+  ]
+}
