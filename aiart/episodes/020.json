@@ -28,19 +28,19 @@
     {
       "chars": [
         "SUMANTRA",
-        "RAMA",
-        "SITA",
-        "LAKSHMANA"
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
       ],
-      "prompt": "The royal road of ancient Ayodhya at morning, white palaces and arched gateways behind. Old minister Sumantra drives a golden chariot drawn by two white horses, moving away from the city. Prince Rama, Princess Sita and Prince Lakshmana (in RED clothes) stand in the chariot, with bows and quivers beside them, looking back with sad, gentle faces; Rama raises one hand in farewell. Behind the chariot, many small townspeople in simple clothes run after it, weeping and reaching out their arms. Sad, emotional mood."
+      "prompt": "The royal road of ancient Ayodhya at morning, white palaces and arched gateways behind. Old minister Sumantra drives a golden chariot drawn by two white horses, moving away from the city. Prince Rama (sky blue skin, NO crown, hair in a topknot, saffron orange kavi dhoti and upper cloth with a pink sash, bow and quiver), Princess Sita (NO tiara, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi dhoti and upper cloth with a deep red sash, bow and quiver) stand in the chariot, with bows and quivers beside them, looking back with sad, gentle faces; Rama raises one hand in farewell. Behind the chariot, many small townspeople in simple clothes run after it, weeping and reaching out their arms. Sad, emotional mood. None of the three wear crowns or tiaras: they now dress simply as forest hermits."
     },
     {
       "chars": [
         "DASHARATHA",
         "SUMANTRA",
-        "RAMA"
+        "RAMA_FOREST"
       ],
-      "prompt": "The road outside the palace gates of Ayodhya. In the foreground, old King Dasharatha hurries forward on foot out of the palace gate, his royal blue robe flowing, both arms stretched out toward the departing chariot, his mouth open as if calling out, tears on his face. In the middle distance, the golden chariot with two white horses rolls away down the road, with old Sumantra holding the reins and looking back sadly over his shoulder, and Prince Rama in the chariot facing forward with a sorrowful, determined face, one hand pointing ahead. Dramatic, emotional mood, no violence."
+      "prompt": "The road outside the palace gates of Ayodhya. In the foreground, old King Dasharatha hurries forward on foot out of the palace gate, his royal blue robe flowing, both arms stretched out toward the departing chariot, his mouth open as if calling out, tears on his face. In the middle distance, the golden chariot with two white horses rolls away down the road, with old Sumantra holding the reins and looking back sadly over his shoulder, and Prince Rama (sky blue skin, NO crown, hair in a topknot, saffron orange kavi dhoti and upper cloth with a pink sash, bow and quiver) in the chariot facing forward with a sorrowful, determined face, one hand pointing ahead. Dramatic, emotional mood, no violence. Rama wears no crown: he now dresses simply as a forest hermit."
     },
     {
       "chars": [
@@ -51,12 +51,12 @@
     },
     {
       "chars": [
-        "RAMA",
-        "SITA",
-        "LAKSHMANA",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST",
         "SUMANTRA"
       ],
-      "prompt": "Riverbank of the Tamasa River before dawn, deep blue sky with fading stars, a soft pale glow on the horizon, calm water and tall trees. In the background on the grass, many townspeople of Ayodhya sleep peacefully wrapped in shawls. In the foreground, Prince Rama, Princess Sita and Prince Lakshmana (in RED clothes) stand in the golden chariot with two white horses, and old Sumantra quietly takes the reins. Rama looks back at the sleeping people with a gentle, loving, sad face, one finger raised softly to his lips for quiet. Calm, peaceful, tender mood."
+      "prompt": "Riverbank of the Tamasa River before dawn, deep blue sky with fading stars, a soft pale glow on the horizon, calm water and tall trees. In the background on the grass, many townspeople of Ayodhya sleep peacefully wrapped in shawls. In the foreground, Prince Rama (sky blue skin, NO crown, hair in a topknot, saffron orange kavi dhoti and upper cloth with a pink sash, bow and quiver), Princess Sita (NO tiara, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi dhoti and upper cloth with a deep red sash, bow and quiver) stand in the golden chariot with two white horses, and old Sumantra quietly takes the reins. Rama looks back at the sleeping people with a gentle, loving, sad face, one finger raised softly to his lips for quiet. Calm, peaceful, tender mood. None of the three wear crowns or tiaras: they now dress simply as forest hermits."
     }
   ]
 }
