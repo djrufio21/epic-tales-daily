@@ -47,7 +47,7 @@
         "RAMA",
         "SUMANTRA"
       ],
-      "prompt": "Early morning on the Ganga riverbank, soft pink sunrise, mist on the river. Prince Rama (sky blue skin, golden crown, yellow dhoti) embraces old minister Sumantra (grey beard, slate grey robe, sky blue upper cloth), who weeps with his head bowed. The golden chariot with two white horses waits behind them, facing back toward the road home. Sad, tender farewell mood."
+      "prompt": "Early morning on the Ganga riverbank, soft pink sunrise, mist on the river. Prince Rama (sky blue skin, golden crown, yellow dhoti) embraces old minister Sumantra, who weeps with his head bowed. Sumantra is NOT a king: he wears NO crown and NO headdress, only his short grey hair, a short neat grey beard, a dark slate grey robe and a sky blue upper cloth, exactly like his reference sheet. The golden chariot with two white horses waits behind them, facing back toward the road home. Sad, tender farewell mood."
     },
     {
       "chars": [
@@ -55,7 +55,7 @@
         "SITA",
         "LAKSHMANA"
       ],
-      "prompt": "The middle of the wide, shining holy Ganga river in bright morning sunlight, gentle waves, far green banks on both sides. A strong wooden boat carries Prince Rama (sky blue skin, golden crown, yellow dhoti), Princess Sita (deep pink saree) and Prince Lakshmana (in his RED dhoti and RED upper cloth, small golden crown) with their bows, rowed by two simple boatmen in plain brown dhotis. Sita sits at the front with her palms joined in prayer toward the river, her face peaceful and devoted, a few flower petals floating on the water. Rama and Lakshmana sit calmly behind her. Inspiring, holy, peaceful mood."
+      "prompt": "The middle of the wide, shining holy Ganga river in bright morning sunlight, gentle waves, far green forested banks on both sides with no buildings. A strong wooden boat carries Prince Rama (sky blue skin, tall golden crown, yellow dhoti), Princess Sita (deep pink saree) and Prince Lakshmana with their bows. Lakshmana looks exactly like his reference sheet: a SMALL low golden crown on his black hair, much smaller than Rama's tall crown, RED dhoti and RED upper cloth. Two simple boatmen in plain brown dhotis row the boat. Sita sits at the front with her palms joined in prayer toward the river, her face peaceful and devoted, a few flower petals floating on the water. Rama and Lakshmana sit calmly behind her. Inspiring, holy, peaceful mood."
     }
   ]
 }
