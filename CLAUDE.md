@@ -69,6 +69,7 @@ Copy the field layout from `episodes/001/episode.json`.
 - To refresh posts that are already live after changing their files: run the workflow with `update` set to the episode numbers, for example `002`, `002,005`, `001-012` or `all`.
 - Or, without the Actions page: set `update` in `refresh.json` (for example {"update": "008-016"}) and push; publish.yml refreshes those posts and never publishes a new one from a push.
 - Never edit `published.json` by hand.
+- Approval hold: if `hold.json` exists, publishing never posts an episode numbered above its `approved_up_to`. Episodes above it are drawn and committed as usual but wait for Raj's approval; when he approves, raise the number (or delete the file when he no longer wants the hold).
 
 ## Story order
 

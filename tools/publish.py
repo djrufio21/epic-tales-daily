@@ -34,9 +34,23 @@ def access_token():
     return call("https://oauth2.googleapis.com/token", body)["access_token"]
 
 
+HOLD = ROOT / "hold.json"  # {"approved_up_to": 29}: episodes after it wait for Raj's approval
+
+
+def approved_up_to():
+    try:
+        return int(json.loads(HOLD.read_text())["approved_up_to"])
+    except (FileNotFoundError, KeyError, ValueError):
+        return None
+
+
 def next_episode(done):
+    limit = approved_up_to()
     for d in sorted(p for p in (ROOT / "episodes").iterdir() if p.is_dir()):
         if d.name not in done and (d / "episode.json").exists():
+            if limit is not None and int(d.name) > limit:
+                print(f"Episode {d.name} is held for Raj's approval (hold.json approves up to {limit:03d}).")
+                return None
             return d
     return None
 
