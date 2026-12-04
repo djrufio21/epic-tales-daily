@@ -1,0 +1,58 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "BHARATA",
+        "VASISHTHA",
+        "KAUSALYA",
+        "SUMITRA"
+      ],
+      "prompt": "The great royal hall of Ayodhya. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) stands before an empty golden throne, one hand on his heart and the other pointing south toward the forest, speaking firmly. old Sage Vasishtha (long white beard, saffron orange robe, wooden staff), Queen Kausalya (deep green saree) and Queen Sumitra (golden yellow saree) listen with hope. Ministers stand around. Inspiring mood."
+    },
+    {
+      "chars": [
+        "GUHA",
+        "BHARATA"
+      ],
+      "prompt": "Night on the Ganga riverbank under a big leafy ingudi tree, moonlight. Guha, king of the Nishada forest people (dark brown skin, topknot with green leaves, short black beard, green dhoti, brown leaf sash) points sadly at a flattened bed of grass under the tree. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) kneels beside the grass bed, touching it gently, weeping. Sad, tender mood."
+    },
+    {
+      "chars": [
+        "BHARADVAJA",
+        "BHARATA"
+      ],
+      "prompt": "Sage Bharadvaja's hermitage at Prayag. old Sage Bharadvaja (long white beard, light ochre robe, white upper cloth, water pot) blesses Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth), who bows with joined palms. The sage points toward a distant green hill (Chitrakuta). In the background, a great crowd of soldiers, horses, elephants and townspeople raises a cloud of dust. Calm mood."
+    },
+    {
+      "chars": [
+        "LAKSHMANA_FOREST",
+        "RAMA_FOREST"
+      ],
+      "prompt": "Chitrakuta forest. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stands high in a tall sala tree, one hand shading his eyes, pointing urgently toward a distant army with flags and a cloud of dust, his face alarmed. Below the tree, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) looks up calmly, one hand raised to calm him, gentle and trusting. Dramatic mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "RAMA_FOREST"
+      ],
+      "prompt": "Outside the little leaf hut at Chitrakuta. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) has fallen at the feet of Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), weeping with love, his hands touching Rama's feet. Rama bends down toward him with deep love on his face. Inspiring, emotional mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "BHARATA",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "The same place at Chitrakuta. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) holds Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) in a close embrace; both weep, Rama's face full of sorrow at hearing of his father's passing. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stand nearby with tears. Sad, emotional mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "The Mandakini River at Chitrakuta at evening, golden light on the water. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) stands knee deep in the river, offering water from cupped hands with closed eyes and prayer. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stand beside him in the water with joined palms. Calm, holy, respectful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    }
+  ]
+}

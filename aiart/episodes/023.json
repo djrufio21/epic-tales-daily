@@ -1,0 +1,60 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Chitrakuta: a beautiful green hill with sparkling waterfalls, flowering trees, a peacock dancing with its tail spread, birds flying. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) arrive on a forest path, looking up at the hill with joy and wonder. Happy, bright mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "VALMIKI",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Sage Valmiki's peaceful hermitage near Chitrakuta: thatched huts, flowering trees, a small sacred fire. Old Sage Valmiki (grey white beard, pale cream robe, wooden staff) raises his hand in blessing with a warm smile. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) bow before him with joined palms. Inspiring, warm mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "LAKSHMANA_FOREST",
+        "RAMA_FOREST",
+        "SITA_FOREST"
+      ],
+      "prompt": "A pleasant clearing at Chitrakuta beside the hill. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) happily builds a small hut, lifting bamboo poles and tying a roof of big green leaves. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) carries a bundle of wood to help him, smiling. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) watches, holding a basket of leaves. Happy, busy mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "In front of the finished little leaf hut at Chitrakuta. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) sits before a small sacred fire, offering flowers into it with prayer, eyes closed. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) sit beside him with joined palms. A string of mango leaves hangs over the hut door. Peaceful, holy, inspiring mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Early morning at the Mandakini River below Chitrakuta hill, golden sunrise. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) stands waist deep in the clear river offering water to the rising sun with cupped hands. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) sits on the bank arranging fruits and roots in a leaf basket. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) gathers wild fruits from a tree nearby. Calm, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST"
+      ],
+      "prompt": "A hilltop at Chitrakuta in late afternoon, a view of green hills, waterfalls and the winding Mandakini river below. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) stands beside Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree), one arm gently pointing out the beautiful view, smiling. Sita smiles with joy. Flowers and a dancing peacock nearby. Happy, loving, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Evening at the little leaf hut at Chitrakuta, a small clay lamp glowing at the door, fireflies and stars. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) sit together peacefully on a grass mat outside the hut, smiling and content. The green hill rises behind. Calm, cosy, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    }
+  ]
+}

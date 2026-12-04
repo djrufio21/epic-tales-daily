@@ -1,0 +1,61 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "LAKSHMANA_FOREST",
+        "SITA_FOREST",
+        "RAMA_FOREST"
+      ],
+      "prompt": "A forest path on the far side of the Ganga in soft morning light, tall trees and ferns. The three walk in a line along the path: Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) walks first holding his bow, Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) walks in the middle, and Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) walks last, watchful and protective. Calm, gentle mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Evening at Prayag: in the distance two great rivers meet, one pale and one blue, and a thin line of smoke rises from a peaceful hermitage of thatched huts among trees. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stand on a low rise looking toward the hermitage, Rama pointing gently at the smoke. Inspiring, holy mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "BHARADVAJA",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Inside the peaceful hermitage of Sage Bharadvaja: thatched huts, a small sacred fire, deer resting nearby. old Sage Bharadvaja (long white beard, light ochre robe, white upper cloth, water pot) sits on a deerskin and raises his right hand in blessing, smiling kindly. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) bows low before him with joined palms; Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) bow behind him. Leaf plates of fruits and a small pot of water lie before them. Happy, warm welcome mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "BHARADVAJA",
+        "RAMA_FOREST"
+      ],
+      "prompt": "The same hermitage at evening, warm lamplight. old Sage Bharadvaja (long white beard, light ochre robe, white upper cloth, water pot) gestures kindly around the hermitage, inviting Rama to stay. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) sits before him with joined palms, gently shaking his head and pointing back toward a far horizon, explaining politely. Calm, respectful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "BHARADVAJA",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "The hermitage at Prayag. old Sage Bharadvaja (long white beard, light ochre robe, white upper cloth, water pot) points into the distance. Above him floats a soft golden thought bubble showing a lovely green hill with waterfalls, peacocks and fruit trees (Chitrakuta). Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) look at the vision with wonder. Inspiring mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "The wide blue Yamuna river in morning light. A simple raft of logs tied with bamboo floats on the water. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) and Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) push it along with long bamboo poles. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) sits on a soft seat of leaves on the raft with her palms joined in prayer toward the river, eyes closed peacefully. Calm, holy mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "The far bank of the Yamuna: a huge, ancient banyan tree with spreading branches and hanging aerial roots, dark green leaves. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) bows before the great tree with joined palms, praying. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stand respectfully behind her with their bows. A forest path leads away into green hills. Inspiring, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    }
+  ]
+}

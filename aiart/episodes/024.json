@@ -1,0 +1,53 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "SUMANTRA",
+        "GUHA"
+      ],
+      "prompt": "The bank of the Ganga at Shringaverapura, cloudy day. old minister Sumantra (short grey beard, NO crown, slate grey robe and sky blue upper cloth) stands beside the golden chariot with two white horses, face sad, listening as Guha, king of the Nishada forest people (dark brown skin, topknot with green leaves, short black beard, green dhoti, brown leaf sash) tells him good news with a gentle hand on his shoulder. Then Sumantra turns sadly toward the empty chariot. Sad mood."
+    },
+    {
+      "chars": [
+        "SUMANTRA"
+      ],
+      "prompt": "The main street of ancient Ayodhya, white palaces and arched gateways. old minister Sumantra (short grey beard, NO crown, slate grey robe and sky blue upper cloth) drives the EMPTY golden chariot with two white horses slowly into the city, covering his face with one hand. Crowds of townspeople in simple clothes run to the chariot, weeping and reaching out; women weep at balcony windows above. Sad, emotional mood."
+    },
+    {
+      "chars": [
+        "SUMANTRA",
+        "DASHARATHA"
+      ],
+      "prompt": "Queen Kausalya's palace room, dim lamplight, green curtains. old King Dasharatha (white beard, golden crown, royal blue robe) sits slumped on a couch, tired and heartbroken. old minister Sumantra (short grey beard, NO crown, slate grey robe and sky blue upper cloth) kneels before him with joined palms, speaking gently, tears on his face. Above Sumantra floats a soft thought bubble showing Rama (sky blue skin, no crown, saffron orange kavi clothes) bowing with joined palms. Sad, tender mood."
+    },
+    {
+      "chars": [
+        "SUMANTRA",
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "The same palace room. old minister Sumantra (short grey beard, NO crown, slate grey robe and sky blue upper cloth) kneels and speaks. Above him floats a soft thought bubble showing Princess Sita (no tiara, plain saffron yellow saree) weeping quietly with her hands at her face. old King Dasharatha (white beard, golden crown, royal blue robe) and Queen Kausalya (deep green saree, small golden tiara) listen with tears in their eyes. Sad mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "The same palace room. old King Dasharatha (white beard, golden crown, royal blue robe) has fainted back against cushions on the couch, eyes closed. Queen Kausalya (deep green saree, small golden tiara) stands beside him, tears streaming down, one hand raised as she speaks sharp, sorrowful words, her face full of grief and anger. Dramatic, emotional mood, no violence."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "The same palace room. old King Dasharatha (white beard, golden crown, royal blue robe) sits up and joins his palms toward Queen Kausalya (deep green saree, small golden tiara), begging forgiveness, his face full of sorrow. Kausalya, her anger melting, kneels and bows at his feet with tears. Sad, tender mood."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "The same palace room at night, a single brass lamp glowing softly. Queen Kausalya (deep green saree, small golden tiara) sits beside old King Dasharatha (white beard, golden crown, royal blue robe) on the couch, gently holding his hand and comforting him. Both look sad but calm and patient. Calm, quiet mood."
+    }
+  ]
+}

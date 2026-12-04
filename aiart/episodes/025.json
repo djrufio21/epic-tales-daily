@@ -1,0 +1,51 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "Night in Queen Kausalya's palace bedroom, moonlight through a carved window, one small lamp. old King Dasharatha (white beard, golden crown, royal blue robe) lies awake on a royal bed, eyes open and sad, speaking softly. Queen Kausalya (deep green saree, small golden tiara) sits up beside him, listening with concern. Sad, quiet mood."
+    },
+    {
+      "chars": [
+        "YOUNG_DASHARATHA"
+      ],
+      "prompt": "A memory of long ago: a rainy night by the Sarayu River in a dark forest, rain falling, moonlight behind clouds. A handsome young prince with a black moustache, small golden crown and royal blue clothes (young Dasharatha) stands alone among tall reeds, listening carefully with his bow raised and an arrow ready, aiming toward a gurgling sound in the dark reeds by the water. Dramatic, mysterious mood, nobody else visible."
+    },
+    {
+      "chars": [
+        "YOUNG_DASHARATHA",
+        "HERMIT_SON"
+      ],
+      "prompt": "The same rainy night by the Sarayu River. The young prince (young Dasharatha, blue clothes, small golden crown) runs through the reeds toward the water, his face full of shock and fear, bow lowered. At the water's edge, a young hermit boy sits fallen on the ground beside a round clay water pot, one hand raised as he cries out. NO arrow visible, NO blood, NO wound. Dramatic, sorrowful mood."
+    },
+    {
+      "chars": [
+        "YOUNG_DASHARATHA",
+        "HERMIT_FATHER",
+        "HERMIT_MOTHER"
+      ],
+      "prompt": "A small hermit hut in the forest at night, a tiny lamp glowing. The young prince (young Dasharatha, blue clothes, small golden crown) kneels with his head bowed, holding out a clay pot of water with trembling hands, tears on his face. An old blind hermit and his old blind wife (both with eyes closed, white hair, faded ochre clothes) sit on a mat before him, reaching out their hands. Sad, sorrowful mood."
+    },
+    {
+      "chars": [
+        "HERMIT_FATHER",
+        "HERMIT_MOTHER",
+        "YOUNG_DASHARATHA"
+      ],
+      "prompt": "The same hermit hut at night. The old blind hermit father and old blind mother (eyes closed, white hair, faded ochre clothes) weep, holding each other; the father raises one hand as he speaks solemn words. The young prince (young Dasharatha) kneels before them with joined palms and bowed head, full of regret. Sad, solemn mood, no violence."
+    },
+    {
+      "chars": [
+        "DASHARATHA",
+        "KAUSALYA"
+      ],
+      "prompt": "Back in Queen Kausalya's palace bedroom at night, a single lamp. old King Dasharatha (white beard, golden crown, royal blue robe) lies on the royal bed, tears on his face, whispering, one hand on his heart. Above him floats a faint, soft thought bubble showing the young hermit boy with his water pot. Queen Kausalya (deep green saree, small golden tiara) holds his other hand, weeping. Sad, quiet mood."
+    },
+    {
+      "chars": [],
+      "prompt": "Dawn in a royal palace bedroom in ancient Ayodhya, pale grey light through a carved window. On an empty royal couch rests a tall golden crown with a red jewel on a blue silk cushion, and a brass oil lamp beside it has just gone out, a thin curl of smoke rising. Marigold petals lie on the floor. No people. Sad, peaceful, respectful mood."
+    }
+  ]
+}

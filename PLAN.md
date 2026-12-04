@@ -30,10 +30,23 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 19 | Sita and Lakshmana Choose to Go | Nishtha (loyal devotion) | Done |
 | 20 | Goodbye to Ayodhya | Tyaga (letting go for the sake of others) | Done |
 | 21 | Guha the Boatman Friend | Maitri (true friendship) | Done |
-| 22 | Sage Bharadvaja at Prayag | Satsanga (seeking the company of the wise) | To draw |
-| 23 | A Home at Chitrakuta | Santosha (being content with little) | To draw |
-| 24 | Sumantra Returns Alone | Titiksha (bearing sorrow with patience) | To draw |
-| 25 | The King Remembers an Old Mistake | Pashchattapa (honest regret for a wrong) | To draw |
-| 26 | Bharata Comes Home | Nyaya (standing up for what is fair) | To draw |
-| 27 | Bharata Goes to the Forest | Bhakti (loving devotion) | To draw |
-| 28 | Rama's Sandals on the Throne | Dasya (ruling as a humble servant) | To draw |
+| 22 | Sage Bharadvaja at Prayag | Satsanga (seeking the company of the wise) | Done |
+| 23 | A Home at Chitrakuta | Santosha (being content with little) | Done |
+| 24 | Sumantra Returns Alone | Titiksha (bearing sorrow with patience) | Done |
+| 25 | The King Remembers an Old Mistake | Pashchattapa (honest regret for a wrong) | Done |
+| 26 | Bharata Comes Home | Nyaya (standing up for what is fair) | Done |
+| 27 | Bharata Goes to the Forest | Bhakti (loving devotion) | Done |
+| 28 | Rama's Sandals on the Throne | Dasya (ruling as a humble servant) | Done |
+| 29 | Mother Anasuya's Blessing | Adara (respect for elders) | Done |
+
+## Aranya Kanda
+
+| No. | Title | Value | Status |
+|---|---|---|---|
+| 30 | Into the Dandaka Forest | Abhaya (protecting others from fear) | To draw |
+| 31 | Sage Sharabhanga's Blessing | Tapas (steady self discipline) | To draw |
+| 32 | Rama's Promise to the Sages | Raksha (protecting the helpless) | To draw |
+| 33 | Ten Years Among the Hermits | Sadhana (patient practice) | To draw |
+| 34 | Sage Agastya's Gifts | Jnana (seeking wisdom) | To draw |
+| 35 | Jatayu the Noble Vulture | Sneha (warm affection) | To draw |
+| 36 | A Home at Panchavati | Prakriti prema (love of nature) | To draw |

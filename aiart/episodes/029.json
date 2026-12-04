@@ -1,0 +1,58 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Chitrakuta at morning. A few worried hermits with bundles walk away down a path in the background. In front, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) look back once at their little leaf hut, then set off into the deep forest. Calm, thoughtful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "ATRI",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Sage Atri's peaceful hermitage in the forest: thatched huts, flowering trees, a small sacred fire, deer resting. Sage Atri (very old, very long white beard, pale ivory robe with a deep saffron upper cloth) opens his arms in loving welcome. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) bow before him with joined palms. Happy, warm mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "ATRI",
+        "ANASUYA",
+        "RAMA_FOREST"
+      ],
+      "prompt": "Sage Atri's hermitage. Sage Atri gestures toward his wife, Mother Anasuya (very old, white hair in a bun, white saree with a saffron border, radiant smile), who sits peacefully. Above them floats a soft golden thought bubble showing a dry land suddenly blooming with fruit trees and a river flowing. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) listens with deep respect, palms joined. Inspiring mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "ANASUYA"
+      ],
+      "prompt": "Inside a simple hermitage hut with soft light. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) kneels and bows at the feet of Mother Anasuya (very old, white hair in a bun, white saree with a saffron border), who rests a loving hand on Sita's head in blessing, smiling. Inspiring, tender mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "ANASUYA",
+        "SITA_FOREST"
+      ],
+      "prompt": "The same hut. Mother Anasuya (very old, white saree with a saffron border) lovingly places a beautiful glowing flower garland around Sita's neck. Beside them lie folded fine clothes, jewels and a small pot of fragrant paste on a leaf. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) smiles humbly and gratefully. Happy, warm mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "ANASUYA"
+      ],
+      "prompt": "The same hut at evening, lamplight. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) sits beside Mother Anasuya, telling a story with joyful hands. Above them floats a soft golden thought bubble showing young Rama lifting a great bow in a royal hall. Anasuya listens and smiles with delight. Happy mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Twilight outside Sage Atri's hermitage, stars appearing. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) walks toward Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), now wearing a glowing flower garland and simple beautiful jewels from Anasuya over her saffron saree, shining softly. Rama smiles with joy. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) smiles nearby. In the distance, a deep forest waits. Calm, happy mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    }
+  ]
+}

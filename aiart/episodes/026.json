@@ -1,0 +1,55 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "BHARATA",
+        "SHATRUGHNA"
+      ],
+      "prompt": "A royal palace in the northern kingdom of Kekaya, snowy mountains through the window, morning. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) sits on a bed, just woken from a bad dream, worried. Two messengers in simple travel clothes bow at the doorway with joined palms, delivering a message. Prince Shatrughna (warm brown skin, small golden crown, purple silk clothes) stands beside Bharata, concerned. Dramatic, uneasy mood."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "SHATRUGHNA"
+      ],
+      "prompt": "The main street of ancient Ayodhya, white palaces and arched gateways, grey cloudy sky. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) and Prince Shatrughna (warm brown skin, small golden crown, purple silk clothes) ride in a chariot into the city, looking around worried. The streets are empty and silent, shops closed, a few sad townspeople with lowered heads, wilted garlands on the gates. Sad, silent mood."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "KAIKEYI"
+      ],
+      "prompt": "Queen Kaikeyi's richly decorated palace room, red curtains. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) stands shocked, eyes wide. Queen Kaikeyi (deep red saree, golden tiara) sits calmly on a golden seat, speaking with a pleased expression, one hand gesturing toward a golden throne visible through a doorway. Dramatic mood."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "KAIKEYI"
+      ],
+      "prompt": "The same red palace room. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) cries out in grief and anger, one hand on his heart and the other raised refusing, tears on his face. Queen Kaikeyi (deep red saree) steps back, startled and uneasy. Dramatic, emotional mood, no violence."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "KAUSALYA"
+      ],
+      "prompt": "Queen Kausalya's palace room, green curtains, soft lamplight. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) kneels and bows at the feet of Queen Kausalya (deep green saree, small golden tiara), weeping. Kausalya bends down and embraces him lovingly, tears on her face. Sad, tender mood."
+    },
+    {
+      "chars": [
+        "BHARATA",
+        "VASISHTHA",
+        "SHATRUGHNA"
+      ],
+      "prompt": "The bank of the Sarayu River at morning, mist on the water. Prince Bharata (warm brown skin, small golden crown), wearing a simple white cloth of mourning instead of his green silk, stands knee deep in the river offering water from cupped hands with closed eyes and prayer. old Sage Vasishtha (long white beard, saffron orange robe, wooden staff) stands on the bank guiding him, hand raised in blessing. Prince Shatrughna (warm brown skin, small golden crown, purple silk clothes) stands with joined palms. A small sacred fire burns on the bank. No body and no funeral pyre shown. Sad, respectful mood."
+    },
+    {
+      "chars": [
+        "SHATRUGHNA",
+        "MANTHARA",
+        "BHARATA"
+      ],
+      "prompt": "A palace courtyard in Ayodhya. Prince Shatrughna (warm brown skin, small golden crown, purple silk clothes) holds old Manthara (bent old woman, grey hair in a bun, dusty brown saree) firmly by the wrist, angry. Manthara looks frightened. Prince Bharata (warm brown skin, small golden crown, green silk dhoti and green upper cloth) steps in between and gently but firmly holds Shatrughna's arm to stop him, his face calm and serious. No hitting, no injury. Dramatic mood."
+    }
+  ]
+}
