@@ -73,6 +73,10 @@ IPA = {
     "Kanda": "kˈʌndə", "mula": "mˈuːlə", "phala": "pʰˈʌlə", "Darbar": "dˈʌɾbaːɾ", "Parivar": "pəɾɪʋˈaːɾ",
     "Tyaga": "tjˈaːɡə", "Ratha": "ɾˈʌtʰə", "Vanavasa": "ʋənəʋˈaːsə", "Tamasa": "tˈʌməsaː", "Ramlila": "ɾaːmlˈiːlaː",
     "Dussehra": "dʊʃˈʃeːɾaː", "Krauncha": "kɾˈɔːɲʧə",
+    "Guha": "ɡˈʊhə", "Nishada": "nɪʂˈaːdə", "Nishadraj": "nɪʂaːdɾˈaːʤ", "Shringaverapura": "ʃɾɪŋɡəʋeːɾəpˈʊɾə",
+    "Shringverpur": "ʃɾɪŋɡəʋeːɾpˈʊɾ", "Kosala": "kˈoːsələ", "Maitri": "mˈɛːtɾiː", "Ingudi": "ˈɪŋɡʊdiː", "Nauka": "nˈɔːkaː",
+    "Vedashruti": "ʋeːdəʃɾˈʊtiː", "Gomati": "ɡˈoːmətiː", "kevat": "kˈeːʋəʈ", "Maiya": "mˈʌɪjaː", "aarti": "ˈaːɾtiː",
+    "Prayag": "pɾəjˈaːɡ", "Prayagraj": "pɾəjaːɡɾˈaːʤ", "Bharadvaja": "bʰəɾədʋˈaːʤə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
