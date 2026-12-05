@@ -1,0 +1,63 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST",
+        "HERMIT"
+      ],
+      "prompt": "The great Dandaka forest with tall dark trees and shafts of morning light. In a clearing ahead lies a peaceful circle of thatched hermitage huts with small sacred fires sending up soft smoke, deer resting without fear, and an old sage praying by a fire in the distance. In front, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) walk in from the forest path, looking at the hermitages with wonder. Calm, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "HERMIT",
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Outside the forest hermitage huts. A group of gentle old forest sages (grey beards, topknots, peach orange robes), led by the old sage from the reference, joyfully offer leaf plates of fruits and flowers and a water pot, palms joined, asking for protection. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) receives them kindly with a raised blessing hand, with Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) beside him, smiling. Happy, warm mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    },
+    {
+      "chars": [
+        "VIRADHA",
+        "SITA_FOREST",
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Deep, dark part of the Dandaka forest. the giant demon Viradha (towering, dark brown grey skin, wild black hair, glowing orange eyes, small fangs, tiger skin cloth, iron spear) bursts out between the trees with a huge roar, scooping up Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) in one big arm; Sita looks frightened and reaches out. In the foreground Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) spin around, shocked, reaching for their bows. Dramatic mood, leaves flying. None of the three wear crowns or tiaras: they dress simply as forest hermits. Storybook action for children: no blood, no wounds, nothing gory."
+    },
+    {
+      "chars": [
+        "VIRADHA",
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Dandaka forest. the giant demon Viradha (towering, dark brown grey skin, wild black hair, glowing orange eyes, small fangs, tiger skin cloth, iron spear) stands tall laughing and boasting, his chest puffed out, while golden arrows bounce and glance off him harmlessly. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stand firm side by side, drawing their bows and shooting more arrows at the giant. Dramatic battle mood, no blood. None of the three wear crowns or tiaras: they dress simply as forest hermits. Storybook action for children: no blood, no wounds, nothing gory."
+    },
+    {
+      "chars": [
+        "VIRADHA",
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST",
+        "SITA_FOREST"
+      ],
+      "prompt": "Dandaka forest. the giant demon Viradha (towering, dark brown grey skin, wild black hair, glowing orange eyes, small fangs, tiger skin cloth, iron spear) is toppling backwards and crashing to the ground with a great cloud of dust and leaves, his spear falling away, overpowered by Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) and Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver), who leap down from his shoulders with bows in hand. In the background Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) stands safe by a tree, hands to her face, calling out. Dramatic, heroic mood. None of the three wear crowns or tiaras: they dress simply as forest hermits. Storybook action for children: no blood, no wounds, nothing gory."
+    },
+    {
+      "chars": [
+        "VIRADHA",
+        "RAMA_FOREST"
+      ],
+      "prompt": "Dandaka forest after the fight. the giant demon Viradha (towering, dark brown grey skin, wild black hair, glowing orange eyes, small fangs, tiger skin cloth, iron spear) lies fallen on the ground, propped on one elbow, but his face has changed: calm and grateful, eyes shining with recognition, palms joined toward Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), who stands over him with his bow, looking down kindly. A soft golden light glows around Viradha. Inspiring, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits. Storybook action for children: no blood, no wounds, nothing gory."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "SITA_FOREST",
+        "LAKSHMANA_FOREST"
+      ],
+      "prompt": "Dandaka forest clearing with a fresh mound of earth. Above it, a shining figure of a gentle heavenly musician made of soft golden light, holding a veena, rises into the bright sky among clouds, waving goodbye. Below, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver) gently comforts Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree), a hand on her shoulder, while Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) looks up at the rising light with joined palms. Inspiring, peaceful mood. None of the three wear crowns or tiaras: they dress simply as forest hermits."
+    }
+  ]
+}
