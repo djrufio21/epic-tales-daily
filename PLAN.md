@@ -44,7 +44,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | No. | Title | Value | Status |
 |---|---|---|---|
 | 30 | Into the Dandaka Forest | Abhaya (protecting others from fear) | Done |
-| 31 | Sage Sharabhanga's Blessing | Tapas (steady self discipline) | To draw |
+| 31 | Sage Sharabhanga's Blessing | Tapas (steady self discipline) | Done |
 | 32 | Rama's Promise to the Sages | Raksha (protecting the helpless) | To draw |
 | 33 | Ten Years Among the Hermits | Sadhana (patient practice) | To draw |
 | 34 | Sage Agastya's Gifts | Jnana (seeking wisdom) | To draw |
