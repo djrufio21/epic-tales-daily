@@ -45,8 +45,15 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 |---|---|---|---|
 | 30 | Into the Dandaka Forest | Abhaya (protecting others from fear) | Done |
 | 31 | Sage Sharabhanga's Blessing | Tapas (steady self discipline) | Done |
-| 32 | Rama's Promise to the Sages | Raksha (protecting the helpless) | To draw |
+| 32 | Rama's Promise to the Sages | Raksha (protecting the helpless) | Done |
 | 33 | Ten Years Among the Hermits | Sadhana (patient practice) | To draw |
 | 34 | Sage Agastya's Gifts | Jnana (seeking wisdom) | To draw |
 | 35 | Jatayu the Noble Vulture | Sneha (warm affection) | To draw |
 | 36 | A Home at Panchavati | Prakriti prema (love of nature) | To draw |
+| 37 | Shurpanakha Comes to Panchavati | Maryada (knowing right limits) | To draw |
+| 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | To draw |
+| 39 | Rama Alone Against Fourteen Thousand | Atma vishvasa (trust in yourself) | To draw |
+| 40 | Shurpanakha Goes to Ravana | Vivechana (seeing through bad advice) | To draw |
+| 41 | Ravana Visits Maricha | Sat salaha (listening to good counsel) | To draw |
+| 42 | The Golden Deer | Vairagya (not being pulled by every wish) | To draw |
+| 43 | Ravana Takes Sita | Sahasa (courage in danger) | To draw |
