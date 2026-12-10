@@ -48,7 +48,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 32 | Rama's Promise to the Sages | Raksha (protecting the helpless) | Done |
 | 33 | Ten Years Among the Hermits | Sadhana (patient practice) | Done |
 | 34 | Sage Agastya's Gifts | Jnana (seeking wisdom) | Done |
-| 35 | Jatayu the Noble Vulture | Sneha (warm affection) | To draw |
+| 35 | Jatayu the Noble Vulture | Sneha (warm affection) | Done |
 | 36 | A Home at Panchavati | Prakriti prema (love of nature) | To draw |
 | 37 | Shurpanakha Comes to Panchavati | Maryada (knowing right limits) | To draw |
 | 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | To draw |
