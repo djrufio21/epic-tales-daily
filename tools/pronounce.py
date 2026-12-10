@@ -81,6 +81,7 @@ IPA = {
     "Raksha": "ɾˈʌkʂaː", "Bandhan": "bˈʌndʰən", "Rakhi": "ɾˈaːkʰiː", "rakhis": "ɾˈaːkʰiːz", "Ahimsa": "əhˈɪmsaː", "Rishi": "ɾˈɪʂiː", "Kshatriya": "kʂˈʌtɾɪjə", "Agastya": "əɡˈʌstjə",
     "Sadhana": "sˈaːdʰənaː", "Tapas": "tˈʌpəs", "Apsara": "ˈʌpsəɾaː", "Apsaras": "ˈʌpsəɾaːz", "Mandakarni": "maːɳɖəkˈʌɾɳiː", "Dharmabhrit": "dʰəɾməbʰɾˈɪt", "Panchapsaras": "pəɲʧˈʌpsəɾəs", "Sandhya": "sˈʌndʰjaː", "Vandana": "ʋˈʌndənə", "Gayatri": "ɡˈaːjətɾiː", "Surya": "sˈuːɾjə", "Abhyasa": "əbʰjˈaːsə", "Vairagya": "ʋɛːɾˈaːɡjə",
     "Jnana": "ɡjˈaːnə", "Vishvakarma": "ʋɪʃʋəkˈʌɾmaː", "Vindhya": "ʋˈɪndʰjə", "Ilvala": "ˈɪlʋələ", "Vatapi": "ʋaːtˈaːpiː", "Panchavati": "pəɲʧəʋˈʌʈiː", "Godavari": "ɡoːdˈaːʋəɾiː", "Aditya": "aːdˈɪtjə", "Hridayam": "ɦɾˈɪdəjəm",
+    "Jatayu": "ʤəʈˈaːjʊ", "Sneha": "snˈeːɦə", "Aruna": "ˈʌɾʊɳə", "Garuda": "ɡˈʌɾʊɖə", "Sampati": "sˈʌmpaːtiː", "Shyeni": "ʃjˈeːniː", "Gridhra": "ɡɾˈɪdʰɾə", "Mitra": "mˈɪtɾə", "Rakshaka": "ɾˈʌkʂəkə", "Arunodaya": "əɾʊɳoːdˈʌjə", "Lepakshi": "leːpˈaːkʂiː", "Chadayamangalam": "ʧəɖəjəmˈʌŋɡələm", "vahana": "ʋˈaːɦənə", "bhakta": "bʰˈʌktə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
