@@ -83,6 +83,7 @@ IPA = {
     "Jnana": "ɡjˈaːnə", "Vishvakarma": "ʋɪʃʋəkˈʌɾmaː", "Vindhya": "ʋˈɪndʰjə", "Ilvala": "ˈɪlʋələ", "Vatapi": "ʋaːtˈaːpiː", "Panchavati": "pəɲʧəʋˈʌʈiː", "Godavari": "ɡoːdˈaːʋəɾiː", "Aditya": "aːdˈɪtjə", "Hridayam": "ɦɾˈɪdəjəm",
     "Jatayu": "ʤəʈˈaːjʊ", "Sneha": "snˈeːɦə", "Aruna": "ˈʌɾʊɳə", "Garuda": "ɡˈʌɾʊɖə", "Sampati": "sˈʌmpaːtiː", "Shyeni": "ʃjˈeːniː", "Gridhra": "ɡɾˈɪdʰɾə", "Mitra": "mˈɪtɾə", "Rakshaka": "ɾˈʌkʂəkə", "Arunodaya": "əɾʊɳoːdˈʌjə", "Lepakshi": "leːpˈaːkʂiː", "Chadayamangalam": "ʧəɖəjəmˈʌŋɡələm", "vahana": "ʋˈaːɦənə", "bhakta": "bʰˈʌktə",
     "Prakriti": "pɾˈʌkɾɪtiː", "Prema": "pɾˈeːmə", "Hemanta": "ɦeːmˈʌntə", "Nashik": "nˈaːʃɪk", "Kalaram": "kaːlaːɾˈaːm", "Gufa": "ɡˈʊpʰaː", "Ramkund": "ɾaːmkˈʊɳɖ", "Simhastha": "sɪmɦˈʌstʰə", "Dakshina": "dˈʌkʂɪɳaː", "Atharva": "ətʰˈʌɾʋə", "Bhumi": "bʰˈuːmiː", "Devi": "dˈeːʋiː", "tulsi": "tˈʊlsiː", "chakravaka": "ʧəkɾəʋˈaːkə",
+    "Shurpanakha": "ʃuːɾpəɳˈʌkʰaː", "Dushana": "dˈuːʂəɳə", "Janasthana": "ʤənəstʰˈaːnə", "Kumbhakarna": "kʊmbʰəkˈʌɾɳə", "Vibhishana": "ʋɪbʰˈiːʂəɳə", "Nasika": "nˈaːsɪkaː", "Ekapatni": "eːkəpˈʌtniː", "Purushottama": "pʊɾʊʂˈoːttəmə", "Saptapadi": "səptəpˈʌdiː", "Vrata": "ʋɾˈʌtə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
