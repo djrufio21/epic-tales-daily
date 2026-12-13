@@ -51,7 +51,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 35 | Jatayu the Noble Vulture | Sneha (warm affection) | Done |
 | 36 | A Home at Panchavati | Prakriti prema (love of nature) | Done |
 | 37 | Shurpanakha Comes to Panchavati | Maryada (knowing right limits) | Done |
-| 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | To draw |
+| 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | Done |
 | 39 | Rama Alone Against Fourteen Thousand | Atma vishvasa (trust in yourself) | To draw |
 | 40 | Shurpanakha Goes to Ravana | Vivechana (seeing through bad advice) | To draw |
 | 41 | Ravana Visits Maricha | Sat salaha (listening to good counsel) | To draw |
