@@ -52,8 +52,20 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 36 | A Home at Panchavati | Prakriti prema (love of nature) | Done |
 | 37 | Shurpanakha Comes to Panchavati | Maryada (knowing right limits) | Done |
 | 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | Done |
-| 39 | Rama Alone Against Fourteen Thousand | Atma vishvasa (trust in yourself) | To draw |
+| 39 | Rama Alone Against Fourteen Thousand | Atma vishvasa (trust in yourself) | Done |
 | 40 | Shurpanakha Goes to Ravana | Vivechana (seeing through bad advice) | To draw |
 | 41 | Ravana Visits Maricha | Sat salaha (listening to good counsel) | To draw |
 | 42 | The Golden Deer | Vairagya (not being pulled by every wish) | To draw |
 | 43 | Ravana Takes Sita | Sahasa (courage in danger) | To draw |
+| 44 | Jatayu Fights for Sita | Balidana (giving everything for what is right) | To draw |
+| 45 | Sita in the Ashoka Grove | Dhriti (firm resolve) | To draw |
+| 46 | Rama Searches for Sita | Asha (never giving up hope) | To draw |
+| 47 | Jatayu's Last Words | Sammana (honouring those who helped us) | To draw |
+| 48 | Kabandha Shows the Way | Margadarshana (accepting good guidance) | To draw |
+| 49 | Shabari's Long Wait | Bhava (pure love in the heart) | To draw |
+
+## Kishkindha Kanda
+
+| No. | Title | Value | Status |
+|---|---|---|---|
+| 50 | Rama Meets Hanuman | Madhura vak (gentle, wise speech) | To draw |
