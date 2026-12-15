@@ -86,6 +86,7 @@ IPA = {
     "Shurpanakha": "ʃuːɾpəɳˈʌkʰaː", "Dushana": "dˈuːʂəɳə", "Janasthana": "ʤənəstʰˈaːnə", "Kumbhakarna": "kʊmbʰəkˈʌɾɳə", "Vibhishana": "ʋɪbʰˈiːʂəɳə", "Nasika": "nˈaːsɪkaː", "Ekapatni": "eːkəpˈʌtniː", "Purushottama": "pʊɾʊʂˈoːttəmə", "Saptapadi": "səptəpˈʌdiː", "Vrata": "ʋɾˈʌtə",
     "Sangharsha": "səŋɡʰˈʌɾʂə", "Kavacha": "kˈʌʋəʧə", "Kodanda": "koːdˈʌɳɖə", "Kodandarama": "koːdəɳɖəɾˈaːmə", "Ayudha": "aːjˈʊdʰə", "Navaratri": "nəʋəɾˈaːtɾiː", "Vijayadashami": "ʋɪʤəjəˈdʌʃəmiː",
     "Trishiras": "tɾɪʃˈɪɾaːs", "Atma": "ˈaːtmaː", "Vishvasa": "ʋɪʃʋˈaːsə", "Gada": "ɡˈʌdaː", "Devas": "dˈeːʋəz", "Ramachandra": "ɾaːməʧˈʌndɾə", "Kripalu": "kɾɪpˈaːluː", "Bhajman": "bʰˈʌʤmən", "Shri": "ʃɾˈiː",
+    "Vivechana": "ʋɪʋˈeːʧənaː", "Dashanana": "dəʃˈaːnənə", "Hamsa": "ɦˈʌmsə", "Vahana": "ʋˈaːɦənə", "Lakshmi": "lˈʌkʃmiː",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
