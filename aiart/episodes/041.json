@@ -1,0 +1,53 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAVANA"
+      ],
+      "prompt": "A wide, peaceful view of a beautiful sea shore seen from the sky in bright late afternoon light: long golden beaches, rows of coconut palms, dark green sandalwood forests and a huge banyan tree, with the calm blue sea on the right. Above, flying low among soft white clouds and travelling toward the LEFT, Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands proudly in a splendid golden flying chariot covered with jewels, with a small round canopy, looking down at the shore. The chariot is drawn by four strong grey donkeys in golden harness, and one grown up adult rakshasa charioteer (a stout demon man with dark brown skin, two small horns, a thick black beard and plain brown clothes, NOT a child) sits in front holding the reins. Ahead of the chariot, among the palm trees near the shore, is a quiet hermitage on the sea shore: a small thatched leaf hut under tall coconut palms and a great banyan tree, a little fire altar of stones, the blue sea glittering beyond the trees, with a thin thread of smoke rising from it. Exactly two people. Calm, grand, gently mysterious mood. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "MARICHA_HERMIT",
+        "RAVANA"
+      ],
+      "prompt": "Outside a quiet hermitage on the sea shore: a small thatched leaf hut under tall coconut palms and a great banyan tree, a little fire altar of stones, the blue sea glittering beyond the trees. On the left, Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) bows a little and offers a clay bowl of fruit and a small brass pot of water with both hands, his face polite and a little uneasy, his eyes raised to his visitor. On the right, Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands tall and proud, having just stepped down from his golden chariot, which rests on the sand behind him with its grey donkeys. Soft golden evening light, the sea shining behind. Exactly two people. Calm, quiet, slightly uneasy mood. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAVANA",
+        "MARICHA_HERMIT"
+      ],
+      "prompt": "Beside the small fire altar outside a thatched leaf hut by the sea, at dusk. Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) sits on a flat rock, leaning forward with a sly, scheming face, one hand raised and pointing upward as he explains his plan. Across the small fire, Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) sits on a deerskin mat, listening with wide, alarmed eyes. In the smoke rising from the fire between them, a soft glowing vision shows a beautiful golden deer with silver spots and jewel like sparkles on its coat, leaping lightly. Exactly two people. Dramatic, secretive mood with orange firelight and deep blue shadows. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "MARICHA_HERMIT",
+        "RAMA",
+        "MARICHA"
+      ],
+      "prompt": "Outside a thatched leaf hut by the sea at dusk. In the foreground, Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) has jumped up from his mat, his face pale with fear, his eyes wide and both hands raised before him as if to push a memory away. Above him floats a large soft cloud like thought bubble showing a memory from long ago: at a sacred fire yajna in a forest, the young Prince Rama (sky blue skin, golden crown with a red jewel, bright yellow silk dhoti with a red sash) draws his bow, and a single shining arrow of white light sweeps the big dark blue grey demon warrior Maricha (glowing red eyes, small horns, wild black hair, dark armour with bronze trim) far away through the air, tumbling backward out over the wide sea. No blood, no wounds. Dramatic, fearful mood. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "MARICHA_HERMIT",
+        "RAVANA"
+      ],
+      "prompt": "Outside a thatched leaf hut by the sea, in the last golden light of sunset. Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) stands with his palms joined humbly, speaking earnestly and gently, his face full of honest concern, leaning toward his king. Facing him, Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands with arms crossed, looking away with a proud, unwilling face. Between and behind them, far away across the sea at the horizon, a faint golden glow shows the distant city of Lanka on its mountain, built in the style of old South Indian temple architecture with golden stepped gopuram towers (NO domes, NO minarets). Soft golden rays of light fall on Maricha. Exactly two people. Thoughtful, earnest, inspiring mood. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAVANA",
+        "MARICHA_HERMIT"
+      ],
+      "prompt": "Outside a thatched leaf hut by the sea, now under a dark red and purple sky with wind blowing the palm trees. Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) towers over the scene in fury, his glowing eyes blazing, one fist clenched by his side and the other hand pointing sharply down at Maricha, his black and gold cloth whipping in the wind. Before him, Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) shrinks back on his knees, frightened, his hands raised. Exactly two people. Dramatic, frightening but not violent mood: nobody is hurt and no weapon is used. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "MARICHA_HERMIT",
+        "RAVANA"
+      ],
+      "prompt": "Night sky over the sea, with a pale moon and soft clouds. A splendid golden flying chariot with a small round canopy flies through the clouds toward the LEFT, high above the dark sea, with green forest hills ahead on the left. In it, Ravana the rakshasa king (tall and powerful, ONE head, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold jewellery, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands at the front, looking ahead with a determined, scheming face. Behind him in the chariot, Maricha the hermit rakshasa (dark blue grey skin, glowing red eyes, two small horns, black hair matted and tied up in a big hermit's knot, no beard, lean, a black deerskin over one shoulder, brown bark cloth dhoti, rudraksha mala, barefoot, no armour, no weapons) sits with his head bowed and his hands resting in his lap, his face sad and resigned, looking back toward his little hut far below on the shore. The chariot is drawn by four strong grey donkeys in golden harness, and one grown up adult rakshasa charioteer (a stout demon man with dark brown skin, two small horns, a thick black beard and plain brown clothes, NOT a child) sits in front holding the reins. Exactly three people. Quiet, sad, heavy hearted mood in cool blue moonlight. Storybook villains, never gory, no blood, no wounds. Each person has exactly two arms and one head. No text in the picture."
+    }
+  ]
+}
