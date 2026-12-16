@@ -54,7 +54,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 38 | Khara Sends His Army | Sangharsha (facing a hard struggle bravely) | Done |
 | 39 | Rama Alone Against Fourteen Thousand | Atma vishvasa (trust in yourself) | Done |
 | 40 | Shurpanakha Goes to Ravana | Vivechana (seeing through bad advice) | Done |
-| 41 | Ravana Visits Maricha | Sat salaha (listening to good counsel) | To draw |
+| 41 | Ravana Visits Maricha | Sat salaha (listening to good counsel) | Done |
 | 42 | The Golden Deer | Vairagya (not being pulled by every wish) | To draw |
 | 43 | Ravana Takes Sita | Sahasa (courage in danger) | To draw |
 | 44 | Jatayu Fights for Sita | Balidana (giving everything for what is right) | To draw |
