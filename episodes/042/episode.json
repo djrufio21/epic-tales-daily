@@ -1,0 +1,58 @@
+{
+  "number": 42,
+  "book": "Ramayana",
+  "title": "The Golden Deer",
+  "captions": [
+    "One morning at Panchavati, a wonderful deer wandered near the leaf hut. Its coat shone like gold, with silver spots, and its horns sparkled with jewels. It was Maricha in disguise.",
+    "Sita was picking flowers when she saw it. Her eyes shone with delight. “Come quickly, my lord!” she called. “Look at this beautiful deer!”",
+    "Rama and Lakshmana came out to see. Lakshmana frowned. “Brother, no real deer looks like this,” he said. “I think it is the rakshasa Maricha playing a trick.”",
+    "But Sita longed for the deer. “Please catch it for me,” she asked Rama. Rama took up his bow and told Lakshmana, “Guard Sita well. Do not leave her alone.”",
+    "Rama followed the deer deep into the forest. It ran, hid, and appeared again, always just out of reach, leading him farther and farther from home.",
+    "At last Rama let fly a blazing arrow. The deer fell, and Maricha's true rakshasa form appeared. With his last breath he cried out in Rama's own voice, “Ha Sita! Ha Lakshmana!”",
+    "Now Rama understood the whole trick. With a worried heart he hurried back through the forest toward Panchavati, thinking only of Sita."
+  ],
+  "moods": [
+    "calm",
+    "happy",
+    "dramatic",
+    "calm",
+    "dramatic",
+    "dramatic",
+    "sad"
+  ],
+  "story": [
+    "Maricha did as Ravana commanded. Near Rama's ashrama at Panchavati he changed himself into a deer more beautiful than any deer the forest had ever seen. Its coat was golden with silver spots, its horns were tipped with jewels like blue sapphires, and its face glowed like a lotus. It nibbled the grass and leapt among the flowering trees, while Ravana waited hidden nearby.",
+    "Sita was gathering flowers when she saw it. Her heart was filled with wonder. She called to Rama and Lakshmana, and the two brothers came out of the hut to look.",
+    "Lakshmana felt uneasy at once. “Brother, there has never been a deer like this,” he said. “It must be the rakshasa Maricha. Many kings who came hunting in this forest have been killed by him in disguise.”",
+    "Sita gently asked Rama to catch the deer alive, to keep in the ashrama and later take home to Ayodhya. If it could not be caught, she would like its lovely skin. Rama wished to make her happy. “If this is Maricha, he must be stopped anyway,” he said. He told Lakshmana to stay with Sita and guard her carefully, and he set off with his bow.",
+    "The deer led Rama far away, now running, now vanishing, now standing close as if tempting him. At last Rama shot a blazing arrow. Maricha fell and took his own huge rakshasa form. Before his life ended, he copied Rama's voice and cried, “Ha Sita! Ha Lakshmana!” Rama understood the trap and hurried home, full of worry."
+  ],
+  "value_name": "Vairagya",
+  "value_meaning": "not being pulled by every wish",
+  "lesson": "The golden deer was so dazzling that it pulled everyone's attention, but Lakshmana looked calmly and saw that something was wrong. A wish for one beautiful thing led Rama far from home. In our tradition, Vairagya means keeping a calm, free mind that is not pulled away by every shining thing we see.",
+  "lesson_long": [
+    "Vairagya means a calm mind that is not pulled this way and that by every wish, however shiny the thing we want may look.",
+    "In this episode the golden deer was the most beautiful creature anyone had seen, and Sita, who loved the forest and its animals, longed for it. Lakshmana saw its beauty too, yet he stayed calm and thought clearly. “No real deer looks like this,” he warned. Because his mind was not carried away, he could see the trick hidden inside the beauty. The deer led Rama far from home, and danger came close to the ashrama.",
+    "Our elders teach that when we want something very badly, it is wise to pause, take a breath, and ask whether it is truly good for us."
+  ],
+  "tradition": [
+    "The golden deer, called the swarna mriga, is one of the most famous pictures in all of Indian art. It is painted on temple walls, shown in dance dramas and acted every year in the Ramlila plays before Dussehra. In many Indian languages, “chasing a golden deer” means running after something that looks wonderful but is only a trick. Sanskrit even has a word for a mirage in the desert, mrigatrishna, which means “the thirst of a deer” that runs toward water that is not really there.",
+    "In the Bhagavad Gita, Arjuna tells Krishna that the mind is restless and as hard to hold as the wind. Krishna agrees, and says it can be steadied by abhyasa, steady practice, and vairagya, letting go of strong wishes. In Tulsidas's later retelling, the Ramcharitmanas, Rama knows all along that the deer is Maricha, and the whole chase is part of a divine plan to end Ravana's cruelty. Many families see it that way too: even this sad day was part of Rama's lila."
+  ],
+  "words": [
+    ["Vairagya", "a calm mind, not pulled by every wish"],
+    ["Swarna mriga", "the golden deer"],
+    ["Maya", "a magic trick or illusion that hides the truth"],
+    ["Mrigatrishna", "a mirage; water that seems real but is not there"],
+    ["Rakshasa", "a demon who uses tricks and magic to do harm"],
+    ["Lila", "a divine play; the story the Lord acts out for the world"]
+  ],
+  "question": "The golden deer looked wonderful but was really a trick. Have you ever wanted something very much, and later found it was not as good as it looked?",
+  "questions": [
+    "The golden deer looked wonderful but was really a trick. Have you ever wanted something very much, and later found it was not as good as it looked?",
+    "Lakshmana stayed calm and noticed that something was wrong. What can we do to think clearly when we are excited?",
+    "Before Rama left, he made sure Sita would be safe. Why is it important to think about others before we rush after something?"
+  ],
+  "card_lesson": "The golden deer dazzled everyone, but Lakshmana stayed calm and saw the trick. Vairagya means a free, steady mind that is not pulled by every shining wish.",
+  "next": "Ravana Takes Sita"
+}

@@ -88,6 +88,7 @@ IPA = {
     "Trishiras": "tɾɪʃˈɪɾaːs", "Atma": "ˈaːtmaː", "Vishvasa": "ʋɪʃʋˈaːsə", "Gada": "ɡˈʌdaː", "Devas": "dˈeːʋəz", "Ramachandra": "ɾaːməʧˈʌndɾə", "Kripalu": "kɾɪpˈaːluː", "Bhajman": "bʰˈʌʤmən", "Shri": "ʃɾˈiː",
     "Vivechana": "ʋɪʋˈeːʧənaː", "Dashanana": "dəʃˈaːnənə", "Hamsa": "ɦˈʌmsə", "Vahana": "ʋˈaːɦənə", "Lakshmi": "lˈʌkʃmiː",
     "Salaha": "səlˈaːɦ", "Mriga": "mɾˈɪɡə", "Vigraha": "ʋˈɪɡɾəɦə", "vigrahavan": "ʋˈɪɡɾəɦəʋaːn", "Hitaishi": "ɦɪtˈɛːʃiː", "Sulabhah": "sʊlˈʌbʰaːɦ", "purusha": "pˈʊɾʊʂaː", "rajan": "ɾˈaːʤən", "satatam": "sˈʌtətəm", "priyavadinah": "pɾɪjəʋˈaːdɪnəɦ", "apriyasya": "ˈʌpɾɪjəsjə", "pathyasya": "pˈʌtʰjəsjə", "vakta": "ʋˈʌktaː", "shrota": "ʃɾˈoːtaː", "durlabhah": "dˈʊɾləbʰəɦ", "Ramo": "ɾˈaːmoː", "dharmah": "dʰˈʌɾməɦ",
+    "Swarna": "sʋˈʌɾɳə", "Maya": "mˈaːjaː", "Mrigatrishna": "mɾɪɡətˈɾɪʂɳaː", "Lila": "lˈiːlaː",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})

@@ -1,0 +1,49 @@
+{
+  "scenes": [
+    {
+      "chars": [],
+      "prompt": "A bright, peaceful morning at Panchavati beside the river Godavari. In a sunny clearing near the thatched leaf hut with mud walls and bamboo posts at Panchavati beside the river Godavari, with flowering trees in the background, a wonderful magical deer with a shining GOLDEN coat covered in small silver spots, slender legs, horns tipped with sparkling blue sapphire jewels, a soft glowing face and a faint golden shimmer around it, grazes calmly and lifts its head among blossoming trees, pink and yellow flowers, soft green grass and sparkling dew. Butterflies and small birds around it. NO people in the picture. Calm, magical, enchanting mood, with a tiny hint of mystery in the shadows of the trees. No text in the picture."
+    },
+    {
+      "chars": [
+        "SITA_FOREST"
+      ],
+      "prompt": "A bright morning at Panchavati near the thatched leaf hut with mud walls and bamboo posts at Panchavati beside the river Godavari, with flowering trees. On the left, Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) stands among flowering bushes holding a small woven basket full of fresh flowers. She has just seen something wonderful: her eyes shine with delight and a happy smile, and she turns and calls toward the hut with one hand raised beside her mouth. On the right, a little distance away among the trees, a wonderful magical deer with a shining GOLDEN coat covered in small silver spots, slender legs, horns tipped with sparkling blue sapphire jewels, a soft glowing face and a faint golden shimmer around it, stands looking back at her. Exactly one person. Happy, joyful, wonder filled mood. None of Rama, Lakshmana or Sita wear crowns or tiaras. Each person has exactly two arms. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST",
+        "SITA_FOREST"
+      ],
+      "prompt": "In front of the thatched leaf hut with mud walls and bamboo posts at Panchavati beside the river Godavari, with flowering trees, morning light. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) stands in the middle pointing happily toward the right, where a wonderful magical deer with a shining GOLDEN coat covered in small silver spots, slender legs, horns tipped with sparkling blue sapphire jewels, a soft glowing face and a faint golden shimmer around it stands at the edge of the forest. Beside her, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), the BLUE skinned prince, looks at the deer with calm interest. On the left, Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) has stepped forward with a serious, suspicious frown, one hand raised in a warning gesture toward Rama, his other hand on his bow. Exactly three people. Dramatic, uneasy mood; the forest shadows behind the shining deer look a little dark. None of Rama, Lakshmana or Sita wear crowns or tiaras: they dress simply as forest hermits. Each person has exactly two arms. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "LAKSHMANA_FOREST",
+        "SITA_FOREST"
+      ],
+      "prompt": "In front of the thatched leaf hut with mud walls and bamboo posts at Panchavati beside the river Godavari, with flowering trees. Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) stands with palms gently joined, asking Rama with a hopeful, pleading face, looking toward the golden deer far away among the trees in the background. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), the BLUE skinned prince, stands in the centre holding his tall bow, his quiver on his back, ready to go, and turns his face to Lakshmana with one hand raised in a serious, caring instruction. Prince Lakshmana (light brown skin, NO crown, hair in a topknot, saffron orange kavi clothes with a pink sash, bow and quiver) stands with palms joined, nodding obediently, close beside Sita to guard her. Exactly three people. Calm but serious mood, soft morning light. None of Rama, Lakshmana or Sita wear crowns or tiaras: they dress simply as forest hermits. Each person has exactly two arms. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST"
+      ],
+      "prompt": "Deep in a thick green forest, tall trees, hanging vines and rays of sunlight falling through the leaves. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), the BLUE skinned prince, runs swiftly forward between the trees, his bow in his hand, his saffron upper cloth flowing behind him, his eyes fixed ahead with focus. Far ahead of him, a wonderful magical deer with a shining GOLDEN coat covered in small silver spots, slender legs, horns tipped with sparkling blue sapphire jewels, a soft glowing face and a faint golden shimmer around it, leaps away between two great tree trunks, glancing back over its shoulder, half hidden by leaves, its golden shimmer fading as if it is about to vanish. Exactly one person. Dramatic, exciting chase mood. NO crown. Each person has exactly two arms. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST",
+        "MARICHA"
+      ],
+      "prompt": "A forest clearing in the late afternoon, golden light. On the left, in the distance, Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), the BLUE skinned prince, stands steady with his tall bow raised, having just released an arrow. A blazing streak of white and golden light flies across the clearing. On the right, the golden deer is changing back into Maricha the rakshasa (a big dark blue grey demon with glowing red eyes, small horns, wild black hair, dark armour with bronze trim): a fading golden shimmer and drifting golden sparkles still cling to his falling body as he topples backward onto the grass, defeated, his mouth open in a loud last cry, faint glowing ripples spreading through the air from his mouth to show the cry (NO letters, NO words). No blood, no wounds. Exactly two people. Dramatic mood. Storybook villain, never gory, no blood, no wounds. NO crown on Rama. Each person has exactly two arms and one head. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAMA_FOREST"
+      ],
+      "prompt": "A forest path at sunset, deep orange and purple sky through the trees. Prince Rama (sky blue skin, NO crown, hair in a topknot, all saffron orange kavi clothes with no pink, bow and quiver), the BLUE skinned prince, hurries quickly back along the path toward the viewer, his bow in his hand, his face deeply worried and anxious, looking ahead. Above him floats a large soft cloud like thought bubble showing Princess Sita (NO tiara, jasmine braid, plain saffron yellow saree) standing alone in front of the little leaf hut at Panchavati, looking worried. Exactly one person on the path. Sad, worried, heavy hearted mood. NO crown. Each person has exactly two arms. No text in the picture."
+    }
+  ]
+}
