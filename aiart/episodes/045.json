@@ -1,0 +1,54 @@
+{
+  "scenes": [
+    {
+      "chars": [
+        "RAVANA",
+        "SITA_FOREST"
+      ],
+      "prompt": "High in the blue sky over green hills and forests, late afternoon. Ravana the rakshasa king in his royal form (ONE head only, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold and ruby necklaces, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) flies through the air by himself, NO chariot, looking ahead toward the south with a proud face, holding Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) at his side with one arm. Sita, not seen by Ravana, has just let fall a small bundle of saffron cloth from her hand; the bundle falls through the air with a few glittering golden jewels (bangles, a necklace) sparkling around it. Far below on a rocky mountain top, five small brown monkeys, tiny in the distance and not detailed, sit looking up at the sky in surprise. Sita looks down toward them with a hopeful, clever look and tears in her eyes. Exactly two people in the sky and five tiny distant monkeys on the mountain. Hopeful, brave mood. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAVANA",
+        "SITA_FOREST"
+      ],
+      "prompt": "Over the wide blue ocean with rolling waves, golden sunset light. Ravana the rakshasa king in his royal form (ONE head only, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold and ruby necklaces, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) flies through the air by himself, NO chariot, holding Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) at his side with one arm. Ahead of them, across the water, the golden city of Lanka on a green mountain beside the ocean, with golden walls, tall golden towers and palaces with shining domes, glowing in the evening sun. Sita looks back sadly over her shoulder toward the far shore; Ravana looks ahead at his city with pride. Exactly two people. Dramatic, wondrous mood. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAVANA",
+        "SITA_FOREST"
+      ],
+      "prompt": "Inside Ravana's splendid palace in Lanka: a grand hall with golden pillars, crystal floors, windows of golden lattice set with jewels, heaps of gold coins, jewelled caskets and silk cushions, glowing golden lamps. Ravana the rakshasa king in his royal form (ONE head only, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold and ruby necklaces, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands on the left with one arm sweeping proudly toward all the treasures, smiling in a sly, proud way as he offers them. On the right, Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) stands apart with her face turned away from him and her eyes lowered, sad and unimpressed, hands folded. Exactly two people. Calm but uneasy mood. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "RAVANA"
+      ],
+      "prompt": "Inside Ravana's golden palace hall in Lanka with golden pillars and jewelled windows. Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) sits on the floor on a simple mat, her back straight and her face calm, firm and dignified, looking down, not at Ravana. With one hand she gently places a single long green blade of grass on the floor in front of her, between herself and Ravana, like a small wall. A few steps away, Ravana the rakshasa king in his royal form (ONE head only, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold and ruby necklaces, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands looking down at her, surprised and annoyed. A soft warm light falls on Sita. Exactly two people. Brave, inspiring mood. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "RAVANA",
+        "SITA_FOREST",
+        "RAKSHASI_GUARD"
+      ],
+      "prompt": "In Ravana's golden palace hall in Lanka. Ravana the rakshasa king in his royal form (ONE head only, exactly two arms, dark charcoal grey skin, glowing amber red eyes, long curled black moustache, no beard, two small fangs, long wavy black hair, three white ash lines on the forehead, tall golden crown with a jewelled golden sunburst halo, gold and ruby necklaces, crimson silk dhoti with gold borders, black and gold upper cloth, NO horns) stands in the centre with an angry face, pointing firmly toward an open doorway with one hand, giving an order. Behind him on the right, two rakshasi guards (tall demon women like the reference: dark blue grey skin, glowing yellow eyes, small fangs, black hair in a rough topknot with a bronze band, dark maroon and black garments with small bronze shoulder plates, bronze armlets, each holding a long spear pointed upward) bow their heads to receive the order. On the left, Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) stands calm and still, her face sad but firm, hands folded, not afraid to stand her ground. Nobody touches Sita. Exactly four people: Ravana, Sita and two guards. Dramatic, tense mood, storybook villains for children, never gory. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "RAKSHASI_GUARD"
+      ],
+      "prompt": "The entrance of the Ashoka grove in Lanka: a beautiful garden of tall ashoka trees covered in clusters of bright orange red flowers, flowering creepers, a lotus pond, green lawns, colourful birds singing in the branches, golden walls of Lanka faintly behind. Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) walks slowly along the garden path with her head bowed and tears in her eyes, not looking at the flowers. Two rakshasi guards (tall demon women like the reference: dark blue grey skin, glowing yellow eyes, small fangs, black hair in a rough topknot with a bronze band, dark maroon and black garments with small bronze shoulder plates, bronze armlets, each holding a long spear pointed upward) walk one on each side of her, stern, not touching her. Exactly three people: Sita and two guards. Sad, quiet mood in a beautiful place. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    },
+    {
+      "chars": [
+        "SITA_FOREST",
+        "RAKSHASI_GUARD"
+      ],
+      "prompt": "Night in the Ashoka grove in Lanka, under a big full moon, tall ashoka trees with orange red flowers in silver moonlight. In the centre, Princess Sita (NO tiara, long black braid with white jasmine flowers, red bindi, plain saffron yellow saree with a soft orange border) sits on the ground at the foot of a large tree, back straight, palms joined at her heart, eyes gently raised to the sky, calm and steady, thinking of Rama; a soft warm golden glow surrounds her. In a loose circle around her at a distance, three rakshasi guards (tall demon women like the reference: dark blue grey skin, glowing yellow eyes, small fangs, black hair in a rough topknot with a bronze band, dark maroon and black garments with small bronze shoulder plates, bronze armlets, each holding a long spear pointed upward) stand watch, looking stern. Sita looks small and gentle like a deer, yet peaceful and unshaken. Exactly four people: Sita and three guards. Inspiring, devotional mood. Each person has exactly two arms and one head. No blood, no wounds. No text in the picture."
+    }
+  ]
+}
