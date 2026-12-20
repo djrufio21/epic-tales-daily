@@ -91,6 +91,7 @@ IPA = {
     "Swarna": "sʋˈʌɾɳə", "Maya": "mˈaːjaː", "Mrigatrishna": "mɾɪɡətˈɾɪʂɳaː", "Lila": "lˈiːlaː",
     "Sahasa": "sˈaːɦəsə", "Parivrajaka": "pəɾɪʋɾˈaːʤəkə", "Kamandalu": "kəmˈʌɳɖəluː", "Taittiriya": "tɛːttɪɾˈiːjə", "Upanishad": "ʊpˈʌnɪʂəd", "Mandodari": "məndˈoːdəɾiː", "Rekha": "ɾˈeːkʰaː", "Haran": "ɦˈʌɾəɳ",
     "Balidana": "bəlɪdˈaːnə", "Dhanush": "dʰˈʌnʊʂ", "Khadga": "kʰˈʌɖɡə", "Para": "pˈaːɾə", "Raja": "ɾˈaːʤaː",
+    "Dhriti": "dʰˈɾɪtiː", "Ashoka": "əʃˈoːkə", "Vatika": "ʋˈaːʈɪkaː", "Trina": "tɾˈɪɳə", "rakshasis": "ɾˈaːkʃəsiːz", "Vaishakha": "ʋɛːʃˈaːkʰə", "Amman": "ˈʌmmən", "Nuwara": "nʊʋˈʌɾə", "Eliya": "ˈɛlɪjə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
