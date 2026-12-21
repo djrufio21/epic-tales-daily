@@ -59,7 +59,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 43 | Ravana Takes Sita | Sahasa (courage in danger) | Done |
 | 44 | Jatayu Fights for Sita | Balidana (giving everything for what is right) | Done |
 | 45 | Sita in the Ashoka Grove | Dhriti (firm resolve) | Done |
-| 46 | Rama Searches for Sita | Asha (never giving up hope) | To draw |
+| 46 | Rama Searches for Sita | Asha (never giving up hope) | Done |
 | 47 | Jatayu's Last Words | Sammana (honouring those who helped us) | To draw |
 | 48 | Kabandha Shows the Way | Margadarshana (accepting good guidance) | To draw |
 | 49 | Shabari's Long Wait | Bhava (pure love in the heart) | To draw |
@@ -69,3 +69,10 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | No. | Title | Value | Status |
 |---|---|---|---|
 | 50 | Rama Meets Hanuman | Madhura vak (gentle, wise speech) | To draw |
+| 51 | Friendship with Sugriva | Maitri (true friendship) | To draw |
+| 52 | Sita's Jewels | Smriti (remembering those we love) | To draw |
+| 53 | Sugriva's Sad Story | Nyaya (fairness) | To draw |
+| 54 | Rama Shows His Strength | Vishvasa (trust earned by deeds) | To draw |
+| 55 | Vali and Sugriva Fight | Pratijna (keeping a promise) | To draw |
+| 56 | Vali's Last Words | Pashchattapa (true regret for wrong) | To draw |
+| 57 | Sugriva Becomes King | Kritajnata (gratitude) | To draw |
