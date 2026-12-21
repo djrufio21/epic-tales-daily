@@ -92,6 +92,7 @@ IPA = {
     "Sahasa": "sˈaːɦəsə", "Parivrajaka": "pəɾɪʋɾˈaːʤəkə", "Kamandalu": "kəmˈʌɳɖəluː", "Taittiriya": "tɛːttɪɾˈiːjə", "Upanishad": "ʊpˈʌnɪʂəd", "Mandodari": "məndˈoːdəɾiː", "Rekha": "ɾˈeːkʰaː", "Haran": "ɦˈʌɾəɳ",
     "Balidana": "bəlɪdˈaːnə", "Dhanush": "dʰˈʌnʊʂ", "Khadga": "kʰˈʌɖɡə", "Para": "pˈaːɾə", "Raja": "ɾˈaːʤaː",
     "Dhriti": "dʰˈɾɪtiː", "Ashoka": "əʃˈoːkə", "Vatika": "ʋˈaːʈɪkaː", "Trina": "tɾˈɪɳə", "rakshasis": "ɾˈaːkʃəsiːz", "Vaishakha": "ʋɛːʃˈaːkʰə", "Amman": "ˈʌmmən", "Nuwara": "nʊʋˈʌɾə", "Eliya": "ˈɛlɪjə",
+    "Asha": "ˈaːʃaː", "Viraha": "ʋˈɪɾəɦə", "Kadamba": "kədˈʌmbə", "Nimitta": "nɪmˈɪttə", "Bilva": "bˈɪlʋə", "khaga": "kʰˈʌɡə", "madhukara": "mədʰʊkˈʌɾə", "shreni": "ʃɾˈeːɳiː", "tumha": "tˈʊmɦə", "dekhi": "dˈeːkʰiː", "mriganaini": "mɾɪɡənˈɛːniː", "Kalidasa": "kaːlɪdˈaːsə", "Meghaduta": "meːɡʰəˈduːtə", "Ramagiri": "ɾaːməɡˈɪɾiː", "Samarth": "səmˈʌɾtʰ", "Ramdas": "ɾaːmdˈaːs", "Jaya": "ʤˈʌjə",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
