@@ -13,6 +13,15 @@
       "date": "2026-12-02",
       "rm": -2.71,
       "note": "Correction: Google showed MYR 103.89 after the RM100 top up, so real charges so far were RM2.71 more than estimated"
+    },
+    {
+      "date": "2026-12-24",
+      "rm": 80
+    },
+    {
+      "date": "2026-12-25",
+      "rm": 22.89,
+      "note": "Correction: Google showed MYR 116.22 on 25 Dec after the RM80 top up, so real charges so far were RM22.89 less than estimated"
     }
   ],
   "usd_per_sheet": 0.134,
