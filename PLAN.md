@@ -62,7 +62,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 46 | Rama Searches for Sita | Asha (never giving up hope) | Done |
 | 47 | Jatayu's Last Words | Sammana (honouring those who helped us) | Done |
 | 48 | Kabandha Shows the Way | Margadarshana (accepting good guidance) | Done |
-| 49 | Shabari's Long Wait | Bhava (pure love in the heart) | To draw |
+| 49 | Shabari's Long Wait | Bhava (pure love in the heart) | Done |
 
 ## Kishkindha Kanda
 
