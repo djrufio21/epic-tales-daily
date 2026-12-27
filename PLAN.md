@@ -68,7 +68,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 
 | No. | Title | Value | Status |
 |---|---|---|---|
-| 50 | Rama Meets Hanuman | Madhura vak (gentle, wise speech) | To draw |
+| 50 | Rama Meets Hanuman | Madhura vak (gentle, wise speech) | Done |
 | 51 | Friendship with Sugriva | Maitri (true friendship) | To draw |
 | 52 | Sita's Jewels | Smriti (remembering those we love) | To draw |
 | 53 | Sugriva's Sad Story | Nyaya (fairness) | To draw |

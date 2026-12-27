@@ -95,6 +95,7 @@ IPA = {
     "Balidana": "bəlɪdˈaːnə", "Dhanush": "dʰˈʌnʊʂ", "Khadga": "kʰˈʌɖɡə", "Para": "pˈaːɾə", "Raja": "ɾˈaːʤaː",
     "Dhriti": "dʰˈɾɪtiː", "Ashoka": "əʃˈoːkə", "Vatika": "ʋˈaːʈɪkaː", "Trina": "tɾˈɪɳə", "rakshasis": "ɾˈaːkʃəsiːz", "Vaishakha": "ʋɛːʃˈaːkʰə", "Amman": "ˈʌmmən", "Nuwara": "nʊʋˈʌɾə", "Eliya": "ˈɛlɪjə",
     "Asha": "ˈaːʃaː", "Viraha": "ʋˈɪɾəɦə", "Kadamba": "kədˈʌmbə", "Nimitta": "nɪmˈɪttə", "Bilva": "bˈɪlʋə", "khaga": "kʰˈʌɡə", "madhukara": "mədʰʊkˈʌɾə", "shreni": "ʃɾˈeːɳiː", "tumha": "tˈʊmɦə", "dekhi": "dˈeːkʰiː", "mriganaini": "mɾɪɡənˈɛːniː", "Kalidasa": "kaːlɪdˈaːsə", "Meghaduta": "meːɡʰəˈduːtə", "Ramagiri": "ɾaːməɡˈɪɾiː", "Samarth": "səmˈʌɾtʰ", "Ramdas": "ɾaːmdˈaːs", "Jaya": "ʤˈʌjə",
+    "Madhura": "mˈʌdʰʊɾə", "vak": "ʋˈaːk", "Vak": "ʋˈaːk", "Vali": "ʋˈaːliː", "Vayu": "ʋˈaːjuː", "Kishkindha": "kɪʂkˈɪndʰaː", "Bhikshu": "bʰˈɪkʂʊ", "Anjanadri": "ʌnʤənˈaːdɾiː", "Chalisa": "ʧaːlˈiːsaː", "vidyavan": "ʋɪdjaːʋˈaːn", "guni": "ɡˈʊɳiː", "ati": "ˈʌtiː", "chatur": "ʧˈaːtʊɾ",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
