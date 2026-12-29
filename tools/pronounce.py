@@ -97,6 +97,7 @@ IPA = {
     "Asha": "ˈaːʃaː", "Viraha": "ʋˈɪɾəɦə", "Kadamba": "kədˈʌmbə", "Nimitta": "nɪmˈɪttə", "Bilva": "bˈɪlʋə", "khaga": "kʰˈʌɡə", "madhukara": "mədʰʊkˈʌɾə", "shreni": "ʃɾˈeːɳiː", "tumha": "tˈʊmɦə", "dekhi": "dˈeːkʰiː", "mriganaini": "mɾɪɡənˈɛːniː", "Kalidasa": "kaːlɪdˈaːsə", "Meghaduta": "meːɡʰəˈduːtə", "Ramagiri": "ɾaːməɡˈɪɾiː", "Samarth": "səmˈʌɾtʰ", "Ramdas": "ɾaːmdˈaːs", "Jaya": "ʤˈʌjə",
     "Madhura": "mˈʌdʰʊɾə", "vak": "ʋˈaːk", "Vak": "ʋˈaːk", "Vali": "ʋˈaːliː", "Vayu": "ʋˈaːjuː", "Kishkindha": "kɪʂkˈɪndʰaː", "Bhikshu": "bʰˈɪkʂʊ", "Anjanadri": "ʌnʤənˈaːdɾiː", "Chalisa": "ʧaːlˈiːsaː", "vidyavan": "ʋɪdjaːʋˈaːn", "guni": "ɡˈʊɳiː", "ati": "ˈʌtiː", "chatur": "ʧˈaːtʊɾ",
     "Bhagavata": "bʰˈaːɡəʋətə", "Purana": "pʊɾˈaːɳə", "Ruma": "ɾˈuːmaː", "Sala": "sˈaːlə", "Malaya": "mˈʌləjə", "Sakhya": "sˈʌkʰjə", "Sudama": "sʊdˈaːmaː", "Chanakya": "ʧaːɳˈʌkjə", "Niti": "nˈiːtɪ",
+    "Smriti": "smɾˈɪtiː", "Nupura": "nˈuːpʊɾə", "Keyura": "keːjˈuːɾə", "Kundala": "kˈʊɳɖələ", "Smaranam": "smˈʌɾəɳəm", "naham": "nˈaːɦəm", "janami": "ʤˈaːnaːmiː", "keyure": "keːjˈuːɾeː", "kundale": "kˈʊɳɖəleː", "nupure": "nˈuːpʊɾeː", "tv": "tʋ", "abhijanami": "əbʰɪʤˈaːnaːmiː", "nityam": "nˈɪtjəm", "padabhivandanat": "paːdaːbʰɪʋəndənˈaːt",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
