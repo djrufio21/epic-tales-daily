@@ -105,8 +105,12 @@ def main():
     want = list(cfg["characters"]) if req.get("sheets") == "all" else req.get("sheets", [])
     sheets = {}
     for name in want:
-        log("Sheet", name)
-        data, mime = generate(pro, f'{cfg["sheet"]} {cfg["characters"][name]} {cfg["style"]}', aspect="3:4")
+        # "sheet_refs": {"VALI": ["SUGRIVA"]} sends those repo sheets with the prompt, for a look alike character.
+        srefs = [r for r in (next(iter(sorted((root / "aiart/sheets").glob(f"{n}.*"))), None) for n in req.get("sheet_refs", {}).get(name, [])) if r]
+        log("Sheet", name, "| reference sheets:", ", ".join(r.name for r in srefs) or "none")
+        sprompt = f'{cfg["sheet"]} {cfg["characters"][name]} {cfg["style"]}'
+        if DRY_RUN: log("  prompt:", sprompt)
+        data, mime = generate(pro, sprompt, srefs, aspect="3:4")
         if data: sheets[name] = save(data, mime, sheets_dir / name); counts["sheets"] += 1
     # Sheets already in the repo are reused when a character was not redrawn.
     for p in (root / "aiart/sheets").glob("*.*"):

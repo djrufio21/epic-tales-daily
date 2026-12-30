@@ -1,1 +1,1 @@
-{"episode": "053", "sheets": ["VALI"], "scenes": [2, 3, 6], "run": 78}
+{"episode": "053", "sheets": ["VALI"], "sheet_refs": {"VALI": ["SUGRIVA"]}, "scenes": [2, 3, 6], "run": 79, "dry_run": true}
