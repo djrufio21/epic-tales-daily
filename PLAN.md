@@ -71,8 +71,15 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 50 | Rama Meets Hanuman | Madhura vak (gentle, wise speech) | Done |
 | 51 | Friendship with Sugriva | Maitri (true friendship) | Done |
 | 52 | Sita's Jewels | Smriti (remembering those we love) | Done |
-| 53 | Sugriva's Sad Story | Nyaya (fairness) | To draw |
+| 53 | Sugriva's Sad Story | Nyaya (fairness) | Done |
 | 54 | Rama Shows His Strength | Vishvasa (trust earned by deeds) | To draw |
 | 55 | Vali and Sugriva Fight | Pratijna (keeping a promise) | To draw |
 | 56 | Vali's Last Words | Pashchattapa (true regret for wrong) | To draw |
 | 57 | Sugriva Becomes King | Kritajnata (gratitude) | To draw |
+| 58 | Rama Waits Through the Rains | Titiksha (patient endurance) | To draw |
+| 59 | Lakshmana's Anger | Smarana (remembering our promises) | To draw |
+| 60 | Tara Calms Lakshmana | Shanti (calm that heals) | To draw |
+| 61 | The Vanara Army Gathers | Sangathan (unity) | To draw |
+| 62 | Rama's Ring for Hanuman | Nishtha (steady devotion) | To draw |
+| 63 | Svayamprabha's Magic Cave | Atithya (kindness to guests) | To draw |
+| 64 | Sampati Shows the Way to Lanka | Sahayata (helping others) | To draw |
