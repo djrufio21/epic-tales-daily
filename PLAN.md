@@ -73,7 +73,7 @@ Drawn episodes are marked done. The rest is a plan and can be adjusted.
 | 52 | Sita's Jewels | Smriti (remembering those we love) | Done |
 | 53 | Sugriva's Sad Story | Nyaya (fairness) | Done |
 | 54 | Rama Shows His Strength | Vishvasa (trust earned by deeds) | Done |
-| 55 | Vali and Sugriva Fight | Pratijna (keeping a promise) | To draw |
+| 55 | Vali and Sugriva Fight | Pratijna (keeping a promise) | Done |
 | 56 | Vali's Last Words | Pashchattapa (true regret for wrong) | To draw |
 | 57 | Sugriva Becomes King | Kritajnata (gratitude) | To draw |
 | 58 | Rama Waits Through the Rains | Titiksha (patient endurance) | To draw |
