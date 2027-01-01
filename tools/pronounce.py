@@ -100,6 +100,7 @@ IPA = {
     "Smriti": "smɾˈɪtiː", "Nupura": "nˈuːpʊɾə", "Keyura": "keːjˈuːɾə", "Kundala": "kˈʊɳɖələ", "Smaranam": "smˈʌɾəɳəm", "naham": "nˈaːɦəm", "janami": "ʤˈaːnaːmiː", "keyure": "keːjˈuːɾeː", "kundale": "kˈʊɳɖəleː", "nupure": "nˈuːpʊɾeː", "tv": "tʋ", "abhijanami": "əbʰɪʤˈaːnaːmiː", "nityam": "nˈɪtjəm", "padabhivandanat": "paːdaːbʰɪʋəndənˈaːt",
     "Mayavi": "maːjˈaːʋiː", "Maya": "mˈʌjə", "Asura": "ˈʌsʊɾə", "Ramarajya": "ɾaːməɾˈaːʤjə", "Tungabhadra": "tʊŋɡəbʰˈʌdɾaː",
     "Dundubhi": "dʊndʊbʰˈiː", "Tunira": "tuːɳˈiːɾə", "Eka": "ˈeːkə", "eka": "ˈeːkə", "bana": "bˈaːɳə", "patni": "pˈʌtniː", "Parvata": "pˈʌɾʋətə",
+    "Tara": "tˈaːɾaː", "Angada": "ˈʌŋɡədə", "Gajapushpi": "ɡəʤəpˈʊʂpiː", "Dvandva": "dʋˈʌndʋə", "yuddha": "jˈʊddʰə", "Raghukula": "ɾəɡʰʊkˈʊlə", "riti": "ɾˈiːtiː", "sada": "sˈʌdaː", "chali": "ʧˈʌliː", "prana": "pɾˈaːɳə", "jahun": "ʤˈaːɦũː", "baru": "bˈʌɾʊ", "bachanu": "bˈʌʧənʊ", "Awadhi": "ˈʌʋədʰiː",
 }
 # Lower case forms (dharma, seva, shraddha...) say the same as capitalised ones.
 IPA.update({k.lower(): v for k, v in list(IPA.items()) if k.lower() not in IPA})
